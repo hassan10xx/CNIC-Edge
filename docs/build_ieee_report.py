@@ -1,6 +1,6 @@
 """Final_Report.md -> Final_Report_IEEE.docx in the official IEEE conference template (A4, two columns).
 
-  python docs/build_ieee_report.py [repo-url]     # then export the PDF with Word (see the end of this file)
+  python docs/build_ieee_report.py [github.com/owner/repo]     # then export the PDF with Word (see the end of this file)
 
 Template: docs/ieee_template.docx = IEEE's conference-template-a4.docx opened in Word and saved as a normal .docx
 (IEEE ships it in the "Strict Open XML" variant, which python-docx cannot read). Every paragraph uses the template's own
@@ -64,7 +64,9 @@ def build(md_path, out_path, repo_url=""):
             end.remove(el)
     body.replace(body.find(qn("w:sectPr")), copy.deepcopy(two_col))  # the document ends in the two-column section
 
-    lines = open(md_path, encoding="utf8").read().splitlines()
+    # the repository address sits on its own line in the .md; without an address that line is left out
+    lines = [l.replace("{{REPO_URL}}", repo_url) for l in open(md_path, encoding="utf8").read().splitlines()
+             if repo_url or "{{REPO_URL}}" not in l]
     authors = [[x.strip() for x in l[8:].split("|")] for l in lines if l.startswith("@author ")]
     aff = next([x.strip() for x in l[13:].split("|")] for l in lines if l.startswith("@affiliation "))
     for r in title_p.runs:
@@ -198,15 +200,7 @@ def build(md_path, out_path, repo_url=""):
         i += 1
 
     text = "\n".join(p.text for p in doc.paragraphs)
-    if repo_url:
-        fix = lambda t: t.replace("{{REPO_URL}}", repo_url)  # noqa: E731
-    else:  # no address yet: say where it is without printing a placeholder
-        fix = lambda t: t.replace("in the project repository: {{REPO_URL}}.", "in the project's public GitHub repository.")  # noqa: E731
-    for p in doc.paragraphs:
-        for r in p.runs:
-            if "{{REPO_URL}}" in r.text:
-                r.text = fix(r.text)
-    assert "{{" not in "\n".join(p.text for p in doc.paragraphs), "unfilled placeholder"
+    assert "{{" not in text, "unfilled placeholder"
     doc.save(out_path)
     print(f"-> {out_path}: {fig_no} figures, {len(doc.tables)} tables, {len(text.split())} words")
 

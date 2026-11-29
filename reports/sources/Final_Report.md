@@ -340,7 +340,9 @@ CNIC-Edge shows that the photo-handling step of CNIC onboarding can run on an or
 
 The project also shows where the limits are. The card detector, not the glare model, sets the live frame time. Keeping four models loaded costs more memory than planned. And models trained on public data behave differently on real cards: the glare model reads too high, and turned cards are missed.
 
-Future work follows from these limits: retrain the glare model and the card detector on real captures with rotation, shrink the detector to reach 100 ms, load the capture-phase models on demand, relax the completeness rule, and measure the app on low-end phones and with real users. The source code, the conversion and test scripts and the detailed reports are in the project repository: {{REPO_URL}}.
+Future work follows from these limits: retrain the glare model and the card detector on real captures with rotation, shrink the detector to reach 100 ms, load the capture-phase models on demand, relax the completeness rule, and measure the app on low-end phones and with real users. The source code, the conversion and test scripts and the detailed reports are public.
+
+Repository: {{REPO_URL}}
 
 ## Acknowledgment
 

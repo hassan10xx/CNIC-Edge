@@ -468,7 +468,8 @@ def s_close(s):
     s.text(96, 526, 1090, 30, P("Retrain on real captures  ·  a smaller detector  ·  load models on demand  ·  test with users", size=17, color=WHITE))
     s.shape(96, 596, 150, 44, fill=LAV, radius=22, paras=[P("Live demo", size=15, font=SEMI, color=PLUM, align="ctr")])
     s.text(270, 596, 600, 44, P("Thank you. Questions?", size=20, font=SEMI, color=WHITE), anchor="ctr")
-    s.text(780, 596, 404, 44, P("Hassan Raza · Wasay Sabih · Shamir Shehzad", size=12, color=LAVTXT, align="r"), anchor="ctr")
+    s.text(700, 590, 484, 56, P("Code and reports: github.com/hassan10xx/CNIC-Edge", size=13, font=SEMI, color=WHITE, align="r", ls=100),
+           P("Hassan Raza · Wasay Sabih · Shamir Shehzad", size=12, color=LAVTXT, align="r", ls=100, before=6), anchor="ctr")
 
 
 SLIDES = [s_title, s_problem, s_requirements, s_architecture, s_early_exit, s_decisions, s_implementation, s_functionality,
