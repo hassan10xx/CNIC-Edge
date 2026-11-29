@@ -1,0 +1,5 @@
+tool=litert_bench (conversion/litert_bench) + LiteRT 2.3.0 AAR, CPU/XNNPACK; forced_fp16 = default flags | FORCE_FP16
+ro.product.model=Infinix X663
+ro.soc.model=MT6769H
+ro.build.version.release=12
+battery_level=27

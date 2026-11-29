@@ -1,0 +1,7 @@
+model,runtime,variant,threads,avg_ms,min_ms,max_ms,p50_ms,p95_ms,init_ms,first_ms,peak_rss_mb,xnn_flags,screen
+glare_512_fp16.tflite,litert,forced_fp16,8,282.16,278.91,286.55,281.83,286.55,46.83,459.49,140.5,0x7,Awake
+glare_512_fp16.tflite,litert,default,8,635.42,598.41,676.93,638.93,676.93,74.06,861.90,214.1,0x3,Awake
+glare_512_fp32.tflite,litert,forced_fp16,8,285.11,277.78,291.43,286.98,291.43,62.34,427.92,152.5,0x7,Awake
+glare_512_fp32.tflite,litert,default,8,624.99,609.90,638.39,625.54,638.39,42.80,838.12,220.7,0x3,Awake
+glare_512_fp16.onnx,onnxruntime,default,8,812.93,740.14,971.56,809.60,971.56,384.39,839.59,276.7,,Awake
+glare_512_fp32.onnx,onnxruntime,default,8,701.55,582.08,1041.55,668.29,1041.55,293.11,619.89,392.3,,Awake

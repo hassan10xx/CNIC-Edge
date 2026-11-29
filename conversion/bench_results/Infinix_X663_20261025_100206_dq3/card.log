@@ -1,0 +1,331 @@
+--------- beginning of main
+         1792904529.396 29269 29290 I CNICEdge: LiteRT CPU: threads=8 forceFp16=true
+         1792904531.343 29269 29290 I CNICEdge: models loaded in 2002 ms
+         1792904531.669 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=324.7 to_bgr=10.1 resize=15.6 {stage0_pre=19.178077, stage0_infer=202.432, stage0_post=75.879154} 1600x1200
+         1792904531.907 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=235.9 to_bgr=3.7 resize=10.4 {stage0_pre=12.977769, stage0_infer=175.994154, stage0_post=32.477462} 1600x1200
+         1792904532.103 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.1 to_bgr=2.8 resize=11.5 {stage0_pre=10.337923, stage0_infer=159.873616, stage0_post=8.250153} 1600x1200
+         1792904532.311 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=207.1 to_bgr=3.6 resize=6.7 {stage0_pre=12.458231, stage0_infer=173.852385, stage0_post=10.004539} 1600x1200
+         1792904532.504 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=190.9 to_bgr=3.0 resize=10.4 {stage0_pre=14.029923, stage0_infer=155.121846, stage0_post=7.709846} 1600x1200
+         1792904532.695 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=189.8 to_bgr=4.2 resize=11.8 {stage0_pre=11.044538, stage0_infer=152.330384, stage0_post=9.918769} 1600x1200
+         1792904532.892 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=195.0 to_bgr=3.3 resize=7.4 {stage0_pre=13.789923, stage0_infer=162.123077, stage0_post=7.905846} 1600x1200
+         1792904533.080 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=185.5 to_bgr=3.5 resize=12.0 {stage0_pre=11.520923, stage0_infer=150.409308, stage0_post=7.827077} 1600x1200
+         1792904533.290 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=208.6 to_bgr=3.7 resize=10.0 {stage0_pre=14.193847, stage0_infer=172.063077, stage0_post=8.387461} 1600x1200
+         1792904533.479 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=187.6 to_bgr=4.0 resize=9.7 {stage0_pre=14.250153, stage0_infer=149.713538, stage0_post=9.547769} 1600x1200
+         1792904533.674 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.5 to_bgr=4.2 resize=13.0 {stage0_pre=11.138769, stage0_infer=155.247923, stage0_post=9.505846} 1600x1200
+         1792904533.861 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=184.8 to_bgr=3.2 resize=10.4 {stage0_pre=13.627308, stage0_infer=149.039154, stage0_post=8.190769} 1600x1200
+         1792904534.055 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=192.7 to_bgr=2.8 resize=9.9 {stage0_pre=13.407, stage0_infer=158.191077, stage0_post=8.061846} 1600x1200
+         1792904535.001 29269 29290 I CNICEdge: frame code=GLARE live_ms=943.6 to_bgr=2.6 resize=11.1 {stage0_pre=10.70523, stage0_infer=147.719769, stage0_post=8.792539, rectify=12.564, lighting=1.393923, blur=11.552231, fft=194.461231, glare_pre=11.272615, glare_infer=525.493846, glare_post=4.952231} 1600x1200
+         1792904535.751 29269 29290 I CNICEdge: frame code=GLARE live_ms=746.3 to_bgr=5.6 resize=11.5 {stage0_pre=12.920231, stage0_infer=156.777231, stage0_post=11.436615, rectify=15.015692, lighting=1.042154, blur=11.057231, fft=114.255384, glare_pre=10.805615, glare_infer=389.869154, glare_post=4.909616} 1600x1200
+         1792904536.499 29269 29290 I CNICEdge: frame code=GLARE live_ms=746.1 to_bgr=3.4 resize=11.4 {stage0_pre=11.890462, stage0_infer=154.657846, stage0_post=7.908616, rectify=14.105, lighting=2.348615, blur=10.759385, fft=108.42423, glare_pre=11.398693, glare_infer=402.529154, glare_post=6.250154} 1600x1200
+         1792904537.250 29269 29290 I CNICEdge: frame code=PASS live_ms=747.9 to_bgr=3.9 resize=6.7 {stage0_pre=12.413461, stage0_infer=159.828923, stage0_post=8.005307, rectify=12.36, lighting=1.091461, blur=14.633846, fft=108.03477, glare_pre=10.979154, glare_infer=405.287154, glare_post=3.713154} 1600x1200
+         1792904537.723 29269 29290 I CNICEdge: capture final=PASS capture_ms=472.9 {stage0_pre=12.413461, stage0_infer=159.828923, stage0_post=8.005307, rectify=12.36, lighting=1.091461, blur=14.633846, fft=108.03477, glare_pre=10.979154, glare_infer=405.287154, glare_post=3.713154, ori_infer=25.974154, finalize=281.751923, stage1_infer=170.59823, stage1=187.572692}
+         1792904541.380 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=232.7 to_bgr=3.1 resize=15.3 {stage0_pre=18.241462, stage0_infer=186.991154, stage0_post=8.766462} 1600x1200
+         1792904541.577 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=195.4 to_bgr=2.6 resize=11.3 {stage0_pre=11.525308, stage0_infer=161.329, stage0_post=8.326384} 1600x1200
+         1792904541.769 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=190.8 to_bgr=4.6 resize=13.9 {stage0_pre=11.958769, stage0_infer=152.216692, stage0_post=7.519077} 1600x1200
+         1792904541.974 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=203.1 to_bgr=3.0 resize=11.9 {stage0_pre=11.746769, stage0_infer=168.727077, stage0_post=7.442769} 1600x1200
+         1792904542.198 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=221.5 to_bgr=3.2 resize=13.0 {stage0_pre=13.147385, stage0_infer=184.823154, stage0_post=6.985847} 1600x1200
+         1792904542.392 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=191.7 to_bgr=6.2 resize=12.0 {stage0_pre=11.508308, stage0_infer=154.513231, stage0_post=7.140846} 1600x1200
+         1792904542.576 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=182.2 to_bgr=2.6 resize=6.7 {stage0_pre=11.50923, stage0_infer=160.991, stage0_post=0.295154} 1600x1200
+         1792904542.772 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=194.3 to_bgr=3.8 resize=11.8 {stage0_pre=11.219, stage0_infer=159.444846, stage0_post=7.799} 1600x1200
+         1792904542.963 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=189.9 to_bgr=3.0 resize=12.3 {stage0_pre=11.711923, stage0_infer=155.097846, stage0_post=7.370462} 1600x1200
+         1792904543.152 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=187.4 to_bgr=2.9 resize=12.9 {stage0_pre=13.947, stage0_infer=149.519461, stage0_post=7.833231} 1600x1200
+         1792904543.345 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=190.6 to_bgr=2.9 resize=10.9 {stage0_pre=11.474385, stage0_infer=157.380308, stage0_post=7.640615} 1600x1200
+         1792904543.539 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=192.7 to_bgr=5.0 resize=11.3 {stage0_pre=13.033846, stage0_infer=154.68823, stage0_post=8.279692} 1600x1200
+         1792904543.738 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=197.6 to_bgr=3.5 resize=11.1 {stage0_pre=12.957231, stage0_infer=162.148847, stage0_post=7.575692} 1600x1200
+         1792904543.934 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=194.0 to_bgr=4.2 resize=9.3 {stage0_pre=12.968615, stage0_infer=159.31877, stage0_post=7.794769} 1600x1200
+         1792904544.129 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.6 to_bgr=2.8 resize=10.8 {stage0_pre=11.263769, stage0_infer=160.62677, stage0_post=7.739077} 1600x1200
+         1792904544.331 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=199.8 to_bgr=2.9 resize=7.2 {stage0_pre=11.803461, stage0_infer=169.096847, stage0_post=8.504693} 1600x1200
+         1792904544.528 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=195.2 to_bgr=3.5 resize=11.3 {stage0_pre=10.976231, stage0_infer=159.043924, stage0_post=10.087154} 1600x1200
+         1792904544.719 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=188.8 to_bgr=3.6 resize=12.1 {stage0_pre=11.545461, stage0_infer=157.116, stage0_post=4.243384} 1600x1200
+         1792904544.921 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=200.3 to_bgr=2.9 resize=10.2 {stage0_pre=12.686461, stage0_infer=161.358385, stage0_post=12.799923} 1600x1200
+         1792904545.118 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.9 to_bgr=4.1 resize=7.3 {stage0_pre=12.563308, stage0_infer=161.000308, stage0_post=8.472693} 1600x1200
+         1792904545.314 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.6 to_bgr=3.4 resize=10.4 {stage0_pre=11.773539, stage0_infer=161.244616, stage0_post=6.468231} 1600x1200
+         1792904545.503 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=187.8 to_bgr=2.8 resize=9.1 {stage0_pre=11.013, stage0_infer=157.708847, stage0_post=6.791615} 1600x1200
+         1792904545.706 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=201.1 to_bgr=2.7 resize=11.8 {stage0_pre=12.925615, stage0_infer=167.004847, stage0_post=6.305308} 1600x1200
+         1792904545.894 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=185.2 to_bgr=2.4 resize=11.1 {stage0_pre=12.810846, stage0_infer=148.12423, stage0_post=10.153923} 1600x1200
+         1792904546.097 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=201.1 to_bgr=3.9 resize=12.4 {stage0_pre=11.896, stage0_infer=166.006153, stage0_post=6.527077} 1600x1200
+         1792904546.291 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=191.9 to_bgr=2.8 resize=11.3 {stage0_pre=12.339769, stage0_infer=158.356846, stage0_post=6.633616} 1600x1200
+         1792904546.491 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=197.7 to_bgr=2.8 resize=12.0 {stage0_pre=11.150461, stage0_infer=165.044539, stage0_post=6.322154} 1600x1200
+         1792904546.687 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=194.5 to_bgr=3.8 resize=12.9 {stage0_pre=11.097231, stage0_infer=160.108077, stage0_post=6.273923} 1600x1200
+         1792904546.879 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=190.2 to_bgr=3.9 resize=12.8 {stage0_pre=12.494154, stage0_infer=153.598692, stage0_post=7.034077} 1600x1200
+         1792904547.064 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=182.8 to_bgr=3.7 resize=10.4 {stage0_pre=11.257462, stage0_infer=150.900923, stage0_post=6.304538} 1600x1200
+         1792904547.259 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.7 to_bgr=4.0 resize=9.8 {stage0_pre=11.010693, stage0_infer=161.684692, stage0_post=6.795462} 1600x1200
+         1792904547.454 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.8 to_bgr=3.1 resize=12.7 {stage0_pre=13.782846, stage0_infer=157.488077, stage0_post=6.312846} 1600x1200
+         1792904547.650 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=192.8 to_bgr=5.0 resize=13.2 {stage0_pre=12.242385, stage0_infer=153.889923, stage0_post=8.017154} 1600x1200
+         1792904547.836 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=184.5 to_bgr=3.9 resize=11.3 {stage0_pre=10.826462, stage0_infer=149.31777, stage0_post=8.683} 1600x1200
+         1792904548.032 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.8 to_bgr=3.8 resize=12.7 {stage0_pre=11.839615, stage0_infer=158.35023, stage0_post=6.828616} 1600x1200
+         1792904548.222 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=187.7 to_bgr=2.9 resize=11.1 {stage0_pre=13.396538, stage0_infer=152.287, stage0_post=7.649923} 1600x1200
+         1792904548.419 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=194.5 to_bgr=3.1 resize=10.6 {stage0_pre=12.513308, stage0_infer=161.396616, stage0_post=6.524846} 1600x1200
+         1792904548.606 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=185.6 to_bgr=3.3 resize=6.4 {stage0_pre=11.657231, stage0_infer=155.063077, stage0_post=8.767769} 1600x1200
+         1792904548.796 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=188.0 to_bgr=4.5 resize=10.8 {stage0_pre=12.526769, stage0_infer=153.131077, stage0_post=6.633769} 1600x1200
+         1792904549.109 29269 29290 I CNICEdge: frame code=BLUR live_ms=311.6 to_bgr=3.3 resize=10.8 {stage0_pre=11.780923, stage0_infer=142.440077, stage0_post=6.915308, rectify=13.22523, lighting=0.962154, blur=11.176615, fft=110.096077} 1600x1200
+         1792904549.807 29269 29290 I CNICEdge: frame code=GLARE live_ms=694.3 to_bgr=3.3 resize=8.5 {stage0_pre=14.736692, stage0_infer=144.966539, stage0_post=6.796539, rectify=13.271385, lighting=1.327308, blur=10.084385, fft=86.227385, glare_pre=12.947461, glare_infer=384.508307, glare_post=6.547692} 1600x1200
+         1792904550.539 29269 29290 I CNICEdge: frame code=GLARE live_ms=728.9 to_bgr=3.3 resize=12.6 {stage0_pre=16.766461, stage0_infer=154.196308, stage0_post=7.212923, rectify=12.754076, lighting=1.380924, blur=10.344, fft=95.698846, glare_pre=12.040231, glare_infer=398.037, glare_post=3.553231} 1600x1200
+         1792904550.734 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=193.1 to_bgr=4.4 resize=13.2 {stage0_pre=12.045846, stage0_infer=156.890077, stage0_post=6.333539} 1600x1200
+         1792904550.921 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=184.6 to_bgr=3.3 resize=7.7 {stage0_pre=14.302539, stage0_infer=151.779385, stage0_post=7.049154} 1600x1200
+         1792904551.115 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=192.2 to_bgr=4.1 resize=12.1 {stage0_pre=10.936923, stage0_infer=157.989616, stage0_post=6.655154} 1600x1200
+         1792904551.310 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.0 to_bgr=3.5 resize=16.9 {stage0_pre=10.998769, stage0_infer=155.202846, stage0_post=6.191616} 1600x1200
+         1792904551.497 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=184.9 to_bgr=4.1 resize=11.7 {stage0_pre=11.718077, stage0_infer=150.377538, stage0_post=6.781539} 1600x1200
+         1792904551.686 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=188.0 to_bgr=3.2 resize=11.8 {stage0_pre=10.889154, stage0_infer=154.523692, stage0_post=7.285846} 1600x1200
+         1792904551.889 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=200.7 to_bgr=3.5 resize=12.9 {stage0_pre=13.108923, stage0_infer=164.309539, stage0_post=6.530461} 1600x1200
+         1792904552.078 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=187.4 to_bgr=2.9 resize=11.3 {stage0_pre=11.365154, stage0_infer=155.023384, stage0_post=6.424} 1600x1200
+         1792904552.272 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=192.3 to_bgr=3.1 resize=12.3 {stage0_pre=13.070385, stage0_infer=157.052308, stage0_post=6.246077} 1600x1200
+         1792904552.464 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=190.8 to_bgr=2.8 resize=8.6 {stage0_pre=11.85323, stage0_infer=159.536615, stage0_post=7.788615} 1600x1200
+         1792904552.659 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=192.8 to_bgr=3.0 resize=10.1 {stage0_pre=11.398692, stage0_infer=161.195384, stage0_post=6.781} 1600x1200
+         1792904552.844 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=183.4 to_bgr=3.1 resize=10.8 {stage0_pre=12.969769, stage0_infer=149.214462, stage0_post=6.973846} 1600x1200
+         1792904553.044 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=198.1 to_bgr=3.8 resize=11.0 {stage0_pre=11.463384, stage0_infer=165.123461, stage0_post=6.417538} 1600x1200
+         1792904553.226 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=180.3 to_bgr=3.4 resize=11.9 {stage0_pre=11.76577, stage0_infer=145.932307, stage0_post=7.022538} 1600x1200
+         1792904553.427 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=198.8 to_bgr=5.0 resize=13.7 {stage0_pre=11.521539, stage0_infer=156.387693, stage0_post=11.487769} 1600x1200
+         1792904553.607 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=178.5 to_bgr=4.0 resize=8.3 {stage0_pre=11.658077, stage0_infer=147.753923, stage0_post=6.436616} 1600x1200
+         1792904553.797 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=188.2 to_bgr=2.8 resize=10.0 {stage0_pre=13.687385, stage0_infer=155.036307, stage0_post=6.329616} 1600x1200
+         1792904553.986 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=185.6 to_bgr=3.7 resize=10.8 {stage0_pre=11.195384, stage0_infer=153.391769, stage0_post=6.135923} 1600x1200
+         1792904554.187 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=198.0 to_bgr=2.9 resize=14.0 {stage0_pre=12.227769, stage0_infer=162.468077, stage0_post=5.968} 1600x1200
+         1792904554.380 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=191.6 to_bgr=3.1 resize=11.7 {stage0_pre=13.797615, stage0_infer=156.473846, stage0_post=6.245847} 1600x1200
+         1792904554.565 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=182.8 to_bgr=2.9 resize=6.2 {stage0_pre=12.065462, stage0_infer=154.22, stage0_post=7.069846} 1600x1200
+         1792904554.779 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=212.6 to_bgr=9.1 resize=10.9 {stage0_pre=14.165231, stage0_infer=171.262692, stage0_post=6.782077} 1600x1200
+         1792904554.966 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=185.0 to_bgr=3.2 resize=11.4 {stage0_pre=11.446462, stage0_infer=152.280308, stage0_post=6.337923} 1600x1200
+         1792904555.148 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=180.0 to_bgr=2.6 resize=13.0 {stage0_pre=11.400846, stage0_infer=146.356846, stage0_post=6.299384} 1600x1200
+         1792904555.345 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=195.3 to_bgr=3.9 resize=13.1 {stage0_pre=13.587308, stage0_infer=158.150154, stage0_post=6.258231} 1600x1200
+         1792904555.538 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=190.9 to_bgr=2.8 resize=10.7 {stage0_pre=12.037539, stage0_infer=157.856538, stage0_post=7.207} 1600x1200
+         1792904555.735 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=195.4 to_bgr=2.5 resize=10.9 {stage0_pre=11.482846, stage0_infer=163.776923, stage0_post=6.394769} 1600x1200
+         1792904555.924 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=187.2 to_bgr=2.7 resize=11.2 {stage0_pre=13.854692, stage0_infer=151.031307, stage0_post=8.127154} 1600x1200
+         1792904556.118 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=192.0 to_bgr=4.3 resize=13.3 {stage0_pre=12.311154, stage0_infer=154.009923, stage0_post=7.695} 1600x1200
+         1792904556.300 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=180.8 to_bgr=3.6 resize=10.7 {stage0_pre=11.238538, stage0_infer=148.514462, stage0_post=6.463308} 1600x1200
+         1792904556.502 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=199.6 to_bgr=4.0 resize=8.8 {stage0_pre=11.431077, stage0_infer=167.560846, stage0_post=7.440616} 1600x1200
+         1792904556.687 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=183.0 to_bgr=4.4 resize=11.6 {stage0_pre=12.537308, stage0_infer=147.875077, stage0_post=6.277231} 1600x1200
+         1792904556.880 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=192.0 to_bgr=4.0 resize=11.0 {stage0_pre=13.571616, stage0_infer=156.62277, stage0_post=6.357846} 1600x1200
+         1792904557.072 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=189.2 to_bgr=2.6 resize=11.7 {stage0_pre=14.216923, stage0_infer=151.051077, stage0_post=9.178692} 1600x1200
+         1792904557.264 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=189.5 to_bgr=3.5 resize=12.6 {stage0_pre=11.310692, stage0_infer=155.599769, stage0_post=6.130154} 1600x1200
+         1792904557.458 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=192.8 to_bgr=5.9 resize=10.6 {stage0_pre=11.118693, stage0_infer=158.502462, stage0_post=6.372923} 1600x1200
+         1792904557.671 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=210.1 to_bgr=2.6 resize=9.4 {stage0_pre=13.627154, stage0_infer=175.145847, stage0_post=8.192923} 1600x1200
+         1792904557.868 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=194.0 to_bgr=5.1 resize=13.4 {stage0_pre=11.029154, stage0_infer=156.850769, stage0_post=7.285462} 1600x1200
+         1792904558.079 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=209.7 to_bgr=2.8 resize=11.6 {stage0_pre=12.838539, stage0_infer=175.187385, stage0_post=6.793} 1600x1200
+         1792904558.272 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=191.2 to_bgr=4.0 resize=8.0 {stage0_pre=13.331769, stage0_infer=158.356923, stage0_post=7.116692} 1600x1200
+         1792904558.468 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=194.1 to_bgr=3.2 resize=13.5 {stage0_pre=13.307462, stage0_infer=157.455693, stage0_post=6.180923} 1600x1200
+         1792904558.655 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=185.9 to_bgr=4.4 resize=11.7 {stage0_pre=13.472307, stage0_infer=149.24, stage0_post=6.504077} 1600x1200
+         1792904558.851 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.0 to_bgr=3.2 resize=13.3 {stage0_pre=12.517846, stage0_infer=157.415077, stage0_post=6.245846} 1600x1200
+         1792904559.034 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=181.7 to_bgr=3.0 resize=11.4 {stage0_pre=12.924616, stage0_infer=147.51877, stage0_post=6.521154} 1600x1200
+         1792904559.234 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=197.7 to_bgr=3.1 resize=11.4 {stage0_pre=12.689538, stage0_infer=163.510461, stage0_post=6.713} 1600x1200
+         1792904559.430 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=194.1 to_bgr=3.0 resize=11.4 {stage0_pre=12.748615, stage0_infer=159.974384, stage0_post=6.646077} 1600x1200
+         1792904560.188 29269 29290 I CNICEdge: frame code=GLARE live_ms=755.9 to_bgr=5.5 resize=13.7 {stage0_pre=12.483923, stage0_infer=159.745539, stage0_post=6.274847, rectify=11.992307, lighting=0.965847, blur=10.183077, fft=105.663692, glare_pre=11.425615, glare_infer=413.201308, glare_post=3.694154} 1600x1200
+         1792904560.923 29269 29290 I CNICEdge: frame code=GLARE live_ms=732.5 to_bgr=3.5 resize=11.7 {stage0_pre=12.96123, stage0_infer=160.228693, stage0_post=7.178462, rectify=9.887692, lighting=0.887692, blur=10.021538, fft=92.714461, glare_pre=9.503077, glare_infer=408.695077, glare_post=4.143385} 1600x1200
+         1792904561.116 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=191.3 to_bgr=3.3 resize=11.8 {stage0_pre=12.458077, stage0_infer=156.813923, stage0_post=6.411077} 1600x1200
+         1792904561.309 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=191.2 to_bgr=4.4 resize=13.5 {stage0_pre=11.558847, stage0_infer=154.936308, stage0_post=6.243384} 1600x1200
+         1792904561.505 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=194.0 to_bgr=2.6 resize=11.0 {stage0_pre=14.977539, stage0_infer=156.501846, stage0_post=8.427769} 1600x1200
+         1792904561.701 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=193.8 to_bgr=3.8 resize=9.3 {stage0_pre=16.148, stage0_infer=156.649231, stage0_post=7.368539} 1600x1200
+         1792904561.893 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=190.0 to_bgr=2.7 resize=6.9 {stage0_pre=10.811384, stage0_infer=162.433539, stage0_post=6.561538} 1600x1200
+         1792904562.086 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=191.0 to_bgr=4.1 resize=11.1 {stage0_pre=12.906384, stage0_infer=156.14677, stage0_post=6.304616} 1600x1200
+         1792904562.277 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=189.5 to_bgr=2.6 resize=11.3 {stage0_pre=13.402769, stage0_infer=152.514461, stage0_post=8.998847} 1600x1200
+         1792904562.463 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=183.5 to_bgr=4.0 resize=12.7 {stage0_pre=11.472308, stage0_infer=148.531384, stage0_post=6.350462} 1600x1200
+         1792904562.657 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=192.7 to_bgr=3.3 resize=13.6 {stage0_pre=11.260616, stage0_infer=158.046154, stage0_post=6.139308} 1600x1200
+         1792904562.835 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=176.7 to_bgr=2.8 resize=7.6 {stage0_pre=13.480847, stage0_infer=146.328539, stage0_post=6.044923} 1600x1200
+         1792904563.032 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=194.9 to_bgr=3.1 resize=11.6 {stage0_pre=12.519077, stage0_infer=160.993846, stage0_post=6.282461} 1600x1200
+         1792904563.220 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=186.5 to_bgr=2.9 resize=11.4 {stage0_pre=11.992385, stage0_infer=153.300308, stage0_post=6.394769} 1600x1200
+         1792904563.409 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=186.9 to_bgr=2.8 resize=10.7 {stage0_pre=12.350385, stage0_infer=153.887769, stage0_post=6.638462} 1600x1200
+         1792904563.593 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=182.3 to_bgr=3.0 resize=12.3 {stage0_pre=10.822231, stage0_infer=155.847692, stage0_post=0.265615} 1600x1200
+         1792904563.789 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=194.6 to_bgr=2.9 resize=10.9 {stage0_pre=12.004308, stage0_infer=162.024615, stage0_post=6.476692} 1600x1200
+         1792904563.977 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=186.2 to_bgr=3.3 resize=11.4 {stage0_pre=11.546154, stage0_infer=152.853308, stage0_post=6.860308} 1600x1200
+         1792904564.165 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=186.0 to_bgr=3.0 resize=7.2 {stage0_pre=11.655616, stage0_infer=163.68677, stage0_post=0.250385} 1600x1200
+         1792904564.349 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=182.3 to_bgr=3.1 resize=10.8 {stage0_pre=11.993846, stage0_infer=156.061846, stage0_post=0.263692} 1600x1200
+         1792904564.538 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=187.0 to_bgr=2.6 resize=13.0 {stage0_pre=11.691462, stage0_infer=159.314462, stage0_post=0.250769} 1600x1200
+         1792904564.731 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=190.9 to_bgr=3.7 resize=11.2 {stage0_pre=11.617769, stage0_infer=159.612, stage0_post=4.670846} 1600x1200
+         1792904564.935 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=201.3 to_bgr=4.5 resize=11.5 {stage0_pre=11.983615, stage0_infer=168.087077, stage0_post=5.123308} 1600x1200
+         1792904565.126 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=189.1 to_bgr=4.1 resize=11.6 {stage0_pre=11.600615, stage0_infer=157.021539, stage0_post=4.530077} 1600x1200
+         1792904565.303 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=176.0 to_bgr=3.1 resize=11.3 {stage0_pre=12.540924, stage0_infer=144.56623, stage0_post=4.214461} 1600x1200
+         1792904565.480 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=175.2 to_bgr=2.8 resize=7.5 {stage0_pre=12.932385, stage0_infer=147.246692, stage0_post=4.611385} 1600x1200
+         1792904565.666 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=183.6 to_bgr=3.4 resize=9.7 {stage0_pre=13.727308, stage0_infer=152.400077, stage0_post=4.21323} 1600x1200
+         1792904565.857 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=189.1 to_bgr=3.3 resize=12.8 {stage0_pre=11.377462, stage0_infer=153.986231, stage0_post=7.375923} 1600x1200
+         1792904566.052 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.6 to_bgr=3.2 resize=10.9 {stage0_pre=11.146693, stage0_infer=161.094846, stage0_post=7.001461} 1600x1200
+         1792904566.242 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=188.5 to_bgr=3.6 resize=11.1 {stage0_pre=12.209846, stage0_infer=154.61177, stage0_post=6.653154} 1600x1200
+         1792904566.430 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=185.9 to_bgr=2.6 resize=11.2 {stage0_pre=13.379384, stage0_infer=151.116846, stage0_post=7.255308} 1600x1200
+         1792904566.616 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=184.0 to_bgr=3.0 resize=11.2 {stage0_pre=11.252616, stage0_infer=158.151769, stage0_post=0.264923} 1600x1200
+         1792904566.804 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=186.5 to_bgr=2.6 resize=10.1 {stage0_pre=12.408308, stage0_infer=156.330154, stage0_post=4.945231} 1600x1200
+         1792904566.979 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=173.8 to_bgr=2.9 resize=7.6 {stage0_pre=11.562769, stage0_infer=147.030077, stage0_post=4.589462} 1600x1200
+         1792904567.364 29269 29290 I CNICEdge: frame code=BLUR live_ms=383.2 to_bgr=3.1 resize=11.4 {stage0_pre=13.844308, stage0_infer=152.360077, stage0_post=8.796077, rectify=12.097, lighting=1.017462, blur=13.328923, fft=166.303154} 1600x1200
+         1792904567.569 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=202.3 to_bgr=3.7 resize=12.2 {stage0_pre=11.983384, stage0_infer=165.896307, stage0_post=8.187077} 1600x1200
+         1792904567.765 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=194.0 to_bgr=5.5 resize=11.4 {stage0_pre=11.789538, stage0_infer=158.419616, stage0_post=6.493231} 1600x1200
+         1792904567.959 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.0 to_bgr=3.6 resize=10.7 {stage0_pre=11.400308, stage0_infer=160.465538, stage0_post=6.627461} 1600x1200
+         1792904568.158 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=197.0 to_bgr=3.2 resize=9.1 {stage0_pre=14.124846, stage0_infer=163.510231, stage0_post=6.760846} 1600x1200
+         1792904568.345 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=184.8 to_bgr=3.8 resize=12.1 {stage0_pre=12.990384, stage0_infer=147.432539, stage0_post=8.229231} 1600x1200
+         1792904569.127 29269 29290 I CNICEdge: frame code=GLARE live_ms=779.6 to_bgr=4.2 resize=12.8 {stage0_pre=11.657154, stage0_infer=159.510539, stage0_post=7.883385, rectify=12.669846, lighting=1.28677, blur=12.288615, fft=124.642154, glare_pre=14.364692, glare_infer=410.397846, glare_post=6.989846} 1600x1200
+         1792904569.933 29269 29290 I CNICEdge: frame code=GLARE live_ms=802.7 to_bgr=3.9 resize=10.4 {stage0_pre=11.21723, stage0_infer=164.031692, stage0_post=6.751077, rectify=11.316538, lighting=1.605846, blur=12.852615, fft=134.500539, glare_pre=11.380615, glare_infer=429.565462, glare_post=4.038462} 1600x1200
+         1792904570.141 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=206.1 to_bgr=2.9 resize=10.3 {stage0_pre=13.039615, stage0_infer=172.964539, stage0_post=6.579616} 1600x1200
+         1792904570.339 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=195.6 to_bgr=3.9 resize=10.7 {stage0_pre=10.925846, stage0_infer=163.177846, stage0_post=6.548615} 1600x1200
+         1792904570.536 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=195.4 to_bgr=4.4 resize=10.7 {stage0_pre=11.939616, stage0_infer=161.194539, stage0_post=6.824539} 1600x1200
+         1792904570.727 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=189.5 to_bgr=2.5 resize=12.1 {stage0_pre=11.482384, stage0_infer=156.303385, stage0_post=6.761538} 1600x1200
+         1792904570.932 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=204.0 to_bgr=3.0 resize=10.5 {stage0_pre=17.031, stage0_infer=166.226154, stage0_post=6.808923} 1600x1200
+         1792904571.125 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=190.9 to_bgr=2.8 resize=10.3 {stage0_pre=13.363077, stage0_infer=156.91077, stage0_post=7.155154} 1600x1200
+         1792904571.325 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=198.6 to_bgr=2.9 resize=10.8 {stage0_pre=11.442461, stage0_infer=166.063692, stage0_post=7.153846} 1600x1200
+         1792904571.526 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=199.2 to_bgr=4.1 resize=11.5 {stage0_pre=11.709462, stage0_infer=164.200692, stage0_post=7.346846} 1600x1200
+         1792904571.720 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=191.7 to_bgr=3.8 resize=9.8 {stage0_pre=15.413846, stage0_infer=154.870077, stage0_post=7.400846} 1600x1200
+         1792904571.914 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=191.9 to_bgr=3.2 resize=11.7 {stage0_pre=11.185846, stage0_infer=158.355461, stage0_post=7.131384} 1600x1200
+         1792904572.121 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=203.8 to_bgr=3.2 resize=11.1 {stage0_pre=16.082769, stage0_infer=165.734462, stage0_post=7.42977} 1600x1200
+         1792904572.319 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=196.8 to_bgr=3.1 resize=10.1 {stage0_pre=12.30977, stage0_infer=164.289462, stage0_post=6.576307} 1600x1200
+         1792904572.525 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=204.2 to_bgr=3.3 resize=9.2 {stage0_pre=12.907077, stage0_infer=172.126539, stage0_post=6.391076} 1600x1200
+         1792904572.723 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=196.8 to_bgr=3.1 resize=13.0 {stage0_pre=14.094461, stage0_infer=159.108308, stage0_post=7.200077} 1600x1200
+         1792904572.911 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=185.5 to_bgr=4.4 resize=9.5 {stage0_pre=13.254153, stage0_infer=149.868077, stage0_post=8.034077} 1600x1200
+         1792904573.095 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=182.5 to_bgr=3.4 resize=9.6 {stage0_pre=11.430461, stage0_infer=151.614769, stage0_post=6.135153} 1600x1200
+         1792904573.285 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=188.3 to_bgr=3.3 resize=9.3 {stage0_pre=13.166154, stage0_infer=155.323077, stage0_post=6.895769} 1600x1200
+         1792904573.474 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=187.3 to_bgr=2.7 resize=10.9 {stage0_pre=11.703076, stage0_infer=155.551923, stage0_post=6.162385} 1600x1200
+         1792904573.672 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=195.9 to_bgr=3.2 resize=15.4 {stage0_pre=11.345769, stage0_infer=159.120231, stage0_post=6.566384} 1600x1200
+         1792904573.859 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=185.7 to_bgr=2.8 resize=6.3 {stage0_pre=14.235692, stage0_infer=153.934461, stage0_post=8.079153} 1600x1200
+         1792904574.059 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=198.4 to_bgr=3.2 resize=11.7 {stage0_pre=11.082539, stage0_infer=164.12523, stage0_post=7.986231} 1600x1200
+         1792904574.247 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=186.3 to_bgr=3.4 resize=13.0 {stage0_pre=11.631461, stage0_infer=151.232, stage0_post=6.755154} 1600x1200
+         1792904574.437 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=188.3 to_bgr=2.5 resize=7.2 {stage0_pre=12.151923, stage0_infer=159.664, stage0_post=6.475} 1600x1200
+         1792904574.621 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=181.6 to_bgr=3.5 resize=10.9 {stage0_pre=11.147077, stage0_infer=149.471923, stage0_post=6.265231} 1600x1200
+         1792904574.820 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=197.4 to_bgr=3.4 resize=12.0 {stage0_pre=11.823, stage0_infer=162.066462, stage0_post=7.818154} 1600x1200
+         1792904575.007 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=185.4 to_bgr=3.7 resize=11.7 {stage0_pre=11.755154, stage0_infer=151.097539, stage0_post=6.707154} 1600x1200
+         1792904575.198 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=189.2 to_bgr=3.0 resize=11.9 {stage0_pre=12.013616, stage0_infer=155.680693, stage0_post=6.326769} 1600x1200
+         1792904575.385 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=185.2 to_bgr=2.5 resize=10.4 {stage0_pre=11.540923, stage0_infer=153.017769, stage0_post=7.346846} 1600x1200
+         1792904575.576 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=190.0 to_bgr=3.9 resize=10.7 {stage0_pre=11.761231, stage0_infer=157.24, stage0_post=6.141231} 1600x1200
+         1792904575.758 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=179.9 to_bgr=4.0 resize=11.0 {stage0_pre=11.026462, stage0_infer=146.359616, stage0_post=7.204} 1600x1200
+         1792904575.953 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.4 to_bgr=3.6 resize=11.0 {stage0_pre=14.302461, stage0_infer=155.713846, stage0_post=8.379384} 1600x1200
+         1792904576.139 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=183.5 to_bgr=3.7 resize=11.0 {stage0_pre=12.349, stage0_infer=149.778769, stage0_post=6.347385} 1600x1200
+         1792904576.331 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=190.4 to_bgr=2.9 resize=15.1 {stage0_pre=11.872616, stage0_infer=153.039, stage0_post=7.049} 1600x1200
+         1792904576.513 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=180.5 to_bgr=2.9 resize=10.8 {stage0_pre=13.018462, stage0_infer=146.260923, stage0_post=7.206692} 1600x1200
+         1792904576.700 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=185.0 to_bgr=3.3 resize=10.2 {stage0_pre=11.899, stage0_infer=150.510462, stage0_post=8.714153} 1600x1200
+         1792904576.891 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=189.8 to_bgr=3.1 resize=7.4 {stage0_pre=12.086846, stage0_infer=158.974692, stage0_post=7.797616} 1600x1200
+         1792904577.090 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=197.3 to_bgr=4.6 resize=12.9 {stage0_pre=12.785846, stage0_infer=160.538769, stage0_post=6.306385} 1600x1200
+         1792904577.277 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=184.8 to_bgr=3.5 resize=11.2 {stage0_pre=13.985231, stage0_infer=148.686384, stage0_post=7.083615} 1600x1200
+         1792904577.467 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=187.4 to_bgr=4.4 resize=12.1 {stage0_pre=11.091769, stage0_infer=152.519385, stage0_post=6.903692} 1600x1200
+         1792904577.650 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=181.7 to_bgr=4.0 resize=12.0 {stage0_pre=12.577846, stage0_infer=146.156308, stage0_post=6.606692} 1600x1200
+         1792904577.840 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=188.0 to_bgr=3.3 resize=12.0 {stage0_pre=12.008, stage0_infer=151.344, stage0_post=8.943462} 1600x1200
+         1792904578.032 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=190.0 to_bgr=4.1 resize=11.6 {stage0_pre=13.298846, stage0_infer=153.359077, stage0_post=7.186462} 1600x1200
+         1792904578.228 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=194.1 to_bgr=3.2 resize=13.8 {stage0_pre=11.864231, stage0_infer=157.752, stage0_post=7.079384} 1600x1200
+         1792904578.431 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=201.7 to_bgr=5.6 resize=11.4 {stage0_pre=11.737153, stage0_infer=164.460693, stage0_post=8.142462} 1600x1200
+         1792904578.630 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=197.0 to_bgr=5.1 resize=18.8 {stage0_pre=13.021615, stage0_infer=152.998154, stage0_post=6.672615} 1600x1200
+         1792904578.819 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=186.7 to_bgr=3.4 resize=10.8 {stage0_pre=12.088616, stage0_infer=152.789923, stage0_post=7.266461} 1600x1200
+         1792904579.015 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=194.0 to_bgr=3.7 resize=11.1 {stage0_pre=13.766462, stage0_infer=155.736923, stage0_post=9.434538} 1600x1200
+         1792904579.198 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=180.9 to_bgr=4.3 resize=14.1 {stage0_pre=10.738154, stage0_infer=143.762077, stage0_post=7.652615} 1600x1200
+         1792904579.397 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=197.1 to_bgr=2.8 resize=10.9 {stage0_pre=11.749846, stage0_infer=164.671693, stage0_post=6.555693} 1600x1200
+         1792904580.144 29269 29290 I CNICEdge: frame code=GLARE live_ms=744.9 to_bgr=3.3 resize=12.8 {stage0_pre=10.939692, stage0_infer=152.221231, stage0_post=7.315, rectify=11.435077, lighting=1.121538, blur=11.225308, fft=108.331923, glare_pre=13.01477, glare_infer=404.078385, glare_post=8.014538} 1600x1200
+         1792904580.916 29269 29290 I CNICEdge: frame code=GLARE live_ms=769.5 to_bgr=3.1 resize=12.4 {stage0_pre=11.855384, stage0_infer=153.216615, stage0_post=6.011692, rectify=10.792846, lighting=0.785, blur=11.827384, fft=124.016385, glare_pre=9.059462, glare_infer=421.258462, glare_post=4.309231} 1600x1200
+         1792904581.633 29269 29290 I CNICEdge: frame code=GLARE live_ms=714.2 to_bgr=2.9 resize=9.3 {stage0_pre=12.042384, stage0_infer=153.234384, stage0_post=6.163, rectify=10.461847, lighting=0.874385, blur=10.366692, fft=94.861769, glare_pre=9.313846, glare_infer=399.556924, glare_post=3.588923} 1600x1200
+         1792904582.371 29269 29290 I CNICEdge: frame code=GLARE live_ms=735.6 to_bgr=3.0 resize=9.8 {stage0_pre=11.876384, stage0_infer=158.367153, stage0_post=7.951692, rectify=10.154076, lighting=1.510077, blur=10.861923, fft=108.856923, glare_pre=9.460539, glare_infer=398.172616, glare_post=4.389538} 1600x1200
+         1792904583.081 29269 29290 I CNICEdge: frame code=GLARE live_ms=706.7 to_bgr=3.2 resize=6.6 {stage0_pre=11.216692, stage0_infer=152.577308, stage0_post=6.628923, rectify=9.739769, lighting=1.261846, blur=10.803384, fft=98.036, glare_pre=8.542846, glare_infer=393.100924, glare_post=3.917308} 1600x1200
+         1792904583.275 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=192.6 to_bgr=4.6 resize=11.8 {stage0_pre=11.029846, stage0_infer=158.442153, stage0_post=6.491385} 1600x1200
+         1792904583.489 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=212.2 to_bgr=3.1 resize=11.1 {stage0_pre=12.715, stage0_infer=178.308615, stage0_post=6.614461} 1600x1200
+         1792904583.674 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=183.3 to_bgr=4.0 resize=9.2 {stage0_pre=11.95477, stage0_infer=151.593231, stage0_post=6.248615} 1600x1200
+         1792904583.863 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=187.2 to_bgr=3.2 resize=11.6 {stage0_pre=11.679154, stage0_infer=153.725461, stage0_post=6.621539} 1600x1200
+         1792904584.599 29269 29290 I CNICEdge: frame code=GLARE live_ms=732.7 to_bgr=2.8 resize=10.9 {stage0_pre=11.383615, stage0_infer=147.902154, stage0_post=6.836692, rectify=12.861231, lighting=1.772077, blur=11.294692, fft=117.643616, glare_pre=10.787077, glare_infer=393.195616, glare_post=4.115385} 1600x1200
+         1792904584.788 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=185.7 to_bgr=4.6 resize=12.0 {stage0_pre=14.011, stage0_infer=147.482154, stage0_post=7.288616} 1600x1200
+         1792904585.521 29269 29290 I CNICEdge: frame code=GLARE live_ms=730.9 to_bgr=2.5 resize=10.8 {stage0_pre=14.109846, stage0_infer=151.701539, stage0_post=8.553538, rectify=12.056692, lighting=1.489769, blur=10.485846, fft=108.570693, glare_pre=9.162846, glare_infer=396.739385, glare_post=3.751385} 1600x1200
+         1792904585.716 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=192.9 to_bgr=3.1 resize=10.5 {stage0_pre=14.383153, stage0_infer=157.796308, stage0_post=6.695615} 1600x1200
+         1792904585.912 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=194.5 to_bgr=3.2 resize=11.5 {stage0_pre=11.800846, stage0_infer=161.332077, stage0_post=6.378154} 1600x1200
+         1792904586.112 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=198.0 to_bgr=4.0 resize=10.5 {stage0_pre=10.973615, stage0_infer=156.211769, stage0_post=16.023154} 1600x1200
+         1792904586.301 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=187.5 to_bgr=3.7 resize=13.9 {stage0_pre=14.668077, stage0_infer=148.291385, stage0_post=6.538153} 1600x1200
+         1792904586.519 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=216.7 to_bgr=3.2 resize=11.7 {stage0_pre=13.684308, stage0_infer=180.972539, stage0_post=6.770077} 1600x1200
+         1792904586.720 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=199.0 to_bgr=5.1 resize=12.3 {stage0_pre=12.306769, stage0_infer=162.492846, stage0_post=6.488} 1600x1200
+         1792904586.920 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=198.6 to_bgr=3.8 resize=13.0 {stage0_pre=14.031154, stage0_infer=157.300308, stage0_post=10.056615} 1600x1200
+         1792904587.104 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=181.5 to_bgr=3.9 resize=12.6 {stage0_pre=10.768, stage0_infer=153.668308, stage0_post=0.294847} 1600x1200
+         1792904587.280 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=174.0 to_bgr=3.6 resize=9.3 {stage0_pre=11.679077, stage0_infer=149.100231, stage0_post=0.265846} 1600x1200
+         1792904587.465 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=183.3 to_bgr=3.2 resize=8.1 {stage0_pre=12.130154, stage0_infer=159.357615, stage0_post=0.323308} 1600x1200
+         1792904587.643 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=176.3 to_bgr=3.1 resize=11.1 {stage0_pre=11.992308, stage0_infer=149.533846, stage0_post=0.372539} 1600x1200
+         1792904587.847 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=202.0 to_bgr=3.3 resize=11.1 {stage0_pre=12.248692, stage0_infer=174.861539, stage0_post=0.299308} 1600x1200
+         1792904588.027 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=176.8 to_bgr=3.2 resize=10.0 {stage0_pre=11.667461, stage0_infer=151.468, stage0_post=0.316923} 1600x1200
+         1792904588.211 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=181.4 to_bgr=4.8 resize=11.2 {stage0_pre=11.745847, stage0_infer=153.271615, stage0_post=0.260231} 1600x1200
+         1792904588.400 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=187.5 to_bgr=3.3 resize=6.5 {stage0_pre=13.261231, stage0_infer=154.437461, stage0_post=9.617538} 1600x1200
+         1792904588.593 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=191.3 to_bgr=3.2 resize=12.2 {stage0_pre=12.2, stage0_infer=156.006231, stage0_post=7.285461} 1600x1200
+         1792904588.784 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=189.0 to_bgr=3.8 resize=11.4 {stage0_pre=11.199308, stage0_infer=154.981231, stage0_post=7.270077} 1600x1200
+         1792904588.982 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=196.0 to_bgr=3.8 resize=11.2 {stage0_pre=12.950539, stage0_infer=160.215692, stage0_post=7.402077} 1600x1200
+         1792904589.160 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=176.0 to_bgr=4.4 resize=12.3 {stage0_pre=10.792, stage0_infer=141.448693, stage0_post=6.549462} 1600x1200
+         1792904589.891 29269 29290 I CNICEdge: frame code=GLARE live_ms=729.0 to_bgr=4.3 resize=10.9 {stage0_pre=11.257846, stage0_infer=153.830846, stage0_post=6.402231, rectify=8.914154, lighting=0.866154, blur=10.466154, fft=101.696, glare_pre=14.848615, glare_infer=400.797769, glare_post=3.920307} 1600x1200
+         1792904590.636 29269 29290 I CNICEdge: frame code=PASS live_ms=741.8 to_bgr=6.2 resize=12.9 {stage0_pre=10.842846, stage0_infer=149.715923, stage0_post=7.480615, rectify=12.15577, lighting=1.481307, blur=10.329154, fft=107.702769, glare_pre=10.471462, glare_infer=407.88, glare_post=3.845769} 1600x1200
+         1792904590.832 29269 29290 I CNICEdge: capture final=FAIL capture_ms=195.8 {stage0_pre=10.842846, stage0_infer=149.715923, stage0_post=7.480615, rectify=12.15577, lighting=1.481307, blur=10.329154, fft=107.702769, glare_pre=10.471462, glare_infer=407.88, glare_post=3.845769, ori_infer=24.355384, finalize=48.562231, stage1_infer=130.622769, stage1=144.996231}
+         1792904595.662 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=196.1 to_bgr=2.9 resize=14.9 {stage0_pre=19.320846, stage0_infer=158.148692, stage0_post=0.595385} 1600x1200
+         1792904595.870 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=204.4 to_bgr=3.8 resize=11.1 {stage0_pre=17.482846, stage0_infer=171.617461, stage0_post=0.255769} 1600x1200
+         1792904596.075 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=202.2 to_bgr=3.2 resize=16.8 {stage0_pre=14.674692, stage0_infer=166.553462, stage0_post=0.659923} 1600x1200
+         1792904596.267 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=190.6 to_bgr=2.9 resize=13.1 {stage0_pre=16.312308, stage0_infer=157.873769, stage0_post=0.234846} 1600x1200
+         1792904596.451 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=182.8 to_bgr=2.7 resize=6.3 {stage0_pre=11.209539, stage0_infer=162.272231, stage0_post=0.254385} 1600x1200
+         1792904596.636 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=181.6 to_bgr=4.2 resize=9.7 {stage0_pre=13.199385, stage0_infer=153.97323, stage0_post=0.265307} 1600x1200
+         1792904596.834 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=195.5 to_bgr=3.4 resize=12.7 {stage0_pre=13.807154, stage0_infer=164.979077, stage0_post=0.373461} 1600x1200
+         1792904597.045 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=209.1 to_bgr=3.9 resize=12.2 {stage0_pre=11.457615, stage0_infer=181.013, stage0_post=0.261} 1600x1200
+         1792904597.258 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=211.0 to_bgr=4.2 resize=12.0 {stage0_pre=13.667154, stage0_infer=180.751769, stage0_post=0.260308} 1600x1200
+         1792904597.452 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=190.0 to_bgr=2.9 resize=15.2 {stage0_pre=12.016307, stage0_infer=159.077231, stage0_post=0.545769} 1600x1200
+         1792904597.653 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=199.5 to_bgr=5.3 resize=18.5 {stage0_pre=14.265846, stage0_infer=160.996693, stage0_post=0.243077} 1600x1200
+         1792904597.843 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=187.8 to_bgr=3.8 resize=12.5 {stage0_pre=13.491307, stage0_infer=157.612077, stage0_post=0.260923} 1600x1200
+         1792904598.032 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=187.8 to_bgr=2.8 resize=10.6 {stage0_pre=11.493308, stage0_infer=162.482154, stage0_post=0.246461} 1600x1200
+         1792904598.216 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=182.2 to_bgr=2.9 resize=11.0 {stage0_pre=15.342077, stage0_infer=152.581153, stage0_post=0.265154} 1600x1200
+         1792904598.416 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=197.9 to_bgr=2.8 resize=14.0 {stage0_pre=11.414461, stage0_infer=160.055384, stage0_post=9.243385} 1600x1200
+         1792904598.606 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=188.4 to_bgr=3.2 resize=7.1 {stage0_pre=13.40377, stage0_infer=157.090693, stage0_post=7.181538} 1600x1200
+         1792904598.802 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=194.1 to_bgr=2.6 resize=11.4 {stage0_pre=11.384, stage0_infer=162.241539, stage0_post=6.132} 1600x1200
+         1792904598.997 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.5 to_bgr=4.8 resize=12.9 {stage0_pre=12.371154, stage0_infer=156.324846, stage0_post=6.740693} 1600x1200
+         1792904599.206 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=207.0 to_bgr=4.2 resize=11.6 {stage0_pre=12.230692, stage0_infer=171.846769, stage0_post=6.584539} 1600x1200
+         1792904599.402 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=194.9 to_bgr=4.3 resize=13.3 {stage0_pre=13.424384, stage0_infer=156.842385, stage0_post=6.788307} 1600x1200
+         1792904599.609 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=205.6 to_bgr=6.2 resize=16.3 {stage0_pre=15.423693, stage0_infer=160.822769, stage0_post=6.559769} 1600x1200
+         1792904599.796 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=184.9 to_bgr=2.8 resize=10.9 {stage0_pre=13.051615, stage0_infer=151.887692, stage0_post=6.095692} 1600x1200
+         1792904599.995 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=197.8 to_bgr=3.4 resize=11.0 {stage0_pre=12.825307, stage0_infer=164.036846, stage0_post=6.33177} 1600x1200
+         1792904600.190 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=192.4 to_bgr=2.9 resize=11.7 {stage0_pre=13.361769, stage0_infer=156.032923, stage0_post=7.912} 1600x1200
+         1792904600.380 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=188.3 to_bgr=4.2 resize=14.4 {stage0_pre=11.418769, stage0_infer=150.248, stage0_post=7.487693} 1600x1200
+         1792904600.575 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=193.5 to_bgr=5.9 resize=10.4 {stage0_pre=10.932, stage0_infer=158.905231, stage0_post=7.012924} 1600x1200
+         1792904600.776 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=198.5 to_bgr=3.2 resize=10.3 {stage0_pre=11.181538, stage0_infer=167.158846, stage0_post=6.319076} 1600x1200
+         1792904600.971 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.1 to_bgr=3.5 resize=12.6 {stage0_pre=11.672308, stage0_infer=158.388616, stage0_post=6.544385} 1600x1200
+         1792904601.170 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=197.6 to_bgr=3.1 resize=12.7 {stage0_pre=12.344231, stage0_infer=162.993769, stage0_post=6.225538} 1600x1200
+         1792904601.360 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=188.2 to_bgr=3.4 resize=11.4 {stage0_pre=16.436923, stage0_infer=149.145461, stage0_post=7.333231} 1600x1200
+         1792904601.573 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=211.0 to_bgr=3.8 resize=11.1 {stage0_pre=12.190769, stage0_infer=177.381538, stage0_post=6.207769} 1600x1200
+         1792904601.771 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=196.6 to_bgr=3.7 resize=12.8 {stage0_pre=11.078846, stage0_infer=159.204692, stage0_post=9.242539} 1600x1200
+         1792904601.975 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=202.1 to_bgr=4.2 resize=11.5 {stage0_pre=14.413154, stage0_infer=165.368308, stage0_post=6.190769} 1600x1200
+         1792904602.166 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=188.8 to_bgr=3.0 resize=11.9 {stage0_pre=11.312, stage0_infer=155.430538, stage0_post=6.712846} 1600x1200
+         1792904602.364 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=197.2 to_bgr=2.7 resize=10.3 {stage0_pre=11.165308, stage0_infer=166.453538, stage0_post=6.222231} 1600x1200
+         1792904602.562 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=195.8 to_bgr=4.9 resize=11.5 {stage0_pre=12.798385, stage0_infer=159.859923, stage0_post=6.485616} 1600x1200
+         1792904602.753 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=189.2 to_bgr=4.0 resize=12.6 {stage0_pre=13.273231, stage0_infer=151.187692, stage0_post=7.74823} 1600x1200
+         1792904602.939 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=183.6 to_bgr=4.1 resize=14.3 {stage0_pre=13.41177, stage0_infer=147.246153, stage0_post=4.340385} 1600x1200
+         1792904603.134 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=193.8 to_bgr=3.4 resize=10.8 {stage0_pre=12.226847, stage0_infer=166.910847, stage0_post=0.269846} 1600x1200
+         1792904603.323 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=186.6 to_bgr=2.9 resize=10.2 {stage0_pre=12.678769, stage0_infer=160.361846, stage0_post=0.312077} 1600x1200
+         1792904603.514 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=189.2 to_bgr=2.8 resize=8.6 {stage0_pre=11.689, stage0_infer=161.135692, stage0_post=4.808847} 1600x1200
+         1792904603.692 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=176.3 to_bgr=3.5 resize=7.7 {stage0_pre=11.530539, stage0_infer=153.085538, stage0_post=0.344615} 1600x1200
+         1792904603.872 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=177.6 to_bgr=4.2 resize=12.7 {stage0_pre=11.475077, stage0_infer=148.900924, stage0_post=0.250769} 1600x1200
+         1792904604.048 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=174.7 to_bgr=3.1 resize=6.3 {stage0_pre=11.437154, stage0_infer=153.577923, stage0_post=0.264615} 1600x1200
+         1792904604.245 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=195.4 to_bgr=3.9 resize=12.0 {stage0_pre=11.304231, stage0_infer=167.792308, stage0_post=0.233846} 1600x1200
+         1792904604.424 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=177.2 to_bgr=2.7 resize=11.9 {stage0_pre=16.120077, stage0_infer=146.061154, stage0_post=0.298077} 1600x1200
+         1792904604.619 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=192.9 to_bgr=3.2 resize=12.5 {stage0_pre=11.733, stage0_infer=164.897231, stage0_post=0.304616} 1600x1200
+         1792904604.799 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=178.3 to_bgr=3.0 resize=11.4 {stage0_pre=11.372846, stage0_infer=152.079154, stage0_post=0.257847} 1600x1200
+         1792904604.994 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=193.1 to_bgr=3.9 resize=11.6 {stage0_pre=11.285616, stage0_infer=161.289539, stage0_post=4.933539} 1600x1200
+         1792904605.182 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=185.8 to_bgr=4.3 resize=15.3 {stage0_pre=11.694154, stage0_infer=145.823385, stage0_post=8.18523} 1600x1200
+         1792904605.377 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=192.8 to_bgr=5.3 resize=11.3 {stage0_pre=12.704, stage0_infer=158.077231, stage0_post=5.312538} 1600x1200
+         1792904605.747 29269 29290 I CNICEdge: frame code=BLUR live_ms=367.9 to_bgr=2.9 resize=10.4 {stage0_pre=12.893539, stage0_infer=149.99723, stage0_post=11.183154, rectify=18.475769, lighting=3.052384, blur=14.701, fft=143.354692} 1600x1200
+         1792904606.128 29269 29290 I CNICEdge: frame code=BLUR live_ms=378.9 to_bgr=3.4 resize=12.6 {stage0_pre=12.059615, stage0_infer=147.343077, stage0_post=10.556077, rectify=24.494769, lighting=1.536846, blur=13.389846, fft=152.026385} 1600x1200
+         1792904606.507 29269 29290 I CNICEdge: frame code=BLUR live_ms=375.6 to_bgr=3.0 resize=12.3 {stage0_pre=12.055, stage0_infer=148.062846, stage0_post=8.150846, rectify=14.291693, lighting=1.148308, blur=13.736846, fft=161.686461} 1600x1200
+         1792904607.290 29269 29290 I CNICEdge: frame code=GLARE live_ms=780.2 to_bgr=2.8 resize=20.1 {stage0_pre=14.397231, stage0_infer=159.366154, stage0_post=6.578461, rectify=11.647693, lighting=1.557769, blur=11.523923, fft=139.408615, glare_pre=15.284615, glare_infer=391.212308, glare_post=5.262769} 1600x1200
+         1792904608.078 29269 29290 I CNICEdge: frame code=GLARE live_ms=784.9 to_bgr=3.5 resize=12.3 {stage0_pre=11.892307, stage0_infer=158.318154, stage0_post=13.69877, rectify=14.039692, lighting=1.936615, blur=16.85223, fft=140.283461, glare_pre=12.126769, glare_infer=394.524539, glare_post=4.274077} 1600x1200
+         1792904608.879 29269 29290 I CNICEdge: frame code=GLARE live_ms=798.8 to_bgr=5.0 resize=12.3 {stage0_pre=12.599, stage0_infer=160.340846, stage0_post=6.422769, rectify=12.51877, lighting=1.736538, blur=12.750154, fft=166.781308, glare_pre=13.016923, glare_infer=389.803308, glare_post=4.790538} 1600x1200
+         1792904609.700 29269 29290 I CNICEdge: frame code=GLARE live_ms=818.4 to_bgr=4.9 resize=11.9 {stage0_pre=12.862231, stage0_infer=182.400308, stage0_post=7.062769, rectify=13.822077, lighting=1.152692, blur=13.951923, fft=147.912384, glare_pre=14.236077, glare_infer=402.850693, glare_post=4.505538} 1600x1200
+         1792904610.455 29269 29290 I CNICEdge: frame code=PASS live_ms=752.4 to_bgr=3.7 resize=13.0 {stage0_pre=11.078846, stage0_infer=154.914462, stage0_post=6.76923, rectify=11.908846, lighting=1.175154, blur=10.95723, fft=119.867384, glare_pre=10.712, glare_infer=402.882769, glare_post=4.565769} 1600x1200
+         1792904610.640 29269 29290 I CNICEdge: capture final=FAIL capture_ms=185.0 {stage0_pre=11.078846, stage0_infer=154.914462, stage0_post=6.76923, rectify=11.908846, lighting=1.175154, blur=10.95723, fft=119.867384, glare_pre=10.712, glare_infer=402.882769, glare_post=4.565769, ori_infer=23.505846, finalize=47.003, stage1_infer=122.562385, stage1=135.801538}
+         1792904616.929 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=180.2 to_bgr=3.1 resize=13.5 {stage0_pre=19.076308, stage0_infer=143.388308, stage0_post=0.859077} 1600x1200
+         1792904617.132 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=200.8 to_bgr=3.3 resize=11.0 {stage0_pre=13.889231, stage0_infer=172.238077, stage0_post=0.234846} 1600x1200
+         1792904617.333 29269 29290 I CNICEdge: frame code=NO_CARD live_ms=199.8 to_bgr=2.8 resize=10.9 {stage0_pre=14.056616, stage0_infer=166.019077, stage0_post=5.927} 1600x1200
+         1792904617.525 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=189.6 to_bgr=3.9 resize=11.8 {stage0_pre=12.372307, stage0_infer=154.493615, stage0_post=6.660692} 1600x1200
+         1792904617.712 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=185.8 to_bgr=2.7 resize=13.7 {stage0_pre=15.962077, stage0_infer=146.889769, stage0_post=6.348308} 1600x1200
+         1792904617.909 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=195.0 to_bgr=3.9 resize=12.6 {stage0_pre=12.913923, stage0_infer=158.551462, stage0_post=6.524615} 1600x1200
+         1792904618.103 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=192.8 to_bgr=3.2 resize=10.8 {stage0_pre=12.237231, stage0_infer=159.624538, stage0_post=6.516846} 1600x1200
+         1792904618.306 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=201.2 to_bgr=4.5 resize=11.1 {stage0_pre=12.727077, stage0_infer=165.260616, stage0_post=7.324308} 1600x1200
+         1792904618.495 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=187.6 to_bgr=3.7 resize=12.1 {stage0_pre=10.872846, stage0_infer=150.613538, stage0_post=10.076308} 1600x1200
+         1792904618.702 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=204.9 to_bgr=4.0 resize=16.3 {stage0_pre=12.321538, stage0_infer=165.463, stage0_post=6.50277} 1600x1200
+         1792904618.898 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.7 to_bgr=3.2 resize=11.9 {stage0_pre=10.762693, stage0_infer=161.256924, stage0_post=6.263385} 1600x1200
+         1792904619.101 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=201.0 to_bgr=4.3 resize=15.8 {stage0_pre=12.416231, stage0_infer=161.679, stage0_post=6.417539} 1600x1200
+         1792904619.298 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=195.9 to_bgr=3.0 resize=10.9 {stage0_pre=11.719077, stage0_infer=163.512538, stage0_post=6.288846} 1600x1200
+         1792904619.510 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=210.4 to_bgr=4.1 resize=11.4 {stage0_pre=10.614769, stage0_infer=177.643384, stage0_post=6.289462} 1600x1200
+         1792904619.709 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=197.5 to_bgr=3.6 resize=12.0 {stage0_pre=15.628308, stage0_infer=158.520231, stage0_post=7.278461} 1600x1200
+         1792904619.921 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=209.4 to_bgr=2.9 resize=15.4 {stage0_pre=17.141769, stage0_infer=167.201923, stage0_post=6.31023} 1600x1200
+         1792904620.121 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=199.1 to_bgr=2.8 resize=11.6 {stage0_pre=11.279385, stage0_infer=166.906461, stage0_post=6.088538} 1600x1200
+         1792904620.318 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=194.8 to_bgr=2.9 resize=11.5 {stage0_pre=11.552923, stage0_infer=162.183, stage0_post=6.237846} 1600x1200
+         1792904620.508 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=188.6 to_bgr=2.9 resize=10.8 {stage0_pre=14.183154, stage0_infer=154.113308, stage0_post=6.113539} 1600x1200
+         1792904620.701 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=191.8 to_bgr=3.6 resize=7.5 {stage0_pre=11.986462, stage0_infer=162.502154, stage0_post=5.773846} 1600x1200
+         1792904620.885 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=182.0 to_bgr=2.6 resize=11.7 {stage0_pre=11.364538, stage0_infer=148.599461, stage0_post=7.125539} 1600x1200
+         1792904621.074 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=187.5 to_bgr=3.1 resize=11.9 {stage0_pre=13.763307, stage0_infer=152.230154, stage0_post=6.015693} 1600x1200
+         1792904621.261 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=185.6 to_bgr=4.7 resize=13.4 {stage0_pre=11.150769, stage0_infer=149.244307, stage0_post=6.618231} 1600x1200
+         1792904621.448 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=185.1 to_bgr=2.8 resize=11.6 {stage0_pre=12.320923, stage0_infer=152.085846, stage0_post=5.895692} 1600x1200
+         1792904621.633 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=183.3 to_bgr=4.4 resize=12.5 {stage0_pre=12.044077, stage0_infer=146.550769, stage0_post=7.282539} 1600x1200
+         1792904621.831 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=195.6 to_bgr=4.1 resize=13.5 {stage0_pre=11.755077, stage0_infer=157.935077, stage0_post=7.882769} 1600x1200
+         1792904622.015 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=182.6 to_bgr=3.0 resize=8.4 {stage0_pre=13.873846, stage0_infer=150.490769, stage0_post=6.274692} 1600x1200
+         1792904622.203 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=186.6 to_bgr=5.2 resize=14.0 {stage0_pre=10.466077, stage0_infer=148.787924, stage0_post=7.751308} 1600x1200
+         1792904622.391 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=186.3 to_bgr=3.1 resize=11.2 {stage0_pre=12.432846, stage0_infer=153.113, stage0_post=6.049846} 1600x1200
+         1792904622.580 29269 29290 I CNICEdge: frame code=TOO_FAR live_ms=187.6 to_bgr=3.5 resize=11.6 {stage0_pre=11.122077, stage0_infer=153.977231, stage0_post=6.891154} 1600x1200
+         1792904622.767 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=184.9 to_bgr=2.7 resize=11.4 {stage0_pre=12.174769, stage0_infer=151.895384, stage0_post=6.388385} 1600x1200
+         1792904622.963 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=193.8 to_bgr=5.0 resize=11.0 {stage0_pre=11.929538, stage0_infer=159.062846, stage0_post=6.46923} 1600x1200
+         1792904623.165 29269 29290 I CNICEdge: frame code=CUT_OFF live_ms=198.3 to_bgr=4.0 resize=13.0 {stage0_pre=12.009231, stage0_infer=153.992924, stage0_post=14.596231} 1600x1200
+         1792904623.892 29269 29290 I CNICEdge: frame code=GLARE live_ms=725.8 to_bgr=3.7 resize=13.5 {stage0_pre=12.307, stage0_infer=157.959077, stage0_post=6.337846, rectify=12.319693, lighting=2.727308, blur=10.250462, fft=91.972384, glare_pre=11.133, glare_infer=398.778462, glare_post=3.936616} 1600x1200
+         1792904624.605 29269 29290 I CNICEdge: frame code=GLARE live_ms=710.0 to_bgr=3.3 resize=11.5 {stage0_pre=11.508615, stage0_infer=151.404692, stage0_post=6.565538, rectify=10.854154, lighting=1.557846, blur=11.121308, fft=89.830847, glare_pre=11.734384, glare_infer=396.042847, glare_post=3.407924} 1600x1200
+         1792904625.330 29269 29290 I CNICEdge: frame code=PASS live_ms=723.1 to_bgr=2.8 resize=8.8 {stage0_pre=12.081308, stage0_infer=149.698462, stage0_post=6.273154, rectify=11.705, lighting=2.066385, blur=10.232308, fft=99.873308, glare_pre=9.145846, glare_infer=405.487692, glare_post=3.802154} 1600x1200
+         1792904625.546 29269 29290 I CNICEdge: capture final=PASS capture_ms=215.2 {stage0_pre=12.081308, stage0_infer=149.698462, stage0_post=6.273154, rectify=11.705, lighting=2.066385, blur=10.232308, fft=99.873308, glare_pre=9.145846, glare_infer=405.487692, glare_post=3.802154, ori_infer=20.491, finalize=45.598384, stage1_infer=143.496308, stage1=161.750538}

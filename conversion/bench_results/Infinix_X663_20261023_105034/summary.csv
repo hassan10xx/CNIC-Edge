@@ -1,0 +1,13 @@
+model,runtime,variant,threads,avg_ms,min_ms,max_ms,p50_ms,p95_ms,init_ms,first_ms,peak_mem_mb
+glare_512_fp16.tflite,litert,default,1,,,,,,,,
+glare_512_fp16.tflite,litert,default,2,,,,,,,,
+glare_512_fp16.tflite,litert,default,4,,,,,,,,
+glare_512_fp16.tflite,litert,default,8,,,,,,,,
+glare_512_fp16.tflite,litert,force_fp16,1,,,,,,,,
+glare_512_fp16.tflite,litert,force_fp16,2,,,,,,,,
+glare_512_fp16.tflite,litert,force_fp16,4,,,,,,,,
+glare_512_fp16.tflite,litert,force_fp16,8,,,,,,,,
+glare_512_fp32.tflite,litert,default,1,1947.54,1927.67,2026.49,1942.88,1983.93,339.20,1970.71,226.32
+glare_512_fp32.tflite,litert,default,2,1034.37,1025.24,1045.54,1033.89,1042.31,204.43,1363.71,226.367
+glare_512_fp32.tflite,litert,default,4,796.76,762.80,984.83,778.23,909.44,216.82,891.14,226.16
+glare_512_fp32.tflite,litert,default,8,674.29,637.11,936.85,651.17,820.59,332.20,770.51,225.898

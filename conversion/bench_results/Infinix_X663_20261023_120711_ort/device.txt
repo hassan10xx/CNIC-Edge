@@ -1,0 +1,5 @@
+tool=ort_bench (conversion/ort_bench) + onnxruntime-android 1.31.0, CPU EP, graph opt ALL
+ro.product.model=Infinix X663
+ro.soc.model=MT6769H
+ro.build.version.release=12
+battery_level=22

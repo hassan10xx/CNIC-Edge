@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">CNIC-Edge</string>
+
+    <!-- Home -->
+    <string name="home_title">Verify your CNIC</string>
+    <string name="home_sub">Checked on your phone. Nothing is uploaded.</string>
+    <string name="scan_camera">Scan with camera</string>
+    <string name="choose_gallery">Choose from gallery</string>
+    <string name="tips_title">For a good scan</string>
+    <string name="tip_light">Use good, even light</string>
+    <string name="tip_flat">Lay the card flat</string>
+    <string name="tip_fill">Fill the frame with the card</string>
+    <string name="load_failed">The app couldn\'t start its checks. Reinstall the app.</string>
+
+    <!-- Camera -->
+    <string name="camera_title">Front of your CNIC</string>
+    <string name="camera_helper">It captures by itself when the card is clear</string>
+    <string name="camera_helper_torch">The flashlight can cause glare. Tilt the card slightly</string>
+    <string name="getting_ready">Getting ready…</string>
+    <string name="hold_steady">Hold steady</string>
+    <string name="close">Close</string>
+    <string name="torch_on">Turn flashlight on</string>
+    <string name="torch_off">Turn flashlight off</string>
+    <string name="perm_title">Camera access needed</string>
+    <string name="perm_body">CNIC-Edge uses the camera only to check your card on this phone. Nothing is uploaded.</string>
+    <string name="perm_allow">Allow camera</string>
+    <string name="perm_settings">Open settings</string>
+
+    <!-- Live guidance: one message per gate code (FR5) -->
+    <string name="live_no_card">Place your CNIC in the frame</string>
+    <string name="live_back_face">Turn the card over to the front</string>
+    <string name="live_cut_off">Move back so the whole card fits</string>
+    <string name="live_too_far">Move closer</string>
+    <string name="live_too_close">Move back a little</string>
+    <string name="live_tilted">Hold the card straight and flat</string>
+    <string name="live_not_centered">Center the card in the frame</string>
+    <string name="live_glare">Tilt the card to remove glare</string>
+    <string name="live_dark">Find better light</string>
+    <string name="live_bright">Too bright. Move out of direct light</string>
+    <string name="live_occluded">Keep fingers off the card</string>
+    <string name="live_blur">Hold still. The image is blurry</string>
+    <string name="live_low_res">Move closer so the text is readable</string>
+    <string name="live_upscaled">Image quality is too low. Try again</string>
+
+    <!-- The same codes for a photo chosen from the gallery -->
+    <string name="photo_no_card">We couldn\'t find a CNIC in this photo.</string>
+    <string name="photo_back_face">This is the back of the card. Choose a photo of the front.</string>
+    <string name="photo_cut_off">Part of the card is cut off. Choose a photo that shows the whole card.</string>
+    <string name="photo_too_far">The card is too small in this photo. Choose a closer photo.</string>
+    <string name="photo_too_close">The card is too close to the edges of this photo.</string>
+    <string name="photo_tilted">The card is tilted. Choose a photo taken straight on.</string>
+    <string name="photo_not_centered">The card isn\'t in the middle of this photo.</string>
+    <string name="photo_glare">There is glare on the card.</string>
+    <string name="photo_dark">The photo is too dark.</string>
+    <string name="photo_bright">The photo is too bright.</string>
+    <string name="photo_occluded">Something is covering part of the card.</string>
+    <string name="photo_blur">The photo is blurry.</string>
+    <string name="photo_low_res">The photo\'s resolution is too low to read the card.</string>
+    <string name="photo_upscaled">The photo looks enlarged or edited. Use an original photo.</string>
+    <string name="photo_unreadable">This file couldn\'t be opened as a photo.</string>
+
+    <!-- Processing -->
+    <string name="processing_title">Checking your card</string>
+    <string name="step_straighten">Straightening the image</string>
+    <string name="step_layout">Reading the layout</string>
+    <string name="step_fields">Checking all fields</string>
+
+    <!-- Result -->
+    <string name="result_verified">Card verified</string>
+    <string name="card_smart">Smart CNIC · front</string>
+    <string name="card_legacy">CNIC (older design) · front</string>
+    <string name="found_title">Found on the card</string>
+    <string name="done">Done</string>
+    <string name="scan_another">Scan another card</string>
+    <string name="result_failed_title">We couldn\'t verify this card</string>
+    <string name="photo_failed_title">This photo can\'t be used</string>
+    <string name="missing_fields">We couldn\'t find: %1$s.</string>
+    <string name="missing_hint">Make sure the whole front of the card is visible.</string>
+    <string name="result_glare_title">Glare is hiding part of the card</string>
+    <string name="glare_hint">Tilt the card or turn off the flashlight, then try again.</string>
+    <string name="try_again">Try again</string>
+    <string name="back_home">Back to home</string>
+    <string name="choose_another">Choose another photo</string>
+    <string name="use_camera">Use the camera instead</string>
+    <string name="card_image">Straightened image of the card</string>
+
+    <!-- Printed fields the detector looks for -->
+    <string name="field_header">Card header</string>
+    <string name="field_name">Name</string>
+    <string name="field_fname">Father\'s name</string>
+    <string name="field_gender">Gender</string>
+    <string name="field_country">Country of stay</string>
+    <string name="field_id">Identity number</string>
+    <string name="field_bdate">Date of birth</string>
+    <string name="field_idate">Date of issue</string>
+    <string name="field_edate">Date of expiry</string>
+    <string name="field_picture">Photo</string>
+    <string name="field_signature">Signature</string>
+    <string name="field_nadra_logo">NADRA logo</string>
+    <string name="field_pak_logo">Pakistan emblem</string>
+</resources>

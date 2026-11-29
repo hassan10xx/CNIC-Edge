@@ -1,0 +1,20 @@
+INFO: Initialized TensorFlow Lite runtime.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+VERBOSE: Replacing 808 out of 810 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 5 partitions for subgraph 0.
+ERROR: failed to delegate DEPTHWISE_CONV_2D node #87
+ERROR: failed to delegate DEPTHWISE_CONV_2D node #161
+ERROR: Node number 811 (TfLiteXNNPackDelegate) failed to prepare.
+ERROR: Failed to allocate tensors!
+ERROR: Benchmarking failed.
+INFO: STARTING!
+INFO: Log parameter values verbosely: [0]
+INFO: Min num runs: [10]
+INFO: Num threads: [8]
+INFO: Graph: [/data/local/tmp/cnic_bench/glare_512_fp16.tflite]
+INFO: Signature to run: []
+INFO: Enable op profiling: [1]
+INFO: #threads used for CPU inference: [8]
+INFO: Use xnnpack: [1]
+INFO: Loaded model /data/local/tmp/cnic_bench/glare_512_fp16.tflite
+INFO: XNNPACK delegate created.
+INFO: Explicitly applied XNNPACK delegate, and the model graph will be partially executed by the delegate w/ 3 delegate kernels.

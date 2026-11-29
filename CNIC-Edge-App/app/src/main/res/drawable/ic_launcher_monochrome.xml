@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed-icon layer (Android 13+): the system tints it, so the card is a cut-out in the shield. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd"
+        android:pathData="M54,25 L76,33 V53 C76,67 67,78 54,84 C41,78 32,67 32,53 V33 Z M43.5,44 h21 a2.5,2.5 0 0 1 2.5,2.5 v13 a2.5,2.5 0 0 1 -2.5,2.5 h-21 a2.5,2.5 0 0 1 -2.5,-2.5 v-13 a2.5,2.5 0 0 1 2.5,-2.5 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M44.5,47.5 h6 v8 h-6 z M53.5,48.5 h10.5 v2 h-10.5 z M53.5,53 h7.5 v2 h-7.5 z" />
+</vector>

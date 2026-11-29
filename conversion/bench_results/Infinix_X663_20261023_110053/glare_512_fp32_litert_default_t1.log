@@ -1,0 +1,32 @@
+INFO: Initialized TensorFlow Lite runtime.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+VERBOSE: Replacing 736 out of 738 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 5 partitions for subgraph 0.
+INFO: STARTING!
+INFO: Log parameter values verbosely: [0]
+INFO: Min num runs: [50]
+INFO: Num threads: [1]
+INFO: Min warmup runs: [5]
+INFO: Report the peak memory footprint: [1]
+INFO: Graph: [/data/local/tmp/cnic_bench/glare_512_fp32.tflite]
+INFO: Signature to run: []
+INFO: #threads used for CPU inference: [1]
+INFO: Use xnnpack: [1]
+INFO: Loaded model /data/local/tmp/cnic_bench/glare_512_fp32.tflite
+INFO: XNNPACK delegate created.
+INFO: Explicitly applied XNNPACK delegate, and the model graph will be partially executed by the delegate w/ 3 delegate kernels.
+INFO: The input model file size (MB): 15.3728
+INFO: Initialized session in 340.581ms.
+INFO: Running benchmark for at least 5 iterations and at least 0.5 seconds but terminate if exceeding 150 seconds.
+INFO: count=5 first=1864598 curr=1827800 min=1822272 max=1864598 avg=1.83635e+06 std=14841 p5=1822272 median=1830690 p95=1864598
+
+INFO: Running benchmark for at least 50 iterations and at least 1 seconds but terminate if exceeding 150 seconds.
+INFO: count=50 first=1844857 curr=1855856 min=1560443 max=1917236 avg=1.82658e+06 std=61368 p5=1666334 median=1839522 p95=1862532
+
+INFO: Inference timings in us: Init: 340581, First inference: 1864598, Warmup (avg): 1.83635e+06, Inference (avg): 1.82658e+06
+INFO: Note: as the benchmark tool itself affects memory footprint, the following is only APPROXIMATE to the actual memory footprint of the model at runtime. Take the information at your discretion.
+INFO: Memory footprint delta from the start of the tool (MB): init=217.289 overall=217.863
+INFO: Overall peak memory footprint (MB) via periodic monitoring: 226.324
+INFO: Memory status at the end of exeution:
+INFO: - VmRSS              : 210 MB
+INFO: + RssAnnon           : 201 MB
+INFO: + RssFile + RssShmem : 9 MB

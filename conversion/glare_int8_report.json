@@ -1,0 +1,59 @@
+{
+ "n_calib": 200,
+ "n_test": 138,
+ "rows": [
+  {
+   "model": "glare_512_fp32.tflite",
+   "MB": 15.37,
+   "io": "float32->float32",
+   "test_glare_iou": 0.6278243307167287,
+   "test_glare_dice": 0.771366195810943,
+   "op_types": 19,
+   "non_builtin": [],
+   "ms_kaggle_cpu": 203.7
+  },
+  {
+   "model": "glare_512_int8.tflite",
+   "MB": 4.69,
+   "io": "float32->float32",
+   "test_glare_iou": 0.594273659980122,
+   "test_glare_dice": 0.7455102281342736,
+   "op_types": 21,
+   "non_builtin": [],
+   "ms_kaggle_cpu": 668.1,
+   "mean_abs_vs_fp32": 0.010941821150481701,
+   "max_abs_vs_fp32": 0.9934733510017395,
+   "min_mask_iou_vs_fp32": 0.09213357774766877,
+   "max_cov_shift_vs_fp32": 0.057464599609375,
+   "glare_verdict_flips_vs_fp32": [
+    "104.tif",
+    "20.tif",
+    "29.tif",
+    "316.tif",
+    "35.tif",
+    "451.tif",
+    "465.tif",
+    "488.tif",
+    "497.tif",
+    "500.tif",
+    "514.tif",
+    "915.tif"
+   ]
+  },
+  {
+   "model": "glare_512_int8dyn.tflite",
+   "MB": 4.48,
+   "io": "float32->float32",
+   "test_glare_iou": 0.6275693309800701,
+   "test_glare_dice": 0.7711736993743522,
+   "op_types": 19,
+   "non_builtin": [],
+   "ms_kaggle_cpu": 270.4,
+   "mean_abs_vs_fp32": 0.0010697422549128532,
+   "max_abs_vs_fp32": 0.2930842638015747,
+   "min_mask_iou_vs_fp32": 0.8892699657030867,
+   "max_cov_shift_vs_fp32": 0.005732218424479164,
+   "glare_verdict_flips_vs_fp32": []
+  }
+ ]
+}

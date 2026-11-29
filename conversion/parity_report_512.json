@@ -1,0 +1,480 @@
+{
+ "threads": 4,
+ "n_inputs": 11,
+ "rows": [
+  {
+   "model": "glare_512_fp16.onnx",
+   "MB": 9.0,
+   "max_abs": 0.009252965450286865,
+   "mean_abs": 0.00014408459537662566,
+   "min_mask_iou": 0.9904761904761905,
+   "max_cov_diff": 0.0002652391975308671,
+   "verdict_flips": [],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 0.9982,
+     "cov_ref": 0.0717,
+     "cov": 0.0718
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0,
+     "cov": 0.0
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 0.9986,
+     "cov_ref": 0.0153,
+     "cov": 0.0153
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 0.9968,
+     "cov_ref": 0.058,
+     "cov": 0.0578
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 0.9905,
+     "cov_ref": 0.0406,
+     "cov": 0.0404
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 0.9992,
+     "cov_ref": 0.0712,
+     "cov": 0.0712
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 0.9981,
+     "cov_ref": 0.0539,
+     "cov": 0.0538
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 0.9991,
+     "cov_ref": 0.1191,
+     "cov": 0.119
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 0.9976,
+     "cov_ref": 0.0435,
+     "cov": 0.0436
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 0.9977,
+     "cov_ref": 0.1282,
+     "cov": 0.128
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 0.9964,
+     "cov_ref": 0.0735,
+     "cov": 0.0733
+    }
+   ],
+   "ms_median_this_cpu": 851.9
+  },
+  {
+   "model": "glare_512_fp32.onnx",
+   "MB": 16.4,
+   "max_abs": 6.556510925292969e-06,
+   "mean_abs": 1.6184162632271182e-07,
+   "min_mask_iou": 1.0,
+   "max_cov_diff": 0.0,
+   "verdict_flips": [],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0717,
+     "cov": 0.0717
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0,
+     "cov": 0.0
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0153,
+     "cov": 0.0153
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.058,
+     "cov": 0.058
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0406,
+     "cov": 0.0406
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0712,
+     "cov": 0.0712
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0539,
+     "cov": 0.0539
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.1191,
+     "cov": 0.1191
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0435,
+     "cov": 0.0435
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.1282,
+     "cov": 0.1282
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0735,
+     "cov": 0.0735
+    }
+   ],
+   "ms_median_this_cpu": 690.1
+  },
+  {
+   "model": "glare_512_fp16.tflite",
+   "MB": 8.0,
+   "max_abs": 0.004902392625808716,
+   "mean_abs": 0.00012397464888636023,
+   "min_mask_iou": 0.9517993278137552,
+   "max_cov_diff": 0.0035445601851851888,
+   "verdict_flips": [],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 0.9987,
+     "cov_ref": 0.0717,
+     "cov": 0.0718
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0,
+     "cov": 0.0
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 0.9989,
+     "cov_ref": 0.0153,
+     "cov": 0.0153
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 0.9978,
+     "cov_ref": 0.058,
+     "cov": 0.058
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 0.9991,
+     "cov_ref": 0.0406,
+     "cov": 0.0406
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 0.9996,
+     "cov_ref": 0.0712,
+     "cov": 0.0712
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 0.9984,
+     "cov_ref": 0.0539,
+     "cov": 0.0538
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 0.9995,
+     "cov_ref": 0.1191,
+     "cov": 0.1191
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 0.9981,
+     "cov_ref": 0.0435,
+     "cov": 0.0435
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 0.9995,
+     "cov_ref": 0.1282,
+     "cov": 0.1281
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 0.9518,
+     "cov_ref": 0.0735,
+     "cov": 0.07
+    }
+   ],
+   "ms_median_this_cpu": 615.8
+  },
+  {
+   "model": "glare_512_fp32.tflite",
+   "MB": 15.4,
+   "max_abs": 5.245208740234375e-06,
+   "mean_abs": 1.2344040101197606e-07,
+   "min_mask_iou": 1.0,
+   "max_cov_diff": 0.0,
+   "verdict_flips": [],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0717,
+     "cov": 0.0717
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0,
+     "cov": 0.0
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0153,
+     "cov": 0.0153
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.058,
+     "cov": 0.058
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0406,
+     "cov": 0.0406
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0712,
+     "cov": 0.0712
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0539,
+     "cov": 0.0539
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.1191,
+     "cov": 0.1191
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0435,
+     "cov": 0.0435
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.1282,
+     "cov": 0.1282
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0735,
+     "cov": 0.0735
+    }
+   ],
+   "ms_median_this_cpu": 599.8
+  },
+  {
+   "model": "glare_512_int8.tflite",
+   "MB": 4.7,
+   "max_abs": 0.9853357672691345,
+   "mean_abs": 0.06273940205574036,
+   "min_mask_iou": 0.008771929824561403,
+   "max_cov_diff": 0.09286004396024466,
+   "verdict_flips": [
+    "legacy_front (1).jpg",
+    "smart_front.jpeg",
+    "<black>"
+   ],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 0.7618,
+     "cov_ref": 0.0717,
+     "cov": 0.0561
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 0.0088,
+     "cov_ref": 0.0,
+     "cov": 0.0008
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 0.2046,
+     "cov_ref": 0.0153,
+     "cov": 0.004
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 0.0766,
+     "cov_ref": 0.058,
+     "cov": 0.0044
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 0.1706,
+     "cov_ref": 0.0406,
+     "cov": 0.0122
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 0.6521,
+     "cov_ref": 0.0712,
+     "cov": 0.0474
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 0.4958,
+     "cov_ref": 0.0539,
+     "cov": 0.0278
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 0.5056,
+     "cov_ref": 0.1191,
+     "cov": 0.0603
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 0.1032,
+     "cov_ref": 0.0435,
+     "cov": 0.0055
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 0.2559,
+     "cov_ref": 0.1282,
+     "cov": 0.0353
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 0.0441,
+     "cov_ref": 0.0735,
+     "cov": 0.1263
+    }
+   ],
+   "ms_median_this_cpu": 1357.6
+  },
+  {
+   "model": "glare_512_int8dyn.tflite",
+   "MB": 4.5,
+   "max_abs": 0.3354974687099457,
+   "mean_abs": 0.006134711671620607,
+   "min_mask_iou": 0.5311907089058817,
+   "max_cov_diff": 0.013466917438271608,
+   "verdict_flips": [
+    "<black>"
+   ],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 0.9842,
+     "cov_ref": 0.0717,
+     "cov": 0.071
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0,
+     "cov": 0.0
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 0.9674,
+     "cov_ref": 0.0153,
+     "cov": 0.0149
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 0.9464,
+     "cov_ref": 0.058,
+     "cov": 0.0561
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 0.9351,
+     "cov_ref": 0.0406,
+     "cov": 0.0427
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 0.9784,
+     "cov_ref": 0.0712,
+     "cov": 0.0704
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 0.9525,
+     "cov_ref": 0.0539,
+     "cov": 0.0549
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 0.9723,
+     "cov_ref": 0.1191,
+     "cov": 0.1179
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 0.7748,
+     "cov_ref": 0.0435,
+     "cov": 0.0397
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 0.956,
+     "cov_ref": 0.1282,
+     "cov": 0.124
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 0.5312,
+     "cov_ref": 0.0735,
+     "cov": 0.087
+    }
+   ],
+   "ms_median_this_cpu": 503.0
+  }
+ ]
+}

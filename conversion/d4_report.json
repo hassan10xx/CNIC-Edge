@@ -1,0 +1,120 @@
+{
+ "runs": [
+  {
+   "frames": 3862,
+   "eval_fps": 6.54,
+   "minutes": [
+    {
+     "minute": 1,
+     "fps": 6.77,
+     "live_p95": 175.0,
+     "stage0_p50": 117.5,
+     "battery_temp_c": 29.2,
+     "big_core_mhz_mean": 2118
+    },
+    {
+     "minute": 2,
+     "fps": 6.57,
+     "live_p95": 175.8,
+     "stage0_p50": 121.9,
+     "battery_temp_c": 29.8,
+     "big_core_mhz_mean": 2096
+    },
+    {
+     "minute": 3,
+     "fps": 6.48,
+     "live_p95": 182.2,
+     "stage0_p50": 122.7,
+     "battery_temp_c": 30.3,
+     "big_core_mhz_mean": 2060
+    },
+    {
+     "minute": 4,
+     "fps": 6.53,
+     "live_p95": 177.6,
+     "stage0_p50": 122.1,
+     "battery_temp_c": 30.9,
+     "big_core_mhz_mean": 2102
+    },
+    {
+     "minute": 5,
+     "fps": 6.48,
+     "live_p95": 179.3,
+     "stage0_p50": 123.3,
+     "battery_temp_c": 31.5,
+     "big_core_mhz_mean": 2004
+    },
+    {
+     "minute": 6,
+     "fps": 6.43,
+     "live_p95": 184.7,
+     "stage0_p50": 123.8,
+     "battery_temp_c": 32.2,
+     "big_core_mhz_mean": 2064
+    },
+    {
+     "minute": 7,
+     "fps": 6.52,
+     "live_p95": 181.1,
+     "stage0_p50": 122.2,
+     "battery_temp_c": 32.5,
+     "big_core_mhz_mean": 2064
+    },
+    {
+     "minute": 8,
+     "fps": 6.58,
+     "live_p95": 177.4,
+     "stage0_p50": 121.2,
+     "battery_temp_c": 32.8,
+     "big_core_mhz_mean": 2053
+    },
+    {
+     "minute": 9,
+     "fps": 6.55,
+     "live_p95": 177.1,
+     "stage0_p50": 121.4,
+     "battery_temp_c": 33.3,
+     "big_core_mhz_mean": 2107
+    }
+   ],
+   "nfr5_fps_ratio_last_vs_first_min": 0.968,
+   "live": {
+    "n": 3862,
+    "p50": 147.9,
+    "p95": 178.8,
+    "mean": 151.3
+   },
+   "stage0_infer": {
+    "n": 3862,
+    "p50": 121.9,
+    "p95": 151.5,
+    "mean": 125.5
+   },
+   "battery_pct": [
+    88,
+    84
+   ],
+   "battery_temp_c": [
+    28.7,
+    33.4
+   ],
+   "memory_mb": {
+    "peak_rss": 394.1,
+    "rss_max": 325.5
+   },
+   "problems": [],
+   "power": {
+    "idle_w": 1.092,
+    "app_w": 4.134,
+    "source": "current_now x voltage_now",
+    "net_w": 3.042,
+    "net_mj_per_frame": 465.1,
+    "app_mj_per_frame": 632.1
+   },
+   "device": "Infinix_X6853",
+   "idle_s": 60,
+   "app_s": 600,
+   "logs": "bench_results\\Infinix_X6853_20261128_130355_d4"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+INFO: [environment.cc:36] Creating LiteRT environment with options
+WARNING: [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+INFO: [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+INFO: [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+INFO: [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtOpenClAccelerator.so).
+INFO: [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtWebGpuAccelerator.so).
+INFO: [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtVulkanAccelerator.so).
+WARNING: [gpu_registry.cc:160] GPU accelerator could not be loaded and registered.
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0xb4000070ef5d0b00, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+INFO: Initialized TensorFlow Lite runtime.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+VERBOSE: Replacing 591 out of 744 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 243 partitions for subgraph 0 (main).
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0xb4000070ef5d0b00, name=CpuAccelerator
+xnn_flags=0x7 fully_accelerated=0 init_ms=70.35 first_ms=1276.55 avg_ms=1158.79 min_ms=1094.42 max_ms=1298.43 p50_ms=1151.04 p95_ms=1237.25 peak_rss_mb=79.1 out_shapes=1x512x512

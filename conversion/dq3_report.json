@@ -1,0 +1,1033 @@
+{
+ "device": "Infinix_X663",
+ "runs": [
+  {
+   "config": "t8",
+   "extras": {
+    "threads": 8
+   },
+   "frames": 313,
+   "frame_size": [
+    "1600x1200"
+   ],
+   "eval_fps": 5.23,
+   "cpu_cores_busy": 5.71,
+   "battery_pct": [
+    12,
+    11
+   ],
+   "battery_temp_c": [
+    29.0,
+    31.6
+   ],
+   "codes_pct": {
+    "NO_CARD": 100.0
+   },
+   "glare_reached_pct": 0.0,
+   "model_calls_per_frame": 1.0,
+   "live": {
+    "n": 313,
+    "p50": 181.1,
+    "p95": 237.9,
+    "mean": 189.9
+   },
+   "to_bgr": {
+    "n": 313,
+    "p50": 16.7,
+    "p95": 19.4,
+    "mean": 17.0
+   },
+   "resize": {
+    "n": 313,
+    "p50": 11.5,
+    "p95": 15.5,
+    "mean": 11.8
+   },
+   "stage0_pre": {
+    "n": 313,
+    "p50": 13.7,
+    "p95": 16.8,
+    "mean": 14.3
+   },
+   "stage0_infer": {
+    "n": 313,
+    "p50": 138.7,
+    "p95": 189.0,
+    "mean": 146.4
+   },
+   "stage0_post": {
+    "n": 313,
+    "p50": 0.2,
+    "p95": 0.3,
+    "mean": 0.3
+   },
+   "logs": "bench_results\\Infinix_X663_20261025_094317_dq3",
+   "device": "Infinix_X663"
+  },
+  {
+   "config": "t4",
+   "extras": {
+    "threads": 4
+   },
+   "frames": 300,
+   "frame_size": [
+    "1600x1200"
+   ],
+   "eval_fps": 4.93,
+   "cpu_cores_busy": 4.06,
+   "battery_pct": [
+    11,
+    11
+   ],
+   "battery_temp_c": [
+    31.6,
+    33.3
+   ],
+   "codes_pct": {
+    "NO_CARD": 100.0
+   },
+   "glare_reached_pct": 0.0,
+   "model_calls_per_frame": 1.0,
+   "live": {
+    "n": 300,
+    "p50": 201.1,
+    "p95": 206.9,
+    "mean": 201.2
+   },
+   "to_bgr": {
+    "n": 300,
+    "p50": 17.0,
+    "p95": 19.0,
+    "mean": 17.3
+   },
+   "resize": {
+    "n": 300,
+    "p50": 11.4,
+    "p95": 15.0,
+    "mean": 11.5
+   },
+   "stage0_pre": {
+    "n": 300,
+    "p50": 13.7,
+    "p95": 15.6,
+    "mean": 13.9
+   },
+   "stage0_infer": {
+    "n": 300,
+    "p50": 157.9,
+    "p95": 161.2,
+    "mean": 158.1
+   },
+   "stage0_post": {
+    "n": 300,
+    "p50": 0.3,
+    "p95": 0.3,
+    "mean": 0.3
+   },
+   "logs": "bench_results\\Infinix_X663_20261025_094317_dq3",
+   "device": "Infinix_X663"
+  },
+  {
+   "config": "t2",
+   "extras": {
+    "threads": 2
+   },
+   "frames": 225,
+   "frame_size": [
+    "1600x1200"
+   ],
+   "eval_fps": 3.74,
+   "cpu_cores_busy": 2.44,
+   "battery_pct": [
+    11,
+    10
+   ],
+   "battery_temp_c": [
+    34.4,
+    35.1
+   ],
+   "codes_pct": {
+    "NO_CARD": 100.0
+   },
+   "glare_reached_pct": 0.0,
+   "model_calls_per_frame": 1.0,
+   "live": {
+    "n": 225,
+    "p50": 263.1,
+    "p95": 277.5,
+    "mean": 265.4
+   },
+   "to_bgr": {
+    "n": 225,
+    "p50": 16.9,
+    "p95": 19.0,
+    "mean": 17.1
+   },
+   "resize": {
+    "n": 225,
+    "p50": 11.6,
+    "p95": 15.1,
+    "mean": 11.7
+   },
+   "stage0_pre": {
+    "n": 225,
+    "p50": 13.6,
+    "p95": 15.1,
+    "mean": 13.8
+   },
+   "stage0_infer": {
+    "n": 225,
+    "p50": 219.8,
+    "p95": 231.6,
+    "mean": 222.4
+   },
+   "stage0_post": {
+    "n": 225,
+    "p50": 0.2,
+    "p95": 0.3,
+    "mean": 0.3
+   },
+   "logs": "bench_results\\Infinix_X663_20261025_094317_dq3",
+   "device": "Infinix_X663"
+  },
+  {
+   "config": "t8_1280",
+   "extras": {
+    "threads": 8,
+    "analysis_w": 1280,
+    "analysis_h": 960
+   },
+   "frames": 341,
+   "frame_size": [
+    "1280x960"
+   ],
+   "eval_fps": 5.58,
+   "cpu_cores_busy": 6.03,
+   "battery_pct": [
+    10,
+    10
+   ],
+   "battery_temp_c": [
+    35.6,
+    36.6
+   ],
+   "codes_pct": {
+    "NO_CARD": 100.0
+   },
+   "glare_reached_pct": 0.0,
+   "model_calls_per_frame": 1.0,
+   "live": {
+    "n": 341,
+    "p50": 176.6,
+    "p95": 190.8,
+    "mean": 177.6
+   },
+   "to_bgr": {
+    "n": 341,
+    "p50": 12.5,
+    "p95": 14.8,
+    "mean": 12.7
+   },
+   "resize": {
+    "n": 341,
+    "p50": 8.8,
+    "p95": 10.8,
+    "mean": 8.8
+   },
+   "stage0_pre": {
+    "n": 341,
+    "p50": 14.2,
+    "p95": 17.3,
+    "mean": 14.6
+   },
+   "stage0_infer": {
+    "n": 341,
+    "p50": 140.1,
+    "p95": 154.2,
+    "mean": 141.1
+   },
+   "stage0_post": {
+    "n": 341,
+    "p50": 0.3,
+    "p95": 0.4,
+    "mean": 0.3
+   },
+   "logs": "bench_results\\Infinix_X663_20261025_094317_dq3",
+   "device": "Infinix_X663"
+  },
+  {
+   "config": "t4_1280",
+   "extras": {
+    "threads": 4,
+    "analysis_w": 1280,
+    "analysis_h": 960
+   },
+   "frames": 296,
+   "frame_size": [
+    "1280x960"
+   ],
+   "eval_fps": 4.93,
+   "cpu_cores_busy": 4.06,
+   "battery_pct": [
+    10,
+    10
+   ],
+   "battery_temp_c": [
+    37.4,
+    38.0
+   ],
+   "codes_pct": {
+    "NO_CARD": 100.0
+   },
+   "glare_reached_pct": 0.0,
+   "model_calls_per_frame": 1.0,
+   "live": {
+    "n": 296,
+    "p50": 200.7,
+    "p95": 206.9,
+    "mean": 201.0
+   },
+   "to_bgr": {
+    "n": 296,
+    "p50": 12.7,
+    "p95": 14.1,
+    "mean": 12.8
+   },
+   "resize": {
+    "n": 296,
+    "p50": 8.9,
+    "p95": 11.1,
+    "mean": 9.0
+   },
+   "stage0_pre": {
+    "n": 296,
+    "p50": 14.3,
+    "p95": 17.7,
+    "mean": 14.6
+   },
+   "stage0_infer": {
+    "n": 296,
+    "p50": 164.1,
+    "p95": 167.6,
+    "mean": 164.1
+   },
+   "stage0_post": {
+    "n": 296,
+    "p50": 0.3,
+    "p95": 0.4,
+    "mean": 0.3
+   },
+   "logs": "bench_results\\Infinix_X663_20261025_094317_dq3",
+   "device": "Infinix_X663"
+  },
+  {
+   "config": "t8_i333",
+   "extras": {
+    "threads": 8,
+    "min_interval_ms": 333
+   },
+   "frames": 175,
+   "frame_size": [
+    "1600x1200"
+   ],
+   "eval_fps": 2.86,
+   "cpu_cores_busy": 3.23,
+   "battery_pct": [
+    10,
+    9
+   ],
+   "battery_temp_c": [
+    38.0,
+    38.6
+   ],
+   "codes_pct": {
+    "NO_CARD": 100.0
+   },
+   "glare_reached_pct": 0.0,
+   "model_calls_per_frame": 1.0,
+   "live": {
+    "n": 175,
+    "p50": 179.9,
+    "p95": 195.2,
+    "mean": 180.8
+   },
+   "to_bgr": {
+    "n": 175,
+    "p50": 17.3,
+    "p95": 20.1,
+    "mean": 17.6
+   },
+   "resize": {
+    "n": 175,
+    "p50": 8.9,
+    "p95": 12.1,
+    "mean": 9.2
+   },
+   "stage0_pre": {
+    "n": 175,
+    "p50": 13.8,
+    "p95": 19.2,
+    "mean": 14.7
+   },
+   "stage0_infer": {
+    "n": 175,
+    "p50": 137.2,
+    "p95": 149.8,
+    "mean": 138.8
+   },
+   "stage0_post": {
+    "n": 175,
+    "p50": 0.2,
+    "p95": 0.4,
+    "mean": 0.3
+   },
+   "logs": "bench_results\\Infinix_X663_20261025_094317_dq3",
+   "device": "Infinix_X663"
+  },
+  {
+   "config": "t4_i333",
+   "extras": {
+    "threads": 4,
+    "min_interval_ms": 333
+   },
+   "frames": 172,
+   "frame_size": [
+    "1600x1200"
+   ],
+   "eval_fps": 2.86,
+   "cpu_cores_busy": 2.49,
+   "battery_pct": [
+    9,
+    9
+   ],
+   "battery_temp_c": [
+    38.6,
+    38.4
+   ],
+   "codes_pct": {
+    "NO_CARD": 100.0
+   },
+   "glare_reached_pct": 0.0,
+   "model_calls_per_frame": 1.0,
+   "live": {
+    "n": 172,
+    "p50": 205.5,
+    "p95": 215.3,
+    "mean": 206.3
+   },
+   "to_bgr": {
+    "n": 172,
+    "p50": 17.7,
+    "p95": 19.9,
+    "mean": 17.9
+   },
+   "resize": {
+    "n": 172,
+    "p50": 8.3,
+    "p95": 12.8,
+    "mean": 9.0
+   },
+   "stage0_pre": {
+    "n": 172,
+    "p50": 14.1,
+    "p95": 17.7,
+    "mean": 14.5
+   },
+   "stage0_infer": {
+    "n": 172,
+    "p50": 164.1,
+    "p95": 170.6,
+    "mean": 164.4
+   },
+   "stage0_post": {
+    "n": 172,
+    "p50": 0.2,
+    "p95": 0.5,
+    "mean": 0.3
+   },
+   "logs": "bench_results\\Infinix_X663_20261025_094317_dq3",
+   "device": "Infinix_X663"
+  },
+  {
+   "config": "t8",
+   "extras": {
+    "threads": 8
+   },
+   "frames": 363,
+   "frame_size": [
+    "1600x1200"
+   ],
+   "eval_fps": 6.06,
+   "cpu_cores_busy": 6.32,
+   "battery_pct": [
+    9,
+    9
+   ],
+   "battery_temp_c": [
+    34.7,
+    36.6
+   ],
+   "codes_pct": {
+    "NO_CARD": 100.0
+   },
+   "glare_reached_pct": 0.0,
+   "model_calls_per_frame": 1.0,
+   "live": {
+    "n": 363,
+    "p50": 162.0,
+    "p95": 173.5,
+    "mean": 162.9
+   },
+   "to_bgr": {
+    "n": 363,
+    "p50": 2.9,
+    "p95": 4.3,
+    "mean": 3.1
+   },
+   "resize": {
+    "n": 363,
+    "p50": 11.0,
+    "p95": 13.1,
+    "mean": 10.8
+   },
+   "stage0_pre": {
+    "n": 363,
+    "p50": 11.9,
+    "p95": 14.2,
+    "mean": 12.2
+   },
+   "stage0_infer": {
+    "n": 363,
+    "p50": 135.5,
+    "p95": 147.2,
+    "mean": 136.4
+   },
+   "stage0_post": {
+    "n": 363,
+    "p50": 0.3,
+    "p95": 0.3,
+    "mean": 0.3
+   },
+   "logs": "bench_results\\Infinix_X663_20261025_095513_dq3",
+   "device": "Infinix_X663"
+  },
+  {
+   "config": "t8_i333",
+   "extras": {
+    "threads": 8,
+    "min_interval_ms": 333
+   },
+   "frames": 171,
+   "frame_size": [
+    "1600x1200"
+   ],
+   "eval_fps": 2.86,
+   "cpu_cores_busy": 3.2,
+   "battery_pct": [
+    9,
+    8
+   ],
+   "battery_temp_c": [
+    37.3,
+    37.4
+   ],
+   "codes_pct": {
+    "NO_CARD": 100.0
+   },
+   "glare_reached_pct": 0.0,
+   "model_calls_per_frame": 1.0,
+   "live": {
+    "n": 171,
+    "p50": 165.8,
+    "p95": 179.4,
+    "mean": 165.7
+   },
+   "to_bgr": {
+    "n": 171,
+    "p50": 2.9,
+    "p95": 3.6,
+    "mean": 2.9
+   },
+   "resize": {
+    "n": 171,
+    "p50": 8.2,
+    "p95": 13.8,
+    "mean": 9.0
+   },
+   "stage0_pre": {
+    "n": 171,
+    "p50": 13.1,
+    "p95": 17.5,
+    "mean": 13.7
+   },
+   "stage0_infer": {
+    "n": 171,
+    "p50": 139.0,
+    "p95": 151.1,
+    "mean": 139.7
+   },
+   "stage0_post": {
+    "n": 171,
+    "p50": 0.3,
+    "p95": 0.3,
+    "mean": 0.3
+   },
+   "logs": "bench_results\\Infinix_X663_20261025_095513_dq3",
+   "device": "Infinix_X663"
+  },
+  {
+   "config": "card",
+   "extras": {},
+   "frames": 310,
+   "frame_size": [
+    "1600x1200"
+   ],
+   "eval_fps": 3.45,
+   "cpu_cores_busy": 4.67,
+   "battery_pct": [
+    8,
+    7
+   ],
+   "battery_temp_c": [
+    36.0,
+    37.8
+   ],
+   "codes_pct": {
+    "CUT_OFF": 55.5,
+    "NO_CARD": 20.0,
+    "TOO_FAR": 14.5,
+    "GLARE": 7.4,
+    "BLUR": 1.6,
+    "PASS": 1.0
+   },
+   "glare_reached_pct": 8.4,
+   "model_calls_per_frame": 1.084,
+   "live": {
+    "n": 310,
+    "p50": 192.8,
+    "p95": 735.6,
+    "mean": 241.7
+   },
+   "to_bgr": {
+    "n": 310,
+    "p50": 3.3,
+    "p95": 5.1,
+    "mean": 3.6
+   },
+   "resize": {
+    "n": 310,
+    "p50": 11.4,
+    "p95": 14.4,
+    "mean": 11.4
+   },
+   "stage0_pre": {
+    "n": 310,
+    "p50": 12.0,
+    "p95": 15.4,
+    "mean": 12.5
+   },
+   "stage0_infer": {
+    "n": 310,
+    "p50": 156.9,
+    "p95": 171.8,
+    "mean": 157.5
+   },
+   "stage0_post": {
+    "n": 310,
+    "p50": 6.6,
+    "p95": 9.2,
+    "mean": 6.3
+   },
+   "rectify": {
+    "n": 31,
+    "p50": 12.3,
+    "p95": 18.5,
+    "mean": 12.7
+   },
+   "lighting": {
+    "n": 31,
+    "p50": 1.3,
+    "p95": 2.7,
+    "mean": 1.4
+   },
+   "blur": {
+    "n": 31,
+    "p50": 11.2,
+    "p95": 14.7,
+    "mean": 11.8
+   },
+   "fft": {
+    "n": 31,
+    "p50": 110.1,
+    "p95": 166.8,
+    "mean": 121.4
+   },
+   "glare_pre": {
+    "n": 26,
+    "p50": 11.3,
+    "p95": 14.8,
+    "mean": 11.5
+   },
+   "glare_infer": {
+    "n": 26,
+    "p50": 400.2,
+    "p95": 429.6,
+    "mean": 406.1
+   },
+   "glare_post": {
+    "n": 26,
+    "p50": 4.2,
+    "p95": 7.0,
+    "mean": 4.6
+   },
+   "logs": "bench_results\\Infinix_X663_20261025_100206_dq3",
+   "device": "Infinix_X663"
+  },
+  {
+   "config": "t8",
+   "extras": {
+    "threads": 8
+   },
+   "frames": 447,
+   "frame_size": [
+    "1600x1200"
+   ],
+   "eval_fps": 7.33,
+   "cpu_cores_busy": 5.78,
+   "battery_pct": [
+    87,
+    86
+   ],
+   "battery_temp_c": [
+    24.7,
+    25.2
+   ],
+   "codes_pct": {
+    "NO_CARD": 100.0
+   },
+   "glare_reached_pct": 0.0,
+   "model_calls_per_frame": 1.0,
+   "memory_mb": {
+    "rss": 304.5,
+    "peak_rss": 397.1,
+    "pss": 178.5
+   },
+   "live": {
+    "n": 447,
+    "p50": 134.2,
+    "p95": 146.8,
+    "mean": 135.1
+   },
+   "to_bgr": {
+    "n": 447,
+    "p50": 3.0,
+    "p95": 4.6,
+    "mean": 3.1
+   },
+   "resize": {
+    "n": 447,
+    "p50": 9.3,
+    "p95": 11.8,
+    "mean": 9.1
+   },
+   "stage0_pre": {
+    "n": 447,
+    "p50": 10.5,
+    "p95": 13.6,
+    "mean": 10.7
+   },
+   "stage0_infer": {
+    "n": 447,
+    "p50": 110.8,
+    "p95": 123.3,
+    "mean": 111.7
+   },
+   "stage0_post": {
+    "n": 447,
+    "p50": 0.2,
+    "p95": 0.3,
+    "mean": 0.2
+   },
+   "logs": "bench_results\\Infinix_X6853_20261128_124225_dq3",
+   "device": "Infinix_X6853"
+  },
+  {
+   "config": "card",
+   "extras": {},
+   "frames": 212,
+   "frame_size": [
+    "1600x1200"
+   ],
+   "eval_fps": 2.35,
+   "cpu_cores_busy": 2.45,
+   "battery_pct": [
+    88,
+    88
+   ],
+   "battery_temp_c": [
+    24.9,
+    26.7
+   ],
+   "codes_pct": {
+    "NO_CARD": 51.4,
+    "TOO_FAR": 23.6,
+    "CUT_OFF": 18.4,
+    "PASS": 2.4,
+    "BACK_FACE": 1.9,
+    "BLUR": 1.9,
+    "GLARE": 0.5
+   },
+   "glare_reached_pct": 2.8,
+   "model_calls_per_frame": 1.028,
+   "memory_mb": {
+    "rss": 397.2,
+    "peak_rss": 494.3,
+    "pss": 338.8
+   },
+   "live": {
+    "n": 212,
+    "p50": 217.8,
+    "p95": 431.9,
+    "mean": 251.7
+   },
+   "to_bgr": {
+    "n": 212,
+    "p50": 3.7,
+    "p95": 9.2,
+    "mean": 4.5
+   },
+   "resize": {
+    "n": 212,
+    "p50": 12.4,
+    "p95": 20.8,
+    "mean": 12.8
+   },
+   "stage0_pre": {
+    "n": 212,
+    "p50": 15.7,
+    "p95": 21.8,
+    "mean": 15.7
+   },
+   "stage0_infer": {
+    "n": 212,
+    "p50": 179.9,
+    "p95": 274.7,
+    "mean": 195.4
+   },
+   "stage0_post": {
+    "n": 212,
+    "p50": 4.0,
+    "p95": 14.3,
+    "mean": 4.9
+   },
+   "rectify": {
+    "n": 10,
+    "p50": 13.7,
+    "p95": 25.2,
+    "mean": 13.9
+   },
+   "lighting": {
+    "n": 10,
+    "p50": 1.6,
+    "p95": 10.2,
+    "mean": 2.7
+   },
+   "blur": {
+    "n": 10,
+    "p50": 12.6,
+    "p95": 52.9,
+    "mean": 18.0
+   },
+   "fft": {
+    "n": 5,
+    "p50": 62.4,
+    "p95": 97.4,
+    "mean": 60.8
+   },
+   "glare_pre": {
+    "n": 6,
+    "p50": 13.0,
+    "p95": 20.4,
+    "mean": 13.6
+   },
+   "glare_infer": {
+    "n": 6,
+    "p50": 491.8,
+    "p95": 829.2,
+    "mean": 508.9
+   },
+   "glare_post": {
+    "n": 6,
+    "p50": 5.0,
+    "p95": 17.9,
+    "mean": 7.2
+   },
+   "captures": {
+    "FAIL": 4,
+    "PASS": 1
+   },
+   "capture_ms": {
+    "n": 5,
+    "p50": 250.8,
+    "p95": 591.2,
+    "mean": 350.8
+   },
+   "capture_finalize": {
+    "n": 5,
+    "p50": 69.3,
+    "p95": 284.0,
+    "mean": 120.2
+   },
+   "capture_ori_infer": {
+    "n": 5,
+    "p50": 25.0,
+    "p95": 56.1,
+    "mean": 33.8
+   },
+   "capture_stage1_infer": {
+    "n": 5,
+    "p50": 164.8,
+    "p95": 356.7,
+    "mean": 206.1
+   },
+   "logs": "bench_results\\Infinix_X6853_20261128_130026_dq3",
+   "device": "Infinix_X6853"
+  },
+  {
+   "config": "t8",
+   "extras": {
+    "threads": 8
+   },
+   "frames": 192,
+   "frame_size": [
+    "1600x1200"
+   ],
+   "eval_fps": 6.39,
+   "cpu_cores_busy": 4.94,
+   "battery_pct": [
+    82,
+    82
+   ],
+   "battery_temp_c": [
+    25.4,
+    25.9
+   ],
+   "codes_pct": {
+    "NO_CARD": 100.0
+   },
+   "glare_reached_pct": 0.0,
+   "model_calls_per_frame": 1.0,
+   "memory_mb": {
+    "rss": 471.8,
+    "peak_rss": 566.0,
+    "pss": 348.6
+   },
+   "live": {
+    "n": 192,
+    "p50": 143.8,
+    "p95": 210.9,
+    "mean": 154.9
+   },
+   "to_bgr": {
+    "n": 192,
+    "p50": 3.2,
+    "p95": 5.7,
+    "mean": 3.4
+   },
+   "resize": {
+    "n": 192,
+    "p50": 9.8,
+    "p95": 14.4,
+    "mean": 10.0
+   },
+   "stage0_pre": {
+    "n": 192,
+    "p50": 10.8,
+    "p95": 21.9,
+    "mean": 12.5
+   },
+   "stage0_infer": {
+    "n": 192,
+    "p50": 114.6,
+    "p95": 184.1,
+    "mean": 128.5
+   },
+   "stage0_post": {
+    "n": 192,
+    "p50": 0.2,
+    "p95": 0.8,
+    "mean": 0.3
+   },
+   "logs": "bench_results\\Infinix_X6853_20261128_235945_dq3",
+   "device": "Infinix_X6853"
+  },
+  {
+   "config": "t8",
+   "extras": {
+    "threads": 8
+   },
+   "frames": 445,
+   "frame_size": [
+    "1600x1200"
+   ],
+   "eval_fps": 7.31,
+   "cpu_cores_busy": 5.73,
+   "battery_pct": [
+    82,
+    81
+   ],
+   "battery_temp_c": [
+    26.1,
+    27.1
+   ],
+   "codes_pct": {
+    "NO_CARD": 100.0
+   },
+   "glare_reached_pct": 0.0,
+   "model_calls_per_frame": 1.0,
+   "memory_mb": {
+    "rss": 489.3,
+    "peak_rss": 586.0,
+    "pss": 359.8
+   },
+   "live": {
+    "n": 445,
+    "p50": 133.2,
+    "p95": 153.0,
+    "mean": 135.2
+   },
+   "to_bgr": {
+    "n": 445,
+    "p50": 2.8,
+    "p95": 4.6,
+    "mean": 2.9
+   },
+   "resize": {
+    "n": 445,
+    "p50": 8.7,
+    "p95": 11.4,
+    "mean": 8.7
+   },
+   "stage0_pre": {
+    "n": 445,
+    "p50": 9.8,
+    "p95": 25.0,
+    "mean": 12.6
+   },
+   "stage0_infer": {
+    "n": 445,
+    "p50": 109.9,
+    "p95": 119.9,
+    "mean": 110.5
+   },
+   "stage0_post": {
+    "n": 445,
+    "p50": 0.2,
+    "p95": 1.0,
+    "mean": 0.3
+   },
+   "logs": "bench_results\\Infinix_X6853_20261129_000134_dq3",
+   "device": "Infinix_X6853"
+  }
+ ]
+}

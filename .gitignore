@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+__pycache__/
+*.pt
+*.safetensors
+*.onnx
+datasets/
+Testing_samples/
+failure_cases/
+parity_data/
+tmp/
+*.keystore
+*.jks

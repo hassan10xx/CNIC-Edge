@@ -1,0 +1,9 @@
+model,runtime,maths,threads,xnn_flags,avg_ms,min_ms,max_ms,p50_ms,p95_ms,init_ms,first_ms,peak_rss_mb,fully_accelerated
+glare_512_fp16.tflite,litert-2.3.0,forced_fp16,4,0x7,461.23,409.88,516.44,454.39,515.18,36.36,568.62,141.0,0
+glare_512_fp16.tflite,litert-2.3.0,forced_fp16,8,0x7,331.85,316.71,371.46,329.85,355.31,44.20,462.01,140.3,0
+glare_512_fp32.tflite,litert-2.3.0,forced_fp16,4,0x7,482.65,410.11,520.28,506.70,517.13,57.06,554.31,152.6,0
+glare_512_fp32.tflite,litert-2.3.0,forced_fp16,8,0x7,470.39,423.67,582.81,472.25,523.24,60.12,491.62,152.0,0
+glare_512_fp16.tflite,litert-2.3.0,default,4,0x3,884.77,841.69,1444.30,860.35,999.55,161.28,1102.21,214.2,0
+glare_512_fp16.tflite,litert-2.3.0,default,8,0x3,878.18,757.04,1231.79,874.55,978.44,80.09,1069.37,214.1,0
+glare_512_fp32.tflite,litert-2.3.0,default,4,0x3,864.68,837.64,950.68,857.02,910.55,46.17,1078.40,220.9,0
+glare_512_fp32.tflite,litert-2.3.0,default,8,0x3,885.91,790.26,1150.44,888.19,1060.67,46.64,1002.19,220.8,0

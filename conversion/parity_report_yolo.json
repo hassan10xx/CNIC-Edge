@@ -1,0 +1,111 @@
+[
+ {
+  "model": "yoloseggg.pt (rect letterbox)",
+  "n": 10,
+  "flips": 0,
+  "max_conf_diff": 0.0281369686126709,
+  "min_box_iou": 0.9787375330924988
+ },
+ {
+  "model": "stage0_seg_640_fp16.onnx",
+  "n": 10,
+  "flips": 0,
+  "max_conf_diff": 0.0006990432739257812,
+  "min_box_iou": 0.9986085295677185,
+  "min_mask_iou": 0.9978263061771
+ },
+ {
+  "model": "stage0_seg_640_fp16.tflite",
+  "n": 10,
+  "flips": 0,
+  "max_conf_diff": 0.0003178715705871582,
+  "min_box_iou": 0.9995473623275757,
+  "min_mask_iou": 0.9999563549867155
+ },
+ {
+  "model": "stage0_seg_640_fp32.onnx",
+  "n": 10,
+  "flips": 0,
+  "max_conf_diff": 3.5762786865234375e-07,
+  "min_box_iou": 0.9999979138374329,
+  "min_mask_iou": 1.0
+ },
+ {
+  "model": "stage0_seg_640_fp32.tflite",
+  "n": 10,
+  "flips": 0,
+  "max_conf_diff": 3.5762786865234375e-07,
+  "min_box_iou": 0.9999984502792358,
+  "min_mask_iou": 1.0
+ },
+ {
+  "model": "orientation_classifier.pt (rect letterbox)",
+  "n": 40,
+  "flips": 0,
+  "max_conf_diff": 0.0
+ },
+ {
+  "model": "orient_cls_224_fp16.onnx",
+  "n": 40,
+  "flips": 0,
+  "max_conf_diff": 0.0030807852745056152
+ },
+ {
+  "model": "orient_cls_224_fp16.tflite",
+  "n": 40,
+  "flips": 0,
+  "max_conf_diff": 0.0011480450630187988
+ },
+ {
+  "model": "orient_cls_224_fp32.onnx",
+  "n": 40,
+  "flips": 0,
+  "max_conf_diff": 2.205371856689453e-06
+ },
+ {
+  "model": "orient_cls_224_fp32.tflite",
+  "n": 40,
+  "flips": 0,
+  "max_conf_diff": 8.344650268554688e-07
+ },
+ {
+  "model": "stage_1.pt (rect letterbox)",
+  "n": 8,
+  "flips": 2,
+  "max_conf_diff": 0.21845102310180664,
+  "min_box_iou": 0.7075953483581543,
+  "fields_changed": [
+   "CNIC-HHMI",
+   "idate",
+   "name"
+  ]
+ },
+ {
+  "model": "stage1_det_640_fp16.onnx",
+  "n": 8,
+  "flips": 0,
+  "max_conf_diff": 0.004395961761474609,
+  "min_box_iou": 0.9915905594825745
+ },
+ {
+  "model": "stage1_det_640_fp16.tflite",
+  "n": 8,
+  "flips": 0,
+  "max_conf_diff": 0.0018680095672607422,
+  "min_box_iou": 0.9991714358329773
+ },
+ {
+  "model": "stage1_det_640_fp32.onnx",
+  "n": 8,
+  "flips": 0,
+  "max_conf_diff": 5.364418029785156e-06,
+  "min_box_iou": 0.9999973177909851
+ },
+ {
+  "model": "stage1_det_640_fp32.tflite",
+  "n": 8,
+  "flips": 0,
+  "max_conf_diff": 3.2186508178710938e-06,
+  "min_box_iou": 0.9999966621398926
+ }
+]

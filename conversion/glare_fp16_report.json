@@ -1,0 +1,31 @@
+{
+ "n_test": 138,
+ "cpu_avx512fp16": false,
+ "rows": [
+  {
+   "model": "glare_512_fp32.tflite",
+   "MB": 15.37,
+   "io": "float32->float32",
+   "test_glare_iou": 0.6278243307167287,
+   "test_glare_dice": 0.771366195810943,
+   "op_types": 19,
+   "non_builtin": [],
+   "ms_kaggle_cpu": 158.0
+  },
+  {
+   "model": "glare_512_fp16.tflite",
+   "MB": 8.04,
+   "io": "float32->float32",
+   "test_glare_iou": 0.6278333272476281,
+   "test_glare_dice": 0.7713729860896518,
+   "op_types": 20,
+   "non_builtin": [],
+   "ms_kaggle_cpu": 159.9,
+   "mean_abs_vs_fp32": 2.078860779874958e-05,
+   "max_abs_vs_fp32": 0.008116960525512695,
+   "min_mask_iou_vs_fp32": 0.9945681694731124,
+   "max_cov_shift_vs_fp32": 0.0001271565755208287,
+   "glare_verdict_flips_vs_fp32": []
+  }
+ ]
+}

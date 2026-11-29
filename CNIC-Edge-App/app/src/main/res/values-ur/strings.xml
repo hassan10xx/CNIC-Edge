@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Urdu: a draft written with the English text; needs a native reader's review before release. -->
+<resources>
+    <!-- Home -->
+    <string name="home_title">اپنے شناختی کارڈ کی تصدیق کریں</string>
+    <string name="home_sub">جانچ آپ کے فون پر ہی ہوتی ہے۔ کچھ بھی اپ لوڈ نہیں ہوتا۔</string>
+    <string name="scan_camera">کیمرے سے اسکین کریں</string>
+    <string name="choose_gallery">گیلری سے تصویر چنیں</string>
+    <string name="tips_title">اچھے اسکین کے لیے</string>
+    <string name="tip_light">اچھی اور یکساں روشنی استعمال کریں</string>
+    <string name="tip_flat">کارڈ کو ہموار سطح پر رکھیں</string>
+    <string name="tip_fill">کارڈ کو فریم میں پورا لائیں</string>
+    <string name="load_failed">ایپ جانچ شروع نہیں کر سکی۔ ایپ دوبارہ انسٹال کریں۔</string>
+
+    <!-- Camera -->
+    <string name="camera_title">شناختی کارڈ کا سامنے والا رخ</string>
+    <string name="camera_helper">کارڈ واضح ہوتے ہی تصویر خود بخود لی جائے گی</string>
+    <string name="camera_helper_torch">ٹارچ سے کارڈ پر چمک آ سکتی ہے۔ کارڈ کو تھوڑا ترچھا رکھیں</string>
+    <string name="getting_ready">تیاری ہو رہی ہے…</string>
+    <string name="hold_steady">ساکن رکھیں</string>
+    <string name="close">بند کریں</string>
+    <string name="torch_on">ٹارچ آن کریں</string>
+    <string name="torch_off">ٹارچ بند کریں</string>
+    <string name="perm_title">کیمرے کی اجازت درکار ہے</string>
+    <string name="perm_body">CNIC-Edge کیمرہ صرف اسی فون پر آپ کا کارڈ جانچنے کے لیے استعمال کرتا ہے۔ کچھ بھی اپ لوڈ نہیں ہوتا۔</string>
+    <string name="perm_allow">کیمرے کی اجازت دیں</string>
+    <string name="perm_settings">سیٹنگز کھولیں</string>
+
+    <!-- Live guidance -->
+    <string name="live_no_card">شناختی کارڈ فریم میں رکھیں</string>
+    <string name="live_back_face">کارڈ پلٹ کر سامنے والا رخ دکھائیں</string>
+    <string name="live_cut_off">پیچھے ہٹیں تاکہ پورا کارڈ نظر آئے</string>
+    <string name="live_too_far">قریب آئیں</string>
+    <string name="live_too_close">تھوڑا پیچھے ہٹیں</string>
+    <string name="live_tilted">کارڈ کو سیدھا اور ہموار رکھیں</string>
+    <string name="live_not_centered">کارڈ کو فریم کے درمیان میں رکھیں</string>
+    <string name="live_glare">چمک ہٹانے کے لیے کارڈ کو تھوڑا ترچھا کریں</string>
+    <string name="live_dark">بہتر روشنی میں آئیں</string>
+    <string name="live_bright">روشنی بہت تیز ہے۔ براہِ راست روشنی سے ہٹیں</string>
+    <string name="live_occluded">انگلیاں کارڈ سے ہٹائیں</string>
+    <string name="live_blur">ہاتھ ساکن رکھیں۔ تصویر دھندلی ہے</string>
+    <string name="live_low_res">قریب آئیں تاکہ تحریر پڑھی جا سکے</string>
+    <string name="live_upscaled">تصویر کا معیار کم ہے۔ دوبارہ کوشش کریں</string>
+
+    <!-- Photo from the gallery -->
+    <string name="photo_no_card">اس تصویر میں شناختی کارڈ نہیں ملا۔</string>
+    <string name="photo_back_face">یہ کارڈ کا پچھلا رخ ہے۔ سامنے والے رخ کی تصویر چنیں۔</string>
+    <string name="photo_cut_off">کارڈ کا کچھ حصہ کٹا ہوا ہے۔ ایسی تصویر چنیں جس میں پورا کارڈ نظر آئے۔</string>
+    <string name="photo_too_far">اس تصویر میں کارڈ بہت چھوٹا ہے۔ قریب سے لی گئی تصویر چنیں۔</string>
+    <string name="photo_too_close">کارڈ اس تصویر کے کناروں کے بہت قریب ہے۔</string>
+    <string name="photo_tilted">کارڈ ترچھا ہے۔ سیدھی لی گئی تصویر چنیں۔</string>
+    <string name="photo_not_centered">کارڈ اس تصویر کے درمیان میں نہیں ہے۔</string>
+    <string name="photo_glare">کارڈ پر چمک ہے۔</string>
+    <string name="photo_dark">تصویر بہت تاریک ہے۔</string>
+    <string name="photo_bright">تصویر بہت روشن ہے۔</string>
+    <string name="photo_occluded">کوئی چیز کارڈ کے کچھ حصے کو ڈھانپ رہی ہے۔</string>
+    <string name="photo_blur">تصویر دھندلی ہے۔</string>
+    <string name="photo_low_res">تصویر کی ریزولوشن اتنی کم ہے کہ کارڈ پڑھا نہیں جا سکتا۔</string>
+    <string name="photo_upscaled">تصویر بڑی کی گئی یا ترمیم شدہ لگتی ہے۔ اصل تصویر استعمال کریں۔</string>
+    <string name="photo_unreadable">یہ فائل تصویر کے طور پر نہیں کھل سکی۔</string>
+
+    <!-- Processing -->
+    <string name="processing_title">آپ کا کارڈ جانچا جا رہا ہے</string>
+    <string name="step_straighten">تصویر سیدھی کی جا رہی ہے</string>
+    <string name="step_layout">کارڈ کی ترتیب پڑھی جا رہی ہے</string>
+    <string name="step_fields">تمام خانے جانچے جا رہے ہیں</string>
+
+    <!-- Result -->
+    <string name="result_verified">کارڈ کی تصدیق ہو گئی</string>
+    <string name="card_smart">اسمارٹ شناختی کارڈ · سامنے کا رخ</string>
+    <string name="card_legacy">شناختی کارڈ (پرانا ڈیزائن) · سامنے کا رخ</string>
+    <string name="found_title">کارڈ پر موجود</string>
+    <string name="done">ٹھیک ہے</string>
+    <string name="scan_another">ایک اور کارڈ اسکین کریں</string>
+    <string name="result_failed_title">اس کارڈ کی تصدیق نہیں ہو سکی</string>
+    <string name="photo_failed_title">یہ تصویر استعمال نہیں ہو سکتی</string>
+    <string name="missing_fields">یہ چیزیں نہیں ملیں: %1$s۔</string>
+    <string name="missing_hint">یقینی بنائیں کہ کارڈ کا پورا سامنے والا رخ نظر آ رہا ہو۔</string>
+    <string name="result_glare_title">چمک کارڈ کا کچھ حصہ چھپا رہی ہے</string>
+    <string name="glare_hint">کارڈ کو تھوڑا ترچھا کریں یا ٹارچ بند کریں، پھر دوبارہ کوشش کریں۔</string>
+    <string name="try_again">دوبارہ کوشش کریں</string>
+    <string name="back_home">ہوم پر واپس جائیں</string>
+    <string name="choose_another">دوسری تصویر چنیں</string>
+    <string name="use_camera">اس کے بجائے کیمرہ استعمال کریں</string>
+    <string name="card_image">کارڈ کی سیدھی کی گئی تصویر</string>
+
+    <!-- Printed fields -->
+    <string name="field_header">کارڈ کا عنوان</string>
+    <string name="field_name">نام</string>
+    <string name="field_fname">والد کا نام</string>
+    <string name="field_gender">جنس</string>
+    <string name="field_country">ملکِ قیام</string>
+    <string name="field_id">شناختی نمبر</string>
+    <string name="field_bdate">تاریخِ پیدائش</string>
+    <string name="field_idate">تاریخِ اجراء</string>
+    <string name="field_edate">تاریخِ تنسیخ</string>
+    <string name="field_picture">تصویر</string>
+    <string name="field_signature">دستخط</string>
+    <string name="field_nadra_logo">نادرا کا نشان</string>
+    <string name="field_pak_logo">پاکستان کا نشان</string>
+</resources>

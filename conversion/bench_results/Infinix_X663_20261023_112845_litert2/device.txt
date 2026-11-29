@@ -1,0 +1,5 @@
+tool=LiteRT 2.x benchmark_model (storage.googleapis.com/litert/binaries/latest, built 2026-09-28)
+ro.product.model=Infinix X663
+ro.soc.model=MT6769H
+ro.build.version.release=12
+battery_level=19

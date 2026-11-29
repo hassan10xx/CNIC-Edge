@@ -1,0 +1,41 @@
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0xb400007376e1c4e0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [benchmark_litert_model.cc:323] Loading model from: /data/local/tmp/cnic_lt2/glare_512_fp32.tflite
+INFO: [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+INFO: Initialized TensorFlow Lite runtime.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+VERBOSE: Replacing 736 out of 738 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 5 partitions for subgraph 0 (main).
+INFO: [benchmark_litert_model.h:89] 
+========== BENCHMARK RESULTS ==========
+INFO: [benchmark_litert_model.h:92] Signature name:       serving_default
+INFO: [benchmark_litert_model.h:94] Model initialization: 82.06 ms
+INFO: [benchmark_litert_model.h:96] Warmup (first):       1766.22 ms
+INFO: [benchmark_litert_model.h:98] Warmup (avg):         1245.99 ms (5 runs)
+INFO: [benchmark_litert_model.h:100] Inference (avg):      1126.36 ms (50 runs)
+INFO: [benchmark_litert_model.h:104] Inference (min):      1094.83 ms
+INFO: [benchmark_litert_model.h:106] Inference (max):      1405.99 ms
+INFO: [benchmark_litert_model.h:108] Inference (std):      47.06
+INFO: [benchmark_litert_model.h:115] Throughput:           2.66 MB/s
+INFO: [benchmark_litert_model.h:124] 
+Memory Usage:
+INFO: [benchmark_litert_model.h:126] Init footprint:       35.45 MB
+INFO: [benchmark_litert_model.h:128] Overall footprint:    212.39 MB
+INFO: [benchmark_litert_model.h:132] Peak memory:          243.39 MB
+INFO: [benchmark_litert_model.h:138] ======================================
+
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0xb400007376e1c4e0, name=CpuAccelerator
+INFO: STARTING!
+INFO: Log parameter values verbosely: [0]
+INFO: Min num runs: [50]
+INFO: Num threads: [2]
+INFO: Min warmup runs: [5]
+INFO: Report the peak memory footprint: [1]
+INFO: The input model file size (MB): 15.3728
+INFO: Initialized session in 82.056ms.
+INFO: Running benchmark for at least 5 iterations and at least 0.5 seconds but terminate if exceeding 150 seconds.
+INFO: count=5 first=1766223 curr=1126446 min=1103541 max=1766223 avg=1.24599e+06 std=260232 p5=1103541 median=1120880 p95=1766223
+
+INFO: Running benchmark for at least 50 iterations and at least 1 seconds but terminate if exceeding 150 seconds.
+INFO: count=50 first=1146837 curr=1119704 min=1094828 max=1405992 avg=1.12636e+06 std=47059 p5=1097824 median=1114648 p95=1172082
+

@@ -1,0 +1,1 @@
+init_ms=144.85 first_ms=300.84 avg_ms=251.39 min_ms=248.81 max_ms=267.68 p50_ms=250.90 p95_ms=254.78 peak_rss_mb=184.9 out_shapes=1x40x8400;1x32x160x160

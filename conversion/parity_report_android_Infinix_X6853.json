@@ -1,0 +1,969 @@
+{
+ "device": "Infinix X6853",
+ "threads": 8,
+ "glare": [
+  {
+   "model": "glare_512_fp16.onnx",
+   "runtime": "onnxruntime",
+   "maths": "default",
+   "max_abs": 0.04525020718574524,
+   "mean_abs": 0.0013765617040917277,
+   "min_mask_iou": 0.0,
+   "max_cov_diff": 0.035734953703703706,
+   "verdict_flips": [],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 0.9966,
+     "cov_ref": 0.0717,
+     "cov": 0.0716
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 0.0,
+     "cov_ref": 0.0,
+     "cov": 0.0
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 0.9958,
+     "cov_ref": 0.0153,
+     "cov": 0.0154
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 0.9888,
+     "cov_ref": 0.058,
+     "cov": 0.0577
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 0.9663,
+     "cov_ref": 0.0406,
+     "cov": 0.0397
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 0.9953,
+     "cov_ref": 0.0712,
+     "cov": 0.0709
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 0.993,
+     "cov_ref": 0.0539,
+     "cov": 0.0538
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 0.9917,
+     "cov_ref": 0.1191,
+     "cov": 0.1186
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 0.9782,
+     "cov_ref": 0.0435,
+     "cov": 0.0429
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 0.9866,
+     "cov_ref": 0.1282,
+     "cov": 0.1265
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 0.5141,
+     "cov_ref": 0.0735,
+     "cov": 0.0378
+    }
+   ]
+  },
+  {
+   "model": "glare_512_fp16.tflite",
+   "runtime": "litert",
+   "maths": "default",
+   "max_abs": 0.004900485277175903,
+   "mean_abs": 0.00012403159053064883,
+   "min_mask_iou": 0.9517993278137552,
+   "max_cov_diff": 0.0035445601851851888,
+   "verdict_flips": [],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 0.9987,
+     "cov_ref": 0.0717,
+     "cov": 0.0718
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0,
+     "cov": 0.0
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 0.9989,
+     "cov_ref": 0.0153,
+     "cov": 0.0153
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 0.9978,
+     "cov_ref": 0.058,
+     "cov": 0.058
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 0.9991,
+     "cov_ref": 0.0406,
+     "cov": 0.0406
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 0.9996,
+     "cov_ref": 0.0712,
+     "cov": 0.0712
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 0.9984,
+     "cov_ref": 0.0539,
+     "cov": 0.0538
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 0.9995,
+     "cov_ref": 0.1191,
+     "cov": 0.1191
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 0.9981,
+     "cov_ref": 0.0435,
+     "cov": 0.0435
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 0.9995,
+     "cov_ref": 0.1282,
+     "cov": 0.1281
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 0.9518,
+     "cov_ref": 0.0735,
+     "cov": 0.07
+    }
+   ]
+  },
+  {
+   "model": "glare_512_fp16.tflite",
+   "runtime": "litert",
+   "maths": "forced_fp16",
+   "max_abs": 0.05567541718482971,
+   "mean_abs": 0.001079295645467937,
+   "min_mask_iou": 0.9196787148594378,
+   "max_cov_diff": 0.002760898919753091,
+   "verdict_flips": [],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 0.9969,
+     "cov_ref": 0.0717,
+     "cov": 0.0717
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0,
+     "cov": 0.0
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 0.9968,
+     "cov_ref": 0.0153,
+     "cov": 0.0153
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 0.9915,
+     "cov_ref": 0.058,
+     "cov": 0.0579
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 0.9829,
+     "cov_ref": 0.0406,
+     "cov": 0.0404
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 0.9968,
+     "cov_ref": 0.0712,
+     "cov": 0.071
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 0.9915,
+     "cov_ref": 0.0539,
+     "cov": 0.0536
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 0.9847,
+     "cov_ref": 0.1191,
+     "cov": 0.1176
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 0.9761,
+     "cov_ref": 0.0435,
+     "cov": 0.0432
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 0.9847,
+     "cov_ref": 0.1282,
+     "cov": 0.1263
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 0.9197,
+     "cov_ref": 0.0735,
+     "cov": 0.0763
+    }
+   ]
+  },
+  {
+   "model": "glare_512_fp32.onnx",
+   "runtime": "onnxruntime",
+   "maths": "default",
+   "max_abs": 6.318092346191406e-06,
+   "mean_abs": 1.3977418689137266e-07,
+   "min_mask_iou": 1.0,
+   "max_cov_diff": 0.0,
+   "verdict_flips": [],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0717,
+     "cov": 0.0717
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0,
+     "cov": 0.0
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0153,
+     "cov": 0.0153
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.058,
+     "cov": 0.058
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0406,
+     "cov": 0.0406
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0712,
+     "cov": 0.0712
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0539,
+     "cov": 0.0539
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.1191,
+     "cov": 0.1191
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0435,
+     "cov": 0.0435
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.1282,
+     "cov": 0.1282
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0735,
+     "cov": 0.0735
+    }
+   ]
+  },
+  {
+   "model": "glare_512_fp32.tflite",
+   "runtime": "litert",
+   "maths": "default",
+   "max_abs": 4.649162292480469e-06,
+   "mean_abs": 1.2481585542900575e-07,
+   "min_mask_iou": 1.0,
+   "max_cov_diff": 0.0,
+   "verdict_flips": [],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0717,
+     "cov": 0.0717
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0,
+     "cov": 0.0
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0153,
+     "cov": 0.0153
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.058,
+     "cov": 0.058
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0406,
+     "cov": 0.0406
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0712,
+     "cov": 0.0712
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0539,
+     "cov": 0.0539
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.1191,
+     "cov": 0.1191
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0435,
+     "cov": 0.0435
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.1282,
+     "cov": 0.1282
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0735,
+     "cov": 0.0735
+    }
+   ]
+  },
+  {
+   "model": "glare_512_fp32.tflite",
+   "runtime": "litert",
+   "maths": "forced_fp16",
+   "max_abs": 0.05567541718482971,
+   "mean_abs": 0.001079295645467937,
+   "min_mask_iou": 0.9196787148594378,
+   "max_cov_diff": 0.002760898919753091,
+   "verdict_flips": [],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 0.9969,
+     "cov_ref": 0.0717,
+     "cov": 0.0717
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0,
+     "cov": 0.0
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 0.9968,
+     "cov_ref": 0.0153,
+     "cov": 0.0153
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 0.9915,
+     "cov_ref": 0.058,
+     "cov": 0.0579
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 0.9829,
+     "cov_ref": 0.0406,
+     "cov": 0.0404
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 0.9968,
+     "cov_ref": 0.0712,
+     "cov": 0.071
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 0.9915,
+     "cov_ref": 0.0539,
+     "cov": 0.0536
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 0.9847,
+     "cov_ref": 0.1191,
+     "cov": 0.1176
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 0.9761,
+     "cov_ref": 0.0435,
+     "cov": 0.0432
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 0.9847,
+     "cov_ref": 0.1282,
+     "cov": 0.1263
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 0.9197,
+     "cov_ref": 0.0735,
+     "cov": 0.0763
+    }
+   ]
+  },
+  {
+   "model": "glare_512_int8.tflite",
+   "runtime": "litert",
+   "maths": "default",
+   "max_abs": 0.9835809469223022,
+   "mean_abs": 0.047682806849479675,
+   "min_mask_iou": 0.008064516129032258,
+   "max_cov_diff": 0.08798021788990827,
+   "verdict_flips": [
+    "legacy_front (1).jpg",
+    "smart_front.jpeg"
+   ],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 0.8877,
+     "cov_ref": 0.0717,
+     "cov": 0.0681
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 0.0081,
+     "cov_ref": 0.0,
+     "cov": 0.0008
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 0.358,
+     "cov_ref": 0.0153,
+     "cov": 0.0111
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 0.161,
+     "cov_ref": 0.058,
+     "cov": 0.0094
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 0.1254,
+     "cov_ref": 0.0406,
+     "cov": 0.0063
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 0.6409,
+     "cov_ref": 0.0712,
+     "cov": 0.0489
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 0.4167,
+     "cov_ref": 0.0539,
+     "cov": 0.0237
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 0.4445,
+     "cov_ref": 0.1191,
+     "cov": 0.0563
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 0.0646,
+     "cov_ref": 0.0435,
+     "cov": 0.0028
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 0.2606,
+     "cov_ref": 0.1282,
+     "cov": 0.0402
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 0.1207,
+     "cov_ref": 0.0735,
+     "cov": 0.0691
+    }
+   ]
+  },
+  {
+   "model": "glare_512_int8.tflite",
+   "runtime": "litert",
+   "maths": "forced_fp16",
+   "max_abs": 0.9835809469223022,
+   "mean_abs": 0.04827212169766426,
+   "min_mask_iou": 0.10751592356687899,
+   "max_cov_diff": 0.09058438455657494,
+   "verdict_flips": [
+    "legacy_front (1).jpg",
+    "smart_front.jpeg"
+   ],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 0.8548,
+     "cov_ref": 0.0717,
+     "cov": 0.0705
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 0.5,
+     "cov_ref": 0.0,
+     "cov": 0.0
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 0.2171,
+     "cov_ref": 0.0153,
+     "cov": 0.0041
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 0.1152,
+     "cov_ref": 0.058,
+     "cov": 0.0067
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 0.1734,
+     "cov_ref": 0.0406,
+     "cov": 0.0128
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 0.6208,
+     "cov_ref": 0.0712,
+     "cov": 0.0446
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 0.5536,
+     "cov_ref": 0.0539,
+     "cov": 0.0328
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 0.4495,
+     "cov_ref": 0.1191,
+     "cov": 0.067
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 0.1075,
+     "cov_ref": 0.0435,
+     "cov": 0.0072
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 0.2641,
+     "cov_ref": 0.1282,
+     "cov": 0.0376
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 0.1207,
+     "cov_ref": 0.0735,
+     "cov": 0.0691
+    }
+   ]
+  },
+  {
+   "model": "glare_512_int8dyn.tflite",
+   "runtime": "litert",
+   "maths": "default",
+   "max_abs": 0.28782811760902405,
+   "mean_abs": 0.006690250243991613,
+   "min_mask_iou": 0.6010375617299346,
+   "max_cov_diff": 0.04640480324074074,
+   "verdict_flips": [
+    "<black>"
+   ],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 0.9806,
+     "cov_ref": 0.0717,
+     "cov": 0.0711
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 1.0,
+     "cov_ref": 0.0,
+     "cov": 0.0
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 0.9767,
+     "cov_ref": 0.0153,
+     "cov": 0.0153
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 0.9301,
+     "cov_ref": 0.058,
+     "cov": 0.0543
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 0.9439,
+     "cov_ref": 0.0406,
+     "cov": 0.0418
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 0.9716,
+     "cov_ref": 0.0712,
+     "cov": 0.0699
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 0.9591,
+     "cov_ref": 0.0539,
+     "cov": 0.0542
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 0.9648,
+     "cov_ref": 0.1191,
+     "cov": 0.1178
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 0.7412,
+     "cov_ref": 0.0435,
+     "cov": 0.0434
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 0.9635,
+     "cov_ref": 0.1282,
+     "cov": 0.1246
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 0.601,
+     "cov_ref": 0.0735,
+     "cov": 0.1199
+    }
+   ]
+  },
+  {
+   "model": "glare_512_int8dyn.tflite",
+   "runtime": "litert",
+   "maths": "forced_fp16",
+   "max_abs": 0.27076220512390137,
+   "mean_abs": 0.005771066527813673,
+   "min_mask_iou": 0.3333333333333333,
+   "max_cov_diff": 0.034583574459876545,
+   "verdict_flips": [
+    "<black>"
+   ],
+   "per_image": [
+    {
+     "name": "WhatsApp Image 2026-07-15 at 8.05.25 PM.jpeg",
+     "mask_iou": 0.9848,
+     "cov_ref": 0.0717,
+     "cov": 0.0709
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 A.jpeg",
+     "mask_iou": 0.3333,
+     "cov_ref": 0.0,
+     "cov": 0.0
+    },
+    {
+     "name": "WhatsApp Image 2026-07-22 at 12.46.03 AM.jpeg",
+     "mask_iou": 0.9749,
+     "cov_ref": 0.0153,
+     "cov": 0.0156
+    },
+    {
+     "name": "copy0.jpeg",
+     "mask_iou": 0.9315,
+     "cov_ref": 0.058,
+     "cov": 0.0543
+    },
+    {
+     "name": "copy1.jpeg",
+     "mask_iou": 0.9155,
+     "cov_ref": 0.0406,
+     "cov": 0.0437
+    },
+    {
+     "name": "fake.jpeg",
+     "mask_iou": 0.9853,
+     "cov_ref": 0.0712,
+     "cov": 0.0709
+    },
+    {
+     "name": "legacy_back.jpg",
+     "mask_iou": 0.9601,
+     "cov_ref": 0.0539,
+     "cov": 0.0552
+    },
+    {
+     "name": "legacy_front (1).jpg",
+     "mask_iou": 0.9683,
+     "cov_ref": 0.1191,
+     "cov": 0.1192
+    },
+    {
+     "name": "smart_back.jpeg",
+     "mask_iou": 0.7106,
+     "cov_ref": 0.0435,
+     "cov": 0.0478
+    },
+    {
+     "name": "smart_front.jpeg",
+     "mask_iou": 0.9602,
+     "cov_ref": 0.1282,
+     "cov": 0.1258
+    },
+    {
+     "name": "<black>",
+     "mask_iou": 0.6801,
+     "cov_ref": 0.0735,
+     "cov": 0.1081
+    }
+   ]
+  }
+ ],
+ "yolo": [
+  {
+   "model": "orient_cls_224_fp16.onnx",
+   "runtime": "onnxruntime",
+   "maths": "default",
+   "reference": "orient_cls_224_fp32.onnx",
+   "n": 40,
+   "flips": 0,
+   "max_conf_diff": 0.015513300895690918,
+   "flipped_inputs": []
+  },
+  {
+   "model": "orient_cls_224_fp16.tflite",
+   "runtime": "litert",
+   "maths": "default",
+   "reference": "orient_cls_224_fp32.tflite",
+   "n": 40,
+   "flips": 0,
+   "max_conf_diff": 0.0011475682258605957,
+   "flipped_inputs": []
+  },
+  {
+   "model": "orient_cls_224_fp16.tflite",
+   "runtime": "litert",
+   "maths": "forced_fp16",
+   "reference": "orient_cls_224_fp32.tflite",
+   "n": 40,
+   "flips": 0,
+   "max_conf_diff": 0.013070762157440186,
+   "flipped_inputs": []
+  },
+  {
+   "model": "orient_cls_224_fp32.tflite",
+   "runtime": "litert",
+   "maths": "forced_fp16",
+   "reference": "orient_cls_224_fp32.tflite",
+   "n": 40,
+   "flips": 0,
+   "max_conf_diff": 0.013070762157440186,
+   "flipped_inputs": []
+  },
+  {
+   "model": "stage0_seg_640_fp16.onnx",
+   "runtime": "onnxruntime",
+   "maths": "default",
+   "reference": "stage0_seg_640_fp32.onnx",
+   "n": 10,
+   "flips": 0,
+   "max_conf_diff": 0.001483321189880371,
+   "min_box_iou": 0.987003743648529,
+   "min_mask_iou": 0.9895036081347037,
+   "flipped_inputs": []
+  },
+  {
+   "model": "stage0_seg_640_fp16.tflite",
+   "runtime": "litert",
+   "maths": "default",
+   "reference": "stage0_seg_640_fp32.tflite",
+   "n": 10,
+   "flips": 0,
+   "max_conf_diff": 0.00031769275665283203,
+   "min_box_iou": 0.9995472431182861,
+   "min_mask_iou": 0.9992021401417375,
+   "flipped_inputs": []
+  },
+  {
+   "model": "stage0_seg_640_fp16.tflite",
+   "runtime": "litert",
+   "maths": "forced_fp16",
+   "reference": "stage0_seg_640_fp32.tflite",
+   "n": 10,
+   "flips": 0,
+   "max_conf_diff": 0.001971602439880371,
+   "min_box_iou": 0.9865835905075073,
+   "min_mask_iou": 0.9916296673702598,
+   "flipped_inputs": []
+  },
+  {
+   "model": "stage0_seg_640_fp32.tflite",
+   "runtime": "litert",
+   "maths": "forced_fp16",
+   "reference": "stage0_seg_640_fp32.tflite",
+   "n": 10,
+   "flips": 0,
+   "max_conf_diff": 0.001971602439880371,
+   "min_box_iou": 0.9865835905075073,
+   "min_mask_iou": 0.9916296673702598,
+   "flipped_inputs": []
+  },
+  {
+   "model": "stage1_det_640_fp16.onnx",
+   "runtime": "onnxruntime",
+   "maths": "default",
+   "reference": "stage1_det_640_fp32.onnx",
+   "n": 8,
+   "flips": 1,
+   "max_conf_diff": 0.022154390811920166,
+   "min_box_iou": 0.9851047992706299,
+   "fields_changed": [
+    "CNIC-HHMI"
+   ],
+   "flipped_inputs": [
+    {
+     "input": "stage1_det_04.png",
+     "changed_conf": {
+      "CNIC-HHMI": [
+       0.3991,
+       0.4094
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "model": "stage1_det_640_fp16.tflite",
+   "runtime": "litert",
+   "maths": "default",
+   "reference": "stage1_det_640_fp32.tflite",
+   "n": 8,
+   "flips": 0,
+   "max_conf_diff": 0.0018652677536010742,
+   "min_box_iou": 0.9991732835769653,
+   "flipped_inputs": []
+  },
+  {
+   "model": "stage1_det_640_fp16.tflite",
+   "runtime": "litert",
+   "maths": "forced_fp16",
+   "reference": "stage1_det_640_fp32.tflite",
+   "n": 8,
+   "flips": 1,
+   "max_conf_diff": 0.02142089605331421,
+   "min_box_iou": 0.9675424098968506,
+   "fields_changed": [
+    "CNIC-HHMI"
+   ],
+   "flipped_inputs": [
+    {
+     "input": "stage1_det_04.png",
+     "changed_conf": {
+      "CNIC-HHMI": [
+       0.3991,
+       0.4075
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "model": "stage1_det_640_fp32.tflite",
+   "runtime": "litert",
+   "maths": "forced_fp16",
+   "reference": "stage1_det_640_fp32.tflite",
+   "n": 8,
+   "flips": 1,
+   "max_conf_diff": 0.02142089605331421,
+   "min_box_iou": 0.9675424098968506,
+   "fields_changed": [
+    "CNIC-HHMI"
+   ],
+   "flipped_inputs": [
+    {
+     "input": "stage1_det_04.png",
+     "changed_conf": {
+      "CNIC-HHMI": [
+       0.3991,
+       0.4075
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,415 @@
+{
+ "device": "Infinix X6853",
+ "n": 26,
+ "ok": 12,
+ "rows": [
+  {
+   "case": "BLUR__gaussian_sigma4.jpg",
+   "kind": "synthetic",
+   "expected": "BLUR",
+   "got": "BLUR",
+   "ok": true,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.40957899305555556,
+    "tilt_deg": 1.9920186545167131,
+    "luma": 167.61881843646552,
+    "occlusion_pct": 0,
+    "blur_var": 6.828217168902887,
+    "native_shape": [
+     700,
+     1122
+    ]
+   }
+  },
+  {
+   "case": "BRIGHT__washed_out.jpg",
+   "kind": "synthetic",
+   "expected": "BRIGHT",
+   "got": "BRIGHT",
+   "ok": true,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.407578125,
+    "tilt_deg": 1.856825043169796,
+    "luma": 244.12280328289307
+   }
+  },
+  {
+   "case": "CUT_OFF__card_past_right_edge.jpg",
+   "kind": "synthetic",
+   "expected": "CUT_OFF",
+   "got": "CUT_OFF",
+   "ok": true,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {}
+  },
+  {
+   "case": "DARK__exposure_30pct.jpg",
+   "kind": "synthetic",
+   "expected": "DARK",
+   "got": "DARK",
+   "ok": true,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.4078370949074074,
+    "tilt_deg": 1.6597013527767017,
+    "luma": 49.99097780653377
+   }
+  },
+  {
+   "case": "GLARE__hot_spot.jpg",
+   "kind": "synthetic",
+   "expected": "GLARE",
+   "got": "GLARE",
+   "ok": true,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.4097511574074074,
+    "tilt_deg": 1.992199309302642,
+    "luma": 194.86260024624806,
+    "occlusion_pct": 0,
+    "blur_var": 741.6974256504172,
+    "native_shape": [
+     702,
+     1113
+    ],
+    "glare_pct": 0.1540662924310723
+   }
+  },
+  {
+   "case": "LOW_RES__card_308px.jpg",
+   "kind": "synthetic",
+   "expected": "LOW_RES",
+   "got": "LOW_RES",
+   "ok": true,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.40988292011019284,
+    "tilt_deg": 1.8916752485911397,
+    "luma": 167.76672085068915,
+    "occlusion_pct": 0,
+    "blur_var": 1375.4559967518692,
+    "native_shape": [
+     193,
+     306
+    ]
+   }
+  },
+  {
+   "case": "NOT_CENTERED__left_of_wide_frame.jpg",
+   "kind": "synthetic",
+   "expected": "NOT_CENTERED",
+   "got": "NOT_CENTERED",
+   "ok": true,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.3813823784722222,
+    "tilt_deg": 0.548766955980625
+   }
+  },
+  {
+   "case": "NO_CARD__empty_desk.jpg",
+   "kind": "synthetic",
+   "expected": "NO_CARD",
+   "got": "NO_CARD",
+   "ok": true,
+   "final": "FAIL",
+   "card_class": null,
+   "metrics": {}
+  },
+  {
+   "case": "OCCLUDED__fingertip_inside_15pct.jpg",
+   "kind": "synthetic",
+   "expected": "OCCLUDED",
+   "got": "PASS",
+   "ok": false,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.40945891203703705,
+    "tilt_deg": 1.8885532649904135,
+    "luma": 166.2739850747032,
+    "occlusion_pct": 0,
+    "blur_var": 1002.8765968797056,
+    "native_shape": [
+     702,
+     1114
+    ],
+    "glare_pct": 0.010118563529694589,
+    "effective_res_frac": 0.8160237388724035
+   }
+  },
+  {
+   "case": "OCCLUDED__thumb_20pct.jpg",
+   "kind": "synthetic",
+   "expected": "OCCLUDED",
+   "got": "PASS",
+   "ok": false,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.39447193287037036,
+    "tilt_deg": 0.41021100522600706,
+    "luma": 165.98596806341845,
+    "occlusion_pct": 0.020460219514573552,
+    "blur_var": 1044.505798813329,
+    "native_shape": [
+     729,
+     1086
+    ],
+    "glare_pct": 0.020635498058593344,
+    "effective_res_frac": 0.7884615384615384
+   }
+  },
+  {
+   "case": "PASS__control.jpg",
+   "kind": "synthetic",
+   "expected": "PASS",
+   "got": "PASS",
+   "ok": true,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.4092722800925926,
+    "tilt_deg": 1.870450885418259,
+    "luma": 167.8947723249933,
+    "occlusion_pct": 0,
+    "blur_var": 1452.4315523413557,
+    "native_shape": [
+     701,
+     1113
+    ],
+    "glare_pct": 0.0406312122458867,
+    "effective_res_frac": 0.8160237388724035
+   }
+  },
+  {
+   "case": "TILTED__keystone_32pct.jpg",
+   "kind": "synthetic",
+   "expected": "TILTED",
+   "got": "TILTED",
+   "ok": true,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "tilt_deg": 0.5887221334403816
+   }
+  },
+  {
+   "case": "TILTED__rotated_16deg.jpg",
+   "kind": "synthetic",
+   "expected": "TILTED",
+   "got": "NO_CARD",
+   "ok": false,
+   "final": "FAIL",
+   "card_class": null,
+   "metrics": {}
+  },
+  {
+   "case": "TILTED__rotated_20deg.jpg",
+   "kind": "synthetic",
+   "expected": "TILTED",
+   "got": "NO_CARD",
+   "ok": false,
+   "final": "FAIL",
+   "card_class": null,
+   "metrics": {}
+  },
+  {
+   "case": "TILTED__rotated_25deg.jpg",
+   "kind": "synthetic",
+   "expected": "TILTED",
+   "got": "NO_CARD",
+   "ok": false,
+   "final": "FAIL",
+   "card_class": null,
+   "metrics": {}
+  },
+  {
+   "case": "TOO_CLOSE__card_96pct_width.jpg",
+   "kind": "synthetic",
+   "expected": "TOO_CLOSE",
+   "got": "PASS",
+   "ok": false,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.9173312672176308,
+    "tilt_deg": 0.38927555854298435,
+    "luma": 167.88022690212676,
+    "occlusion_pct": 0,
+    "blur_var": 684.4781454143371,
+    "native_shape": [
+     950,
+     1517
+    ],
+    "glare_pct": 0.002720049960101308,
+    "effective_res_frac": 0.7355555555555555
+   }
+  },
+  {
+   "case": "TOO_FAR__card_35pct_width.jpg",
+   "kind": "synthetic",
+   "expected": "TOO_FAR",
+   "got": "TOO_FAR",
+   "ok": true,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.10311342592592593,
+    "tilt_deg": 0.2442665075746741
+   }
+  },
+  {
+   "case": "UPSCALED__2x_bicubic_sharpened.jpg",
+   "kind": "synthetic",
+   "expected": "UPSCALED",
+   "got": "PASS",
+   "ok": false,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.40912326388888887,
+    "tilt_deg": 1.725419967182627,
+    "luma": 168.78724552273076,
+    "occlusion_pct": 0,
+    "blur_var": 971.3746338363163,
+    "native_shape": [
+     705,
+     1112
+    ],
+    "glare_pct": 0.0425149242308281,
+    "effective_res_frac": 0.8160237388724035
+   }
+  },
+  {
+   "case": "UPSCALED__4x_bicubic.jpg",
+   "kind": "synthetic",
+   "expected": "UPSCALED",
+   "got": "BLUR",
+   "ok": false,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.40913483796296296,
+    "tilt_deg": 1.8844513943070997,
+    "luma": 167.9100685085355,
+    "occlusion_pct": 0,
+    "blur_var": 30.21708368838751,
+    "native_shape": [
+     704,
+     1113
+    ]
+   }
+  },
+  {
+   "case": "BACK_FACE__real_back.jpg",
+   "kind": "real",
+   "expected": "BACK_FACE",
+   "got": "BACK_FACE",
+   "ok": true,
+   "final": "FAIL",
+   "card_class": "back_smart",
+   "metrics": {}
+  },
+  {
+   "case": "DARK__real_dark_room.jpg",
+   "kind": "real",
+   "expected": "DARK",
+   "got": "BACK_FACE",
+   "ok": false,
+   "final": "FAIL",
+   "card_class": "back_smart",
+   "metrics": {}
+  },
+  {
+   "case": "GLARE__real_lamp.jpg",
+   "kind": "real",
+   "expected": "GLARE",
+   "got": "BLUR",
+   "ok": false,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.33412668665667167,
+    "tilt_deg": 1.8609609199783104,
+    "luma": 175.472413339418,
+    "occlusion_pct": 0,
+    "blur_var": 18.30437206391195,
+    "native_shape": [
+     1667,
+     2608
+    ]
+   }
+  },
+  {
+   "case": "OCCLUDED__real_fingers.jpg",
+   "kind": "real",
+   "expected": "OCCLUDED",
+   "got": "BLUR",
+   "ok": false,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.2928957396301849,
+    "tilt_deg": 0.7342179957542385,
+    "luma": 171.40285235448783,
+    "occlusion_pct": 0,
+    "blur_var": 32.03538839568423,
+    "native_shape": [
+     1538,
+     2462
+    ]
+   }
+  },
+  {
+   "case": "PASS__real_clean_front.jpg",
+   "kind": "real",
+   "expected": "PASS",
+   "got": "GLARE",
+   "ok": false,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {
+    "fill_ratio_guide": 0.3181487381309345,
+    "tilt_deg": 0.13132738166290667,
+    "luma": 176.57119741669598,
+    "occlusion_pct": 0,
+    "blur_var": 111.35002815452737,
+    "native_shape": [
+     1576,
+     2525
+    ],
+    "glare_pct": 0.09312132482283761
+   }
+  },
+  {
+   "case": "PASS__real_sideways_90deg.jpg",
+   "kind": "real",
+   "expected": "PASS",
+   "got": "NO_CARD",
+   "ok": false,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {}
+  },
+  {
+   "case": "TILTED__real_turned_20deg.jpg",
+   "kind": "real",
+   "expected": "TILTED",
+   "got": "NO_CARD",
+   "ok": false,
+   "final": "FAIL",
+   "card_class": "front_smart",
+   "metrics": {}
+  }
+ ]
+}

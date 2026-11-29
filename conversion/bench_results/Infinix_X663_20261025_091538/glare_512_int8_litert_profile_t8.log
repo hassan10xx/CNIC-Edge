@@ -1,0 +1,528 @@
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0xb40000733b1d85f0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [benchmark_litert_model.cc:323] Loading model from: /data/local/tmp/cnic_bench/glare_512_int8.tflite
+INFO: [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+INFO: Initialized TensorFlow Lite runtime.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+VERBOSE: Replacing 591 out of 744 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 243 partitions for subgraph 0 (main).
+INFO: [benchmark_litert_model.h:89] 
+========== BENCHMARK RESULTS ==========
+INFO: [benchmark_litert_model.h:92] Signature name:       serving_default
+INFO: [benchmark_litert_model.h:94] Model initialization: 137.44 ms
+INFO: [benchmark_litert_model.h:96] Warmup (first):       1298.82 ms
+INFO: [benchmark_litert_model.h:98] Warmup (avg):         1298.82 ms (1 runs)
+INFO: [benchmark_litert_model.h:100] Inference (avg):      1229.09 ms (10 runs)
+INFO: [benchmark_litert_model.h:104] Inference (min):      1186.91 ms
+INFO: [benchmark_litert_model.h:106] Inference (max):      1386.29 ms
+INFO: [benchmark_litert_model.h:108] Inference (std):      53.98
+INFO: [benchmark_litert_model.h:115] Throughput:           2.44 MB/s
+INFO: [benchmark_litert_model.h:124] 
+Memory Usage:
+INFO: [benchmark_litert_model.h:126] Init footprint:       78.95 MB
+INFO: [benchmark_litert_model.h:128] Overall footprint:    135.57 MB
+INFO: [benchmark_litert_model.h:135] Peak memory usage not available. (peak_mem_mb <= 0)
+INFO: [benchmark_litert_model.h:138] ======================================
+
+INFO: [benchmark_litert_model.h:192] 
+===================================================================== Run Order ======================================================================
+                                                 [node type]    [start]    [first]   [avg ms]        [%]     [cdf%]   [mem KB] [times called]   [Name]
+                                       Delegate/Convert (NC)      0.000      1.170      0.842     0.069%     0.069%      0.000             11   [Delegate]:0
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.474      0.145     0.083%     0.151%      0.000             77   [Delegate]:1
+                      Delegate/Convolution (NHWC, QC8) IGEMM      0.000      2.772      2.976     0.243%     0.394%      0.000             11   [Delegate]:2
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.221      0.659     0.483%     0.877%      0.000             99   [Delegate]:3
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.001     0.002%     0.879%      0.000            253   [Delegate]:4
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.969      0.749     0.794%     1.673%      0.000            143   [Delegate]:5
+                                   Delegate/Mean (ND) Reduce      0.000      0.159      0.090     0.007%     1.680%      0.000             11   [Delegate]:6
+                                Delegate/Static Reshape (NC)      0.000      0.025      0.006     0.001%     1.681%      0.000             11   [Delegate]:7
+                                          SQUARED_DIFFERENCE      0.000     15.214     16.231     1.324%     3.005%      0.000             11   [Builtin]:9
+                                   Delegate/Mean (ND) Reduce      0.000      0.356      0.158     0.385%     3.390%      0.000            330   [Delegate]:0
+                                                         ADD     15.610      0.048      0.053     0.004%     3.394%      0.000             11   [Builtin]:11
+                                                       RSQRT     15.660      2.296      2.520     0.206%     3.600%      0.000             11   [Builtin]:12
+                                      Delegate/Multiply (ND)      0.000      0.019      0.007     0.017%     3.616%      0.000            330   [Delegate]:0
+                                Delegate/Static Reshape (NC)      0.000      0.002      0.001     0.003%     3.619%      0.000            330   [Delegate]:1
+                                      Delegate/Multiply (ND)      0.000      0.664      0.268     0.961%     4.580%      0.000            484   [Delegate]:2
+                                                         SUB     18.673      0.474      0.524     0.043%     4.622%      0.000             11   [Builtin]:14
+                                Delegate/Static Reshape (NC)      0.000      0.003      0.273     1.290%     5.912%      0.000            638   [Delegate]:0
+                                           Delegate/Add (ND)      0.000      0.200      0.192     0.502%     6.414%      0.000            352   [Delegate]:1
+                                           Delegate/Add (ND)      0.000      0.293      0.206     0.236%     6.650%      0.000            154   [Delegate]:3
+                                   Delegate/Mean (ND) Reduce      0.000      0.061      0.061     0.020%     6.670%      0.000             44   [Delegate]:4
+                                Delegate/Static Reshape (NC)      0.000      0.004      0.001     0.001%     6.670%      0.000            110   [Delegate]:5
+                                          SQUARED_DIFFERENCE     19.928     15.756     15.917     1.298%     7.968%      0.000             11   [Builtin]:23
+                                                         ADD     36.061      0.050      0.052     0.004%     7.973%      0.000             11   [Builtin]:25
+                                                       RSQRT     36.112      2.291      2.292     0.187%     8.159%      0.000             11   [Builtin]:26
+                                                         SUB     38.871      0.474      0.473     0.039%     8.198%      0.000             11   [Builtin]:28
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.322      0.118     0.115%     8.313%      0.000            132   [Delegate]:4
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.239      0.149     0.110%     8.423%      0.000             99   [Delegate]:6
+                      Delegate/Convolution (NHWC, QC8) IGEMM      0.000      0.536      0.998     0.733%     9.156%      0.000             99   [Delegate]:7
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.008      0.038     0.028%     9.184%      0.000             99   [Delegate]:8
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.003     0.003%     9.187%      0.000            165   [Delegate]:9
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.009      0.035     0.031%     9.218%      0.000            121   [Delegate]:10
+                                   Delegate/Mean (ND) Reduce      0.000      0.014      0.020     0.015%     9.233%      0.000             99   [Delegate]:11
+                                Delegate/Static Reshape (NC)      0.000      0.002      0.004     0.004%     9.237%      0.000            121   [Delegate]:12
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      1.078      0.600     0.293%     9.530%      0.000             66   [Delegate]:13
+                                Delegate/Static Reshape (NC)      0.000      0.283      0.035     0.017%     9.548%      0.000             66   [Delegate]:14
+                                          SQUARED_DIFFERENCE     43.234      0.241      0.237     0.019%     9.567%      0.000             11   [Builtin]:44
+                                                         ADD     43.501      0.007      0.006     0.000%     9.567%      0.000             11   [Builtin]:46
+                                                       RSQRT     43.509      0.041      0.040     0.003%     9.571%      0.000             11   [Builtin]:47
+                                                         SUB     43.578      0.012      0.012     0.001%     9.572%      0.000             11   [Builtin]:49
+                                Delegate/Static Reshape (NC)      0.000      0.001      0.000     0.000%     9.572%      0.000             99   [Delegate]:2
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      0.044      0.563     0.368%     9.939%      0.000             88   [Delegate]:3
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      0.018      0.204     0.133%    10.072%      0.000             88   [Delegate]:5
+                                             FULLY_CONNECTED     43.686     18.430     16.408     1.338%    11.410%      0.000             11   [Builtin]:58
+                                                     SOFTMAX     62.124     24.962     24.277     1.980%    13.390%      0.000             11   [Builtin]:59
+                                                BATCH_MATMUL     89.494     76.271     75.235     6.136%    19.526%      0.000             11   [Builtin]:61
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      0.839      1.022     0.167%    19.693%      0.000             22   [Delegate]:0
+                                   Delegate/Mean (ND) Reduce      0.000      0.132      0.170     0.028%    19.721%      0.000             22   [Delegate]:2
+                                Delegate/Static Reshape (NC)      0.000      0.005      0.001     0.001%    19.721%      0.000             88   [Delegate]:3
+                                          SQUARED_DIFFERENCE    167.100     14.786     14.806     1.207%    20.929%      0.000             11   [Builtin]:66
+                                                         ADD    182.257      0.051      0.052     0.004%    20.933%      0.000             11   [Builtin]:68
+                                                       RSQRT    182.309      2.392      2.311     0.188%    21.122%      0.000             11   [Builtin]:69
+                                                         SUB    185.321      0.476      0.475     0.039%    21.160%      0.000             11   [Builtin]:71
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      2.509      1.434     1.638%    22.798%      0.000            154   [Delegate]:2
+                     Delegate/Convolution (NHWC, QC8) DWConv      0.000      5.842      2.277     1.486%    24.284%      0.000             88   [Delegate]:6
+                       Delegate/Transpose (ND, X8) Transpose      0.000      1.684      0.396     0.484%    24.768%      0.000            165   [Delegate]:7
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.003     0.003%    24.771%      0.000            132   [Delegate]:8
+                       Delegate/Transpose (ND, X8) Transpose      0.000      1.815      1.092     0.802%    25.573%      0.000             99   [Delegate]:9
+                                                        GELU    204.622      1.771      1.799     0.147%    25.720%      0.000             11   [Builtin]:84
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      1.722      2.222     1.450%    27.170%      0.000             88   [Delegate]:1
+                                           Delegate/Add (ND)      0.000      0.351      0.326     0.212%    27.382%      0.000             88   [Delegate]:2
+                                   Delegate/Mean (ND) Reduce      0.000      0.164      0.115     0.075%    27.457%      0.000             88   [Delegate]:3
+                                          SQUARED_DIFFERENCE    211.893     14.781     14.970     1.221%    28.678%      0.000             11   [Builtin]:89
+                                                         ADD    226.966      0.051      0.051     0.004%    28.682%      0.000             11   [Builtin]:91
+                                                       RSQRT    227.018      2.238      2.291     0.187%    28.869%      0.000             11   [Builtin]:92
+                                                         SUB    230.322      0.520      0.480     0.039%    28.908%      0.000             11   [Builtin]:94
+                                          SQUARED_DIFFERENCE    234.055      0.239      0.240     0.020%    28.928%      0.000             11   [Builtin]:110
+                                                         ADD    234.317      0.008      0.007     0.001%    28.928%      0.000             11   [Builtin]:112
+                                                       RSQRT    234.326      0.038      0.039     0.003%    28.932%      0.000             11   [Builtin]:113
+                                                         SUB    234.388      0.014      0.013     0.001%    28.933%      0.000             11   [Builtin]:115
+                                             FULLY_CONNECTED    234.717     16.865     16.101     1.313%    30.246%      0.000             11   [Builtin]:124
+                                                     SOFTMAX    251.591     24.322     24.218     1.975%    32.221%      0.000             11   [Builtin]:125
+                                                BATCH_MATMUL    277.594     76.163     75.182     6.131%    38.352%      0.000             11   [Builtin]:127
+                                          SQUARED_DIFFERENCE    355.089     15.790     14.900     1.215%    39.568%      0.000             11   [Builtin]:132
+                                                         ADD    371.221      0.050      0.051     0.004%    39.572%      0.000             11   [Builtin]:134
+                                                       RSQRT    371.272      2.240      2.277     0.186%    39.757%      0.000             11   [Builtin]:135
+                                                         SUB    374.199      0.514      0.486     0.040%    39.797%      0.000             11   [Builtin]:137
+                                                        GELU    391.593      1.772      1.802     0.147%    39.944%      0.000             11   [Builtin]:150
+                                          SQUARED_DIFFERENCE    398.868     14.749     14.822     1.209%    41.153%      0.000             11   [Builtin]:155
+                                                         ADD    413.967      0.050      0.051     0.004%    41.157%      0.000             11   [Builtin]:157
+                                                       RSQRT    414.019      2.429      2.340     0.191%    41.348%      0.000             11   [Builtin]:158
+                                                         SUB    417.180      0.483      0.479     0.039%    41.387%      0.000             11   [Builtin]:160
+                                Delegate/Static Reshape (NC)      0.000      0.124      0.048     0.019%    41.406%      0.000             55   [Delegate]:13
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.746      0.203     0.050%    41.456%      0.000             33   [Delegate]:14
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      7.237     21.605     7.048%    48.504%      0.000             44   [Delegate]:15
+                       Delegate/Transpose (ND, X8) Transpose      0.000      3.602      1.427     0.349%    48.853%      0.000             33   [Delegate]:16
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    48.853%      0.000             33   [Delegate]:17
+                       Delegate/Transpose (ND, X8) Transpose      0.000      8.514      3.093     0.757%    49.610%      0.000             33   [Delegate]:18
+                             Delegate/Resize Bilinear (NHWC)      0.000      3.849      4.505     1.102%    50.712%      0.000             33   [Delegate]:19
+                                       Delegate/Convert (NC)      0.000      1.821      1.971     0.482%    51.194%      0.000             33   [Delegate]:20
+                                          SQUARED_DIFFERENCE    448.138      7.356      7.384     0.602%    51.796%      0.000             11   [Builtin]:177
+                                                         ADD    455.700      0.021      0.021     0.002%    51.798%      0.000             11   [Builtin]:179
+                                                       RSQRT    455.721      0.589      0.587     0.048%    51.846%      0.000             11   [Builtin]:180
+                                                         SUB    456.623      0.122      0.122     0.010%    51.856%      0.000             11   [Builtin]:182
+                                          SQUARED_DIFFERENCE    457.221      7.423      7.371     0.601%    52.457%      0.000             11   [Builtin]:191
+                                                         ADD    464.840      0.019      0.019     0.002%    52.459%      0.000             11   [Builtin]:193
+                                                       RSQRT    464.859      0.583      0.593     0.048%    52.507%      0.000             11   [Builtin]:194
+                                                         SUB    465.829      0.124      0.123     0.010%    52.517%      0.000             11   [Builtin]:196
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.037      0.035     0.012%    52.529%      0.000             44   [Delegate]:15
+                                Delegate/Static Reshape (NC)      0.000      0.036      0.035     0.011%    52.540%      0.000             44   [Delegate]:16
+                                          SQUARED_DIFFERENCE    467.680      0.465      0.465     0.038%    52.578%      0.000             11   [Builtin]:212
+                                                         ADD    468.169      0.007      0.007     0.001%    52.578%      0.000             11   [Builtin]:214
+                                                       RSQRT    468.176      0.041      0.040     0.003%    52.582%      0.000             11   [Builtin]:215
+                                                         SUB    468.253      0.012      0.012     0.001%    52.583%      0.000             11   [Builtin]:217
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.001     0.001%    52.583%      0.000            143   [Delegate]:6
+                                                BATCH_MATMUL    468.397     71.007     69.471     5.666%    58.249%      0.000             11   [Builtin]:233
+                                                     SOFTMAX    540.392     12.246     12.111     0.988%    59.237%      0.000             11   [Builtin]:235
+                                                BATCH_MATMUL    553.587     40.327     37.939     3.094%    62.331%      0.000             11   [Builtin]:238
+                                           Delegate/Add (ND)      0.000      0.119      0.131     0.064%    62.395%      0.000             66   [Delegate]:4
+                                   Delegate/Mean (ND) Reduce      0.000      0.052      0.054     0.026%    62.421%      0.000             66   [Delegate]:5
+                                          SQUARED_DIFFERENCE    595.038      9.102      7.540     0.615%    63.036%      0.000             11   [Builtin]:246
+                                                         ADD    604.416      0.022      0.021     0.002%    63.038%      0.000             11   [Builtin]:248
+                                                       RSQRT    604.439      0.612      0.593     0.048%    63.086%      0.000             11   [Builtin]:249
+                                                         SUB    605.458      0.125      0.123     0.010%    63.096%      0.000             11   [Builtin]:251
+                                                        GELU    616.004      0.894      0.905     0.074%    63.170%      0.000             11   [Builtin]:264
+                                          SQUARED_DIFFERENCE    621.817      7.443      7.427     0.606%    63.776%      0.000             11   [Builtin]:269
+                                                         ADD    629.448      0.018      0.020     0.002%    63.777%      0.000             11   [Builtin]:271
+                                                       RSQRT    629.467      0.581      0.590     0.048%    63.825%      0.000             11   [Builtin]:272
+                                                         SUB    630.485      0.123      0.125     0.010%    63.836%      0.000             11   [Builtin]:274
+                                          SQUARED_DIFFERENCE    632.594      0.462      0.493     0.040%    63.876%      0.000             11   [Builtin]:290
+                                                         ADD    633.077      0.007      0.007     0.001%    63.876%      0.000             11   [Builtin]:292
+                                                       RSQRT    633.084      0.039      0.047     0.004%    63.880%      0.000             11   [Builtin]:293
+                                                         SUB    633.153      0.012      0.013     0.001%    63.881%      0.000             11   [Builtin]:295
+                                                BATCH_MATMUL    633.304     70.016     69.353     5.656%    69.537%      0.000             11   [Builtin]:311
+                                                     SOFTMAX    704.474     12.129     12.103     0.987%    70.524%      0.000             11   [Builtin]:313
+                                                BATCH_MATMUL    717.561     37.530     37.624     3.068%    73.593%      0.000             11   [Builtin]:316
+                                          SQUARED_DIFFERENCE    756.527      7.388      7.542     0.615%    74.208%      0.000             11   [Builtin]:324
+                                                         ADD    764.146      0.021      0.020     0.002%    74.210%      0.000             11   [Builtin]:326
+                                                       RSQRT    764.168      0.588      0.571     0.047%    74.256%      0.000             11   [Builtin]:327
+                                                         SUB    765.187      0.123      0.123     0.010%    74.266%      0.000             11   [Builtin]:329
+                                                        GELU    775.885      0.890      0.910     0.074%    74.340%      0.000             11   [Builtin]:342
+                                          SQUARED_DIFFERENCE    778.950      7.340      7.376     0.602%    74.942%      0.000             11   [Builtin]:347
+                                                         ADD    786.521      0.020      0.020     0.002%    74.944%      0.000             11   [Builtin]:349
+                                                       RSQRT    786.542      0.581      0.589     0.048%    74.992%      0.000             11   [Builtin]:350
+                                                         SUB    787.569      0.124      0.125     0.010%    75.002%      0.000             11   [Builtin]:352
+                                          SQUARED_DIFFERENCE    802.352      4.609      4.617     0.377%    75.378%      0.000             11   [Builtin]:369
+                                                         ADD    807.132      0.013      0.017     0.001%    75.380%      0.000             11   [Builtin]:371
+                                                       RSQRT    807.146      0.147      0.147     0.012%    75.392%      0.000             11   [Builtin]:372
+                                                         SUB    807.536      0.035      0.035     0.003%    75.395%      0.000             11   [Builtin]:374
+                                          SQUARED_DIFFERENCE    808.205      4.639      4.595     0.375%    75.770%      0.000             11   [Builtin]:383
+                                                         ADD    813.007      0.010      0.011     0.001%    75.770%      0.000             11   [Builtin]:385
+                                                       RSQRT    813.018      0.150      0.146     0.012%    75.782%      0.000             11   [Builtin]:386
+                                                         SUB    813.948      0.034      0.034     0.003%    75.785%      0.000             11   [Builtin]:388
+                                          SQUARED_DIFFERENCE    815.479      1.206      1.286     0.105%    75.890%      0.000             11   [Builtin]:404
+                                                         ADD    816.817      0.008      0.007     0.001%    75.891%      0.000             11   [Builtin]:406
+                                                       RSQRT    816.826      0.041      0.041     0.003%    75.894%      0.000             11   [Builtin]:407
+                                                         SUB    816.948      0.012      0.012     0.001%    75.895%      0.000             11   [Builtin]:409
+                                                BATCH_MATMUL    817.557     43.559     43.457     3.544%    79.439%      0.000             11   [Builtin]:425
+                                                     SOFTMAX    862.103      7.629      7.571     0.617%    80.056%      0.000             11   [Builtin]:427
+                                                BATCH_MATMUL    870.347     23.667     23.644     1.928%    81.985%      0.000             11   [Builtin]:430
+                                          SQUARED_DIFFERENCE    895.433      4.593      4.608     0.376%    82.361%      0.000             11   [Builtin]:438
+                                                         ADD    900.206      0.010      0.012     0.001%    82.361%      0.000             11   [Builtin]:440
+                                                       RSQRT    900.217      0.150      0.150     0.012%    82.374%      0.000             11   [Builtin]:441
+                                                         SUB    900.624      0.035      0.036     0.003%    82.377%      0.000             11   [Builtin]:443
+                                                        GELU    905.306      0.562      0.577     0.047%    82.424%      0.000             11   [Builtin]:456
+                                          SQUARED_DIFFERENCE    910.344      4.617      4.613     0.376%    82.800%      0.000             11   [Builtin]:461
+                                                         ADD    915.143      0.012      0.012     0.001%    82.801%      0.000             11   [Builtin]:463
+                                                       RSQRT    915.156      0.147      0.150     0.012%    82.813%      0.000             11   [Builtin]:464
+                                                         SUB    915.586      0.035      0.035     0.003%    82.816%      0.000             11   [Builtin]:466
+                                          SQUARED_DIFFERENCE    917.492      1.209      1.178     0.096%    82.912%      0.000             11   [Builtin]:482
+                                                         ADD    918.735      0.008      0.007     0.001%    82.912%      0.000             11   [Builtin]:484
+                                                       RSQRT    918.744      0.040      0.040     0.003%    82.916%      0.000             11   [Builtin]:485
+                                                         SUB    918.862      0.013      0.013     0.001%    82.917%      0.000             11   [Builtin]:487
+                                                BATCH_MATMUL    919.288     43.423     43.516     3.549%    86.466%      0.000             11   [Builtin]:503
+                                                     SOFTMAX    963.351      7.553      7.579     0.618%    87.084%      0.000             11   [Builtin]:505
+                                                BATCH_MATMUL    971.509     23.560     24.026     1.959%    89.043%      0.000             11   [Builtin]:508
+                                          SQUARED_DIFFERENCE    996.505      4.591      5.022     0.410%    89.453%      0.000             11   [Builtin]:516
+                                                         ADD   1001.267      0.013      0.013     0.001%    89.454%      0.000             11   [Builtin]:518
+                                                       RSQRT   1001.281      0.146      0.162     0.013%    89.467%      0.000             11   [Builtin]:519
+                                                         SUB   1001.645      0.035      0.038     0.003%    89.470%      0.000             11   [Builtin]:521
+                                                        GELU   1009.255      0.562      0.631     0.051%    89.522%      0.000             11   [Builtin]:534
+                                          SQUARED_DIFFERENCE   1014.793      4.584      5.029     0.410%    89.932%      0.000             11   [Builtin]:539
+                                                         ADD   1019.525      0.012      0.013     0.001%    89.933%      0.000             11   [Builtin]:541
+                                                       RSQRT   1019.538      0.143      0.161     0.013%    89.946%      0.000             11   [Builtin]:542
+                                                         SUB   1020.100      0.036      0.041     0.003%    89.949%      0.000             11   [Builtin]:544
+                                          SQUARED_DIFFERENCE   1031.295      1.823      2.013     0.164%    90.113%      0.000             11   [Builtin]:561
+                                                         ADD   1033.248      0.007      0.008     0.001%    90.114%      0.000             11   [Builtin]:563
+                                                       RSQRT   1033.256      0.020      0.021     0.002%    90.116%      0.000             11   [Builtin]:564
+                                                         SUB   1033.385      0.013      0.014     0.001%    90.117%      0.000             11   [Builtin]:566
+                                          SQUARED_DIFFERENCE   1034.179      1.895      2.009     0.164%    90.281%      0.000             11   [Builtin]:575
+                                                         ADD   1036.215      0.008      0.005     0.000%    90.281%      0.000             11   [Builtin]:577
+                                                       RSQRT   1036.223      0.040      0.041     0.003%    90.285%      0.000             11   [Builtin]:578
+                                                         SUB   1036.353      0.012      0.012     0.001%    90.285%      0.000             11   [Builtin]:580
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      0.388      0.731     0.179%    90.464%      0.000             33   [Delegate]:8
+                                Delegate/Static Reshape (NC)      0.000      0.087      0.017     0.003%    90.467%      0.000             22   [Delegate]:11
+                                                BATCH_MATMUL   1038.144     17.708     19.100     1.558%    92.025%      0.000             11   [Builtin]:596
+                                                     SOFTMAX   1056.312      3.047      3.313     0.270%    92.295%      0.000             11   [Builtin]:598
+                                                BATCH_MATMUL   1059.649      9.654     10.393     0.848%    93.143%      0.000             11   [Builtin]:601
+                                          SQUARED_DIFFERENCE   1070.183      1.870      2.013     0.164%    93.307%      0.000             11   [Builtin]:609
+                                                         ADD   1072.213      0.008      0.009     0.001%    93.308%      0.000             11   [Builtin]:611
+                                                       RSQRT   1072.222      0.043      0.045     0.004%    93.311%      0.000             11   [Builtin]:612
+                                                         SUB   1072.411      0.012      0.014     0.001%    93.312%      0.000             11   [Builtin]:614
+                                                        GELU   1075.570      0.229      0.261     0.021%    93.334%      0.000             11   [Builtin]:627
+                                          SQUARED_DIFFERENCE   1077.337      1.897      2.023     0.165%    93.499%      0.000             11   [Builtin]:632
+                                                         ADD   1079.412      0.009      0.009     0.001%    93.499%      0.000             11   [Builtin]:634
+                                                       RSQRT   1079.422      0.021      0.022     0.002%    93.501%      0.000             11   [Builtin]:635
+                                                         SUB   1079.579      0.013      0.014     0.001%    93.502%      0.000             11   [Builtin]:637
+                                                BATCH_MATMUL   1080.883     18.221     19.120     1.559%    95.062%      0.000             11   [Builtin]:653
+                                                     SOFTMAX   1099.432      2.996      3.304     0.269%    95.331%      0.000             11   [Builtin]:655
+                                                BATCH_MATMUL   1102.721      9.548     10.370     0.846%    96.177%      0.000             11   [Builtin]:658
+                                          SQUARED_DIFFERENCE   1113.212      1.871      2.011     0.164%    96.341%      0.000             11   [Builtin]:666
+                                                         ADD   1115.233      0.009      0.008     0.001%    96.341%      0.000             11   [Builtin]:668
+                                                       RSQRT   1115.243      0.041      0.043     0.004%    96.345%      0.000             11   [Builtin]:669
+                                                         SUB   1115.412      0.013      0.014     0.001%    96.346%      0.000             11   [Builtin]:671
+                                                        GELU   1118.340      0.305      0.256     0.021%    96.367%      0.000             11   [Builtin]:684
+                                          SQUARED_DIFFERENCE   1120.637      1.872      2.033     0.166%    96.533%      0.000             11   [Builtin]:689
+                                                         ADD   1122.586      0.008      0.009     0.001%    96.534%      0.000             11   [Builtin]:691
+                                                       RSQRT   1122.595      0.041      0.043     0.003%    96.537%      0.000             11   [Builtin]:692
+                                                         SUB   1122.745      0.013      0.014     0.001%    96.538%      0.000             11   [Builtin]:694
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    96.538%      0.000             11   [Delegate]:10
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.021      0.038     0.003%    96.541%      0.000             11   [Delegate]:11
+                             Delegate/Resize Bilinear (NHWC)      0.000      5.418      4.184     0.341%    96.882%      0.000             11   [Delegate]:12
+                                       Delegate/Convert (NC)      0.000      1.949      1.984     0.162%    97.044%      0.000             11   [Delegate]:13
+                                      Delegate/Copy (NC, X8)      0.000     10.588     12.161     0.992%    98.036%      0.000             11   [Delegate]:14
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      0.998      1.273     0.104%    98.140%      0.000             11   [Delegate]:16
+                             Delegate/Resize Bilinear (NHWC)      0.000      1.591      1.856     0.151%    98.291%      0.000             11   [Delegate]:17
+                                                     SOFTMAX   1218.283     18.269     19.943     1.626%    99.918%      0.000             11   [Builtin]:739
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.661      0.653     0.053%    99.971%      0.000             11   [Delegate]:0
+                                     Delegate/Slice (ND, X8)      0.000      0.083      0.084     0.007%    99.978%      0.000             11   [Delegate]:1
+                                       Delegate/Convert (NC)      0.000      0.525      0.272     0.022%   100.000%      0.000             11   [Delegate]:3
+
+============================================================== Top by Computation Time ===============================================================
+                                                 [node type]    [start]    [first]   [avg ms]        [%]     [cdf%]   [mem KB] [times called]   [Name]
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      7.237     21.605     7.048%     7.048%      0.000             44   [Delegate]:15
+                                                BATCH_MATMUL     89.494     76.271     75.235     6.136%    13.184%      0.000             11   [Builtin]:61
+                                                BATCH_MATMUL    277.594     76.163     75.182     6.131%    19.315%      0.000             11   [Builtin]:127
+                                                BATCH_MATMUL    468.397     71.007     69.471     5.666%    24.981%      0.000             11   [Builtin]:233
+                                                BATCH_MATMUL    633.304     70.016     69.353     5.656%    30.637%      0.000             11   [Builtin]:311
+                                                BATCH_MATMUL    919.288     43.423     43.516     3.549%    34.186%      0.000             11   [Builtin]:503
+                                                BATCH_MATMUL    817.557     43.559     43.457     3.544%    37.730%      0.000             11   [Builtin]:425
+                                                BATCH_MATMUL    553.587     40.327     37.939     3.094%    40.824%      0.000             11   [Builtin]:238
+                                                BATCH_MATMUL    717.561     37.530     37.624     3.068%    43.893%      0.000             11   [Builtin]:316
+                                                     SOFTMAX     62.124     24.962     24.277     1.980%    45.872%      0.000             11   [Builtin]:59
+                                                     SOFTMAX    251.591     24.322     24.218     1.975%    47.848%      0.000             11   [Builtin]:125
+                                                BATCH_MATMUL    971.509     23.560     24.026     1.959%    49.807%      0.000             11   [Builtin]:508
+                                                BATCH_MATMUL    870.347     23.667     23.644     1.928%    51.735%      0.000             11   [Builtin]:430
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      2.509      1.434     1.638%    53.373%      0.000            154   [Delegate]:2
+                                                     SOFTMAX   1218.283     18.269     19.943     1.626%    54.999%      0.000             11   [Builtin]:739
+                                                BATCH_MATMUL   1080.883     18.221     19.120     1.559%    56.559%      0.000             11   [Builtin]:653
+                                                BATCH_MATMUL   1038.144     17.708     19.100     1.558%    58.116%      0.000             11   [Builtin]:596
+                     Delegate/Convolution (NHWC, QC8) DWConv      0.000      5.842      2.277     1.486%    59.602%      0.000             88   [Delegate]:6
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      1.722      2.222     1.450%    61.052%      0.000             88   [Delegate]:1
+                                             FULLY_CONNECTED     43.686     18.430     16.408     1.338%    62.390%      0.000             11   [Builtin]:58
+                                          SQUARED_DIFFERENCE      0.000     15.214     16.231     1.324%    63.714%      0.000             11   [Builtin]:9
+                                             FULLY_CONNECTED    234.717     16.865     16.101     1.313%    65.027%      0.000             11   [Builtin]:124
+                                          SQUARED_DIFFERENCE     19.928     15.756     15.917     1.298%    66.325%      0.000             11   [Builtin]:23
+                                Delegate/Static Reshape (NC)      0.000      0.003      0.273     1.290%    67.615%      0.000            638   [Delegate]:0
+                                          SQUARED_DIFFERENCE    211.893     14.781     14.970     1.221%    68.836%      0.000             11   [Builtin]:89
+                                          SQUARED_DIFFERENCE    355.089     15.790     14.900     1.215%    70.051%      0.000             11   [Builtin]:132
+                                          SQUARED_DIFFERENCE    398.868     14.749     14.822     1.209%    71.260%      0.000             11   [Builtin]:155
+                                          SQUARED_DIFFERENCE    167.100     14.786     14.806     1.207%    72.467%      0.000             11   [Builtin]:66
+                             Delegate/Resize Bilinear (NHWC)      0.000      3.849      4.505     1.102%    73.569%      0.000             33   [Delegate]:19
+                                      Delegate/Copy (NC, X8)      0.000     10.588     12.161     0.992%    74.561%      0.000             11   [Delegate]:14
+                                                     SOFTMAX    540.392     12.246     12.111     0.988%    75.549%      0.000             11   [Builtin]:235
+                                                     SOFTMAX    704.474     12.129     12.103     0.987%    76.536%      0.000             11   [Builtin]:313
+                                      Delegate/Multiply (ND)      0.000      0.664      0.268     0.961%    77.497%      0.000            484   [Delegate]:2
+                                                BATCH_MATMUL   1059.649      9.654     10.393     0.848%    78.344%      0.000             11   [Builtin]:601
+                                                BATCH_MATMUL   1102.721      9.548     10.370     0.846%    79.190%      0.000             11   [Builtin]:658
+                       Delegate/Transpose (ND, X8) Transpose      0.000      1.815      1.092     0.802%    79.992%      0.000             99   [Delegate]:9
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.969      0.749     0.794%    80.785%      0.000            143   [Delegate]:5
+                       Delegate/Transpose (ND, X8) Transpose      0.000      8.514      3.093     0.757%    81.542%      0.000             33   [Delegate]:18
+                      Delegate/Convolution (NHWC, QC8) IGEMM      0.000      0.536      0.998     0.733%    82.275%      0.000             99   [Delegate]:7
+                                                     SOFTMAX    963.351      7.553      7.579     0.618%    82.893%      0.000             11   [Builtin]:505
+                                                     SOFTMAX    862.103      7.629      7.571     0.617%    83.510%      0.000             11   [Builtin]:427
+                                          SQUARED_DIFFERENCE    756.527      7.388      7.542     0.615%    84.125%      0.000             11   [Builtin]:324
+                                          SQUARED_DIFFERENCE    595.038      9.102      7.540     0.615%    84.740%      0.000             11   [Builtin]:246
+                                          SQUARED_DIFFERENCE    621.817      7.443      7.427     0.606%    85.346%      0.000             11   [Builtin]:269
+                                          SQUARED_DIFFERENCE    448.138      7.356      7.384     0.602%    85.948%      0.000             11   [Builtin]:177
+                                          SQUARED_DIFFERENCE    778.950      7.340      7.376     0.602%    86.550%      0.000             11   [Builtin]:347
+                                          SQUARED_DIFFERENCE    457.221      7.423      7.371     0.601%    87.151%      0.000             11   [Builtin]:191
+                                           Delegate/Add (ND)      0.000      0.200      0.192     0.502%    87.653%      0.000            352   [Delegate]:1
+                       Delegate/Transpose (ND, X8) Transpose      0.000      1.684      0.396     0.484%    88.137%      0.000            165   [Delegate]:7
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.221      0.659     0.483%    88.621%      0.000             99   [Delegate]:3
+                                       Delegate/Convert (NC)      0.000      1.821      1.971     0.482%    89.103%      0.000             33   [Delegate]:20
+                                          SQUARED_DIFFERENCE   1014.793      4.584      5.029     0.410%    89.513%      0.000             11   [Builtin]:539
+                                          SQUARED_DIFFERENCE    996.505      4.591      5.022     0.410%    89.922%      0.000             11   [Builtin]:516
+                                   Delegate/Mean (ND) Reduce      0.000      0.356      0.158     0.385%    90.308%      0.000            330   [Delegate]:0
+                                          SQUARED_DIFFERENCE    802.352      4.609      4.617     0.377%    90.684%      0.000             11   [Builtin]:369
+                                          SQUARED_DIFFERENCE    910.344      4.617      4.613     0.376%    91.060%      0.000             11   [Builtin]:461
+                                          SQUARED_DIFFERENCE    895.433      4.593      4.608     0.376%    91.436%      0.000             11   [Builtin]:438
+                                          SQUARED_DIFFERENCE    808.205      4.639      4.595     0.375%    91.811%      0.000             11   [Builtin]:383
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      0.044      0.563     0.368%    92.179%      0.000             88   [Delegate]:3
+                       Delegate/Transpose (ND, X8) Transpose      0.000      3.602      1.427     0.349%    92.528%      0.000             33   [Delegate]:16
+                             Delegate/Resize Bilinear (NHWC)      0.000      5.418      4.184     0.341%    92.869%      0.000             11   [Delegate]:12
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      1.078      0.600     0.293%    93.163%      0.000             66   [Delegate]:13
+                                                     SOFTMAX   1056.312      3.047      3.313     0.270%    93.433%      0.000             11   [Builtin]:598
+                                                     SOFTMAX   1099.432      2.996      3.304     0.269%    93.702%      0.000             11   [Builtin]:655
+                      Delegate/Convolution (NHWC, QC8) IGEMM      0.000      2.772      2.976     0.243%    93.945%      0.000             11   [Delegate]:2
+                                           Delegate/Add (ND)      0.000      0.293      0.206     0.236%    94.181%      0.000            154   [Delegate]:3
+                                           Delegate/Add (ND)      0.000      0.351      0.326     0.212%    94.393%      0.000             88   [Delegate]:2
+                                                       RSQRT     15.660      2.296      2.520     0.206%    94.599%      0.000             11   [Builtin]:12
+                                                       RSQRT    414.019      2.429      2.340     0.191%    94.789%      0.000             11   [Builtin]:158
+                                                       RSQRT    182.309      2.392      2.311     0.188%    94.978%      0.000             11   [Builtin]:69
+                                                       RSQRT     36.112      2.291      2.292     0.187%    95.165%      0.000             11   [Builtin]:26
+                                                       RSQRT    227.018      2.238      2.291     0.187%    95.352%      0.000             11   [Builtin]:92
+                                                       RSQRT    371.272      2.240      2.277     0.186%    95.537%      0.000             11   [Builtin]:135
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      0.388      0.731     0.179%    95.716%      0.000             33   [Delegate]:8
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      0.839      1.022     0.167%    95.883%      0.000             22   [Delegate]:0
+                                          SQUARED_DIFFERENCE   1120.637      1.872      2.033     0.166%    96.049%      0.000             11   [Builtin]:689
+                                          SQUARED_DIFFERENCE   1077.337      1.897      2.023     0.165%    96.214%      0.000             11   [Builtin]:632
+                                          SQUARED_DIFFERENCE   1070.183      1.870      2.013     0.164%    96.378%      0.000             11   [Builtin]:609
+                                          SQUARED_DIFFERENCE   1031.295      1.823      2.013     0.164%    96.542%      0.000             11   [Builtin]:561
+                                          SQUARED_DIFFERENCE   1113.212      1.871      2.011     0.164%    96.706%      0.000             11   [Builtin]:666
+                                          SQUARED_DIFFERENCE   1034.179      1.895      2.009     0.164%    96.870%      0.000             11   [Builtin]:575
+                                       Delegate/Convert (NC)      0.000      1.949      1.984     0.162%    97.032%      0.000             11   [Delegate]:13
+                             Delegate/Resize Bilinear (NHWC)      0.000      1.591      1.856     0.151%    97.183%      0.000             11   [Delegate]:17
+                                                        GELU    391.593      1.772      1.802     0.147%    97.330%      0.000             11   [Builtin]:150
+                                                        GELU    204.622      1.771      1.799     0.147%    97.477%      0.000             11   [Builtin]:84
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      0.018      0.204     0.133%    97.610%      0.000             88   [Delegate]:5
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.322      0.118     0.115%    97.725%      0.000            132   [Delegate]:4
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.239      0.149     0.110%    97.835%      0.000             99   [Delegate]:6
+                                          SQUARED_DIFFERENCE    815.479      1.206      1.286     0.105%    97.939%      0.000             11   [Builtin]:404
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM      0.000      0.998      1.273     0.104%    98.043%      0.000             11   [Delegate]:16
+                                          SQUARED_DIFFERENCE    917.492      1.209      1.178     0.096%    98.139%      0.000             11   [Builtin]:482
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.474      0.145     0.083%    98.222%      0.000             77   [Delegate]:1
+                                   Delegate/Mean (ND) Reduce      0.000      0.164      0.115     0.075%    98.297%      0.000             88   [Delegate]:3
+                                                        GELU    775.885      0.890      0.910     0.074%    98.372%      0.000             11   [Builtin]:342
+                                                        GELU    616.004      0.894      0.905     0.074%    98.445%      0.000             11   [Builtin]:264
+                                       Delegate/Convert (NC)      0.000      1.170      0.842     0.069%    98.514%      0.000             11   [Delegate]:0
+                                           Delegate/Add (ND)      0.000      0.119      0.131     0.064%    98.578%      0.000             66   [Delegate]:4
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.661      0.653     0.053%    98.631%      0.000             11   [Delegate]:0
+                                                        GELU   1009.255      0.562      0.631     0.051%    98.683%      0.000             11   [Builtin]:534
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.746      0.203     0.050%    98.732%      0.000             33   [Delegate]:14
+                                                       RSQRT    464.859      0.583      0.593     0.048%    98.781%      0.000             11   [Builtin]:194
+                                                       RSQRT    604.439      0.612      0.593     0.048%    98.829%      0.000             11   [Builtin]:249
+                                                       RSQRT    629.467      0.581      0.590     0.048%    98.877%      0.000             11   [Builtin]:272
+                                                       RSQRT    786.542      0.581      0.589     0.048%    98.925%      0.000             11   [Builtin]:350
+                                                       RSQRT    455.721      0.589      0.587     0.048%    98.973%      0.000             11   [Builtin]:180
+                                                        GELU    905.306      0.562      0.577     0.047%    99.020%      0.000             11   [Builtin]:456
+                                                       RSQRT    764.168      0.588      0.571     0.047%    99.067%      0.000             11   [Builtin]:327
+                                                         SUB     18.673      0.474      0.524     0.043%    99.109%      0.000             11   [Builtin]:14
+                                          SQUARED_DIFFERENCE    632.594      0.462      0.493     0.040%    99.150%      0.000             11   [Builtin]:290
+                                                         SUB    374.199      0.514      0.486     0.040%    99.189%      0.000             11   [Builtin]:137
+                                                         SUB    230.322      0.520      0.480     0.039%    99.228%      0.000             11   [Builtin]:94
+                                                         SUB    417.180      0.483      0.479     0.039%    99.268%      0.000             11   [Builtin]:160
+                                                         SUB    185.321      0.476      0.475     0.039%    99.306%      0.000             11   [Builtin]:71
+                                                         SUB     38.871      0.474      0.473     0.039%    99.345%      0.000             11   [Builtin]:28
+                                          SQUARED_DIFFERENCE    467.680      0.465      0.465     0.038%    99.383%      0.000             11   [Builtin]:212
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.009      0.035     0.031%    99.414%      0.000            121   [Delegate]:10
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.008      0.038     0.028%    99.442%      0.000             99   [Delegate]:8
+                                   Delegate/Mean (ND) Reduce      0.000      0.132      0.170     0.028%    99.470%      0.000             22   [Delegate]:2
+                                   Delegate/Mean (ND) Reduce      0.000      0.052      0.054     0.026%    99.496%      0.000             66   [Delegate]:5
+                                       Delegate/Convert (NC)      0.000      0.525      0.272     0.022%    99.519%      0.000             11   [Delegate]:3
+                                                        GELU   1075.570      0.229      0.261     0.021%    99.540%      0.000             11   [Builtin]:627
+                                                        GELU   1118.340      0.305      0.256     0.021%    99.561%      0.000             11   [Builtin]:684
+                                   Delegate/Mean (ND) Reduce      0.000      0.061      0.061     0.020%    99.581%      0.000             44   [Delegate]:4
+                                          SQUARED_DIFFERENCE    234.055      0.239      0.240     0.020%    99.600%      0.000             11   [Builtin]:110
+                                Delegate/Static Reshape (NC)      0.000      0.124      0.048     0.019%    99.619%      0.000             55   [Delegate]:13
+                                          SQUARED_DIFFERENCE     43.234      0.241      0.237     0.019%    99.639%      0.000             11   [Builtin]:44
+                                Delegate/Static Reshape (NC)      0.000      0.283      0.035     0.017%    99.656%      0.000             66   [Delegate]:14
+                                      Delegate/Multiply (ND)      0.000      0.019      0.007     0.017%    99.673%      0.000            330   [Delegate]:0
+                                   Delegate/Mean (ND) Reduce      0.000      0.014      0.020     0.015%    99.688%      0.000             99   [Delegate]:11
+                                                       RSQRT   1001.281      0.146      0.162     0.013%    99.701%      0.000             11   [Builtin]:519
+                                                       RSQRT   1019.538      0.143      0.161     0.013%    99.714%      0.000             11   [Builtin]:542
+                                                       RSQRT    915.156      0.147      0.150     0.012%    99.726%      0.000             11   [Builtin]:464
+                                                       RSQRT    900.217      0.150      0.150     0.012%    99.738%      0.000             11   [Builtin]:441
+                                                       RSQRT    807.146      0.147      0.147     0.012%    99.750%      0.000             11   [Builtin]:372
+                                                       RSQRT    813.018      0.150      0.146     0.012%    99.762%      0.000             11   [Builtin]:386
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.037      0.035     0.012%    99.774%      0.000             44   [Delegate]:15
+                                Delegate/Static Reshape (NC)      0.000      0.036      0.035     0.011%    99.785%      0.000             44   [Delegate]:16
+                                                         SUB    787.569      0.124      0.125     0.010%    99.795%      0.000             11   [Builtin]:352
+                                                         SUB    630.485      0.123      0.125     0.010%    99.806%      0.000             11   [Builtin]:274
+                                                         SUB    605.458      0.125      0.123     0.010%    99.816%      0.000             11   [Builtin]:251
+                                                         SUB    765.187      0.123      0.123     0.010%    99.826%      0.000             11   [Builtin]:329
+                                                         SUB    465.829      0.124      0.123     0.010%    99.836%      0.000             11   [Builtin]:196
+                                                         SUB    456.623      0.122      0.122     0.010%    99.846%      0.000             11   [Builtin]:182
+                                   Delegate/Mean (ND) Reduce      0.000      0.159      0.090     0.007%    99.853%      0.000             11   [Delegate]:6
+                                     Delegate/Slice (ND, X8)      0.000      0.083      0.084     0.007%    99.860%      0.000             11   [Delegate]:1
+                                                         ADD     15.610      0.048      0.053     0.004%    99.864%      0.000             11   [Builtin]:11
+                                                         ADD     36.061      0.050      0.052     0.004%    99.869%      0.000             11   [Builtin]:25
+                                                         ADD    182.257      0.051      0.052     0.004%    99.873%      0.000             11   [Builtin]:68
+                                                         ADD    226.966      0.051      0.051     0.004%    99.877%      0.000             11   [Builtin]:91
+                                                         ADD    371.221      0.050      0.051     0.004%    99.881%      0.000             11   [Builtin]:134
+                                                         ADD    413.967      0.050      0.051     0.004%    99.885%      0.000             11   [Builtin]:157
+                                                       RSQRT    633.084      0.039      0.047     0.004%    99.889%      0.000             11   [Builtin]:293
+                                                       RSQRT   1072.222      0.043      0.045     0.004%    99.893%      0.000             11   [Builtin]:612
+                                Delegate/Static Reshape (NC)      0.000      0.002      0.004     0.004%    99.896%      0.000            121   [Delegate]:12
+                                                       RSQRT   1115.243      0.041      0.043     0.004%    99.900%      0.000             11   [Builtin]:669
+                                                       RSQRT   1122.595      0.041      0.043     0.003%    99.903%      0.000             11   [Builtin]:692
+                                                       RSQRT   1036.223      0.040      0.041     0.003%    99.907%      0.000             11   [Builtin]:578
+                                                       RSQRT    816.826      0.041      0.041     0.003%    99.910%      0.000             11   [Builtin]:407
+                                                         SUB   1020.100      0.036      0.041     0.003%    99.913%      0.000             11   [Builtin]:544
+                                                       RSQRT    468.176      0.041      0.040     0.003%    99.916%      0.000             11   [Builtin]:215
+                                                       RSQRT     43.509      0.041      0.040     0.003%    99.920%      0.000             11   [Builtin]:47
+                                                       RSQRT    918.744      0.040      0.040     0.003%    99.923%      0.000             11   [Builtin]:485
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.003     0.003%    99.926%      0.000            165   [Delegate]:9
+                                                       RSQRT    234.326      0.038      0.039     0.003%    99.929%      0.000             11   [Builtin]:113
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.003     0.003%    99.932%      0.000            132   [Delegate]:8
+                                                         SUB   1001.645      0.035      0.038     0.003%    99.936%      0.000             11   [Builtin]:521
+                       Delegate/Transpose (ND, X8) Transpose      0.000      0.021      0.038     0.003%    99.939%      0.000             11   [Delegate]:11
+                                                         SUB    900.624      0.035      0.036     0.003%    99.942%      0.000             11   [Builtin]:443
+                                                         SUB    915.586      0.035      0.035     0.003%    99.944%      0.000             11   [Builtin]:466
+                                                         SUB    807.536      0.035      0.035     0.003%    99.947%      0.000             11   [Builtin]:374
+                                                         SUB    813.948      0.034      0.034     0.003%    99.950%      0.000             11   [Builtin]:388
+                                Delegate/Static Reshape (NC)      0.000      0.087      0.017     0.003%    99.953%      0.000             22   [Delegate]:11
+                                Delegate/Static Reshape (NC)      0.000      0.002      0.001     0.003%    99.955%      0.000            330   [Delegate]:1
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.001     0.002%    99.957%      0.000            253   [Delegate]:4
+                                                       RSQRT   1079.422      0.021      0.022     0.002%    99.959%      0.000             11   [Builtin]:635
+                                                       RSQRT   1033.256      0.020      0.021     0.002%    99.961%      0.000             11   [Builtin]:564
+                                                         ADD    455.700      0.021      0.021     0.002%    99.963%      0.000             11   [Builtin]:179
+                                                         ADD    604.416      0.022      0.021     0.002%    99.964%      0.000             11   [Builtin]:248
+                                                         ADD    786.521      0.020      0.020     0.002%    99.966%      0.000             11   [Builtin]:349
+                                                         ADD    629.448      0.018      0.020     0.002%    99.968%      0.000             11   [Builtin]:271
+                                                         ADD    764.146      0.021      0.020     0.002%    99.969%      0.000             11   [Builtin]:326
+                                                         ADD    464.840      0.019      0.019     0.002%    99.971%      0.000             11   [Builtin]:193
+                                                         ADD    807.132      0.013      0.017     0.001%    99.972%      0.000             11   [Builtin]:371
+                                                         SUB   1072.411      0.012      0.014     0.001%    99.973%      0.000             11   [Builtin]:614
+                                                         SUB   1115.412      0.013      0.014     0.001%    99.975%      0.000             11   [Builtin]:671
+                                                         SUB   1122.745      0.013      0.014     0.001%    99.976%      0.000             11   [Builtin]:694
+                                                         SUB   1033.385      0.013      0.014     0.001%    99.977%      0.000             11   [Builtin]:566
+                                                         SUB   1079.579      0.013      0.014     0.001%    99.978%      0.000             11   [Builtin]:637
+                                                         ADD   1001.267      0.013      0.013     0.001%    99.979%      0.000             11   [Builtin]:518
+                                                         SUB    234.388      0.014      0.013     0.001%    99.980%      0.000             11   [Builtin]:115
+                                                         SUB    918.862      0.013      0.013     0.001%    99.981%      0.000             11   [Builtin]:487
+                                                         SUB    633.153      0.012      0.013     0.001%    99.982%      0.000             11   [Builtin]:295
+                                                         ADD   1019.525      0.012      0.013     0.001%    99.983%      0.000             11   [Builtin]:541
+                                                         SUB    468.253      0.012      0.012     0.001%    99.984%      0.000             11   [Builtin]:217
+                                                         SUB     43.578      0.012      0.012     0.001%    99.985%      0.000             11   [Builtin]:49
+                                                         SUB    816.948      0.012      0.012     0.001%    99.986%      0.000             11   [Builtin]:409
+                                                         ADD    915.143      0.012      0.012     0.001%    99.987%      0.000             11   [Builtin]:463
+                                                         ADD    900.206      0.010      0.012     0.001%    99.988%      0.000             11   [Builtin]:440
+                                                         SUB   1036.353      0.012      0.012     0.001%    99.989%      0.000             11   [Builtin]:580
+                                                         ADD    813.007      0.010      0.011     0.001%    99.990%      0.000             11   [Builtin]:385
+                                Delegate/Static Reshape (NC)      0.000      0.005      0.001     0.001%    99.991%      0.000             88   [Delegate]:3
+                                                         ADD   1122.586      0.008      0.009     0.001%    99.991%      0.000             11   [Builtin]:691
+                                                         ADD   1079.412      0.009      0.009     0.001%    99.992%      0.000             11   [Builtin]:634
+                                                         ADD   1072.213      0.008      0.009     0.001%    99.993%      0.000             11   [Builtin]:611
+                                                         ADD   1115.233      0.009      0.008     0.001%    99.994%      0.000             11   [Builtin]:668
+                                Delegate/Static Reshape (NC)      0.000      0.004      0.001     0.001%    99.994%      0.000            110   [Delegate]:5
+                                                         ADD   1033.248      0.007      0.008     0.001%    99.995%      0.000             11   [Builtin]:563
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.001     0.001%    99.995%      0.000            143   [Delegate]:6
+                                                         ADD    816.817      0.008      0.007     0.001%    99.996%      0.000             11   [Builtin]:406
+                                                         ADD    633.077      0.007      0.007     0.001%    99.997%      0.000             11   [Builtin]:292
+                                                         ADD    918.735      0.008      0.007     0.001%    99.997%      0.000             11   [Builtin]:484
+                                                         ADD    468.169      0.007      0.007     0.001%    99.998%      0.000             11   [Builtin]:214
+                                                         ADD    234.317      0.008      0.007     0.001%    99.998%      0.000             11   [Builtin]:112
+                                Delegate/Static Reshape (NC)      0.000      0.025      0.006     0.001%    99.999%      0.000             11   [Delegate]:7
+                                                         ADD     43.501      0.007      0.006     0.000%    99.999%      0.000             11   [Builtin]:46
+                                                         ADD   1036.215      0.008      0.005     0.000%   100.000%      0.000             11   [Builtin]:577
+                                Delegate/Static Reshape (NC)      0.000      0.001      0.000     0.000%   100.000%      0.000             99   [Delegate]:2
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             33   [Delegate]:17
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             11   [Delegate]:10
+
+Number of nodes executed: 219
+
+====================================================== Summary by node type ======================================================
+                                                 [Node type]    [count]   [avg ms]    [avg %]    [cdf %]   [mem KB] [times called]
+                                                BATCH_MATMUL         14     39.888    45.543%    45.543%      0.000            154
+                                          SQUARED_DIFFERENCE         30      6.026    14.743%    60.285%      0.000            330
+               Delegate/Fully Connected (NC, QS8, QC8W) GEMM          9      2.584    11.379%    71.664%      0.000            594
+                                                     SOFTMAX          9     12.713     9.331%    80.996%      0.000             99
+                       Delegate/Transpose (ND, X8) Transpose         15      0.467     4.154%    85.149%      0.000           1199
+                                             FULLY_CONNECTED          2     16.255     2.651%    87.801%      0.000             22
+                             Delegate/Resize Bilinear (NHWC)          3      3.911     1.595%    89.395%      0.000             55
+                                                       RSQRT         30      0.631     1.544%    90.940%      0.000            330
+                     Delegate/Convolution (NHWC, QC8) DWConv          1      2.277     1.486%    92.425%      0.000             88
+                                Delegate/Static Reshape (NC)         17      0.079     1.358%    93.783%      0.000           2321
+                                           Delegate/Add (ND)          4      0.207     1.014%    94.797%      0.000            660
+                                      Delegate/Copy (NC, X8)          1     12.161     0.992%    95.789%      0.000             11
+                                      Delegate/Multiply (ND)          2      0.162     0.977%    96.766%      0.000            814
+                      Delegate/Convolution (NHWC, QC8) IGEMM          2      1.196     0.975%    97.741%      0.000            110
+                                       Delegate/Convert (NC)          4      1.502     0.735%    98.476%      0.000             66
+                                                        GELU          8      0.893     0.582%    99.059%      0.000             88
+                                   Delegate/Mean (ND) Reduce          7      0.114     0.557%    99.616%      0.000            660
+                                                         SUB         30      0.134     0.329%    99.945%      0.000            330
+                                                         ADD         30      0.020     0.049%    99.993%      0.000            330
+                                     Delegate/Slice (ND, X8)          1      0.084     0.007%   100.000%      0.000             11
+
+========================================================= Delegate Statistics =========================================================
+Op Name                                                                               Count    Avg(us)    Min(us)    Max(us)  Total(us)
+Delegate/Add (ND)                                                                       660     207.18          8       2657     136739
+Delegate/Convert (NC)                                                                    66    1501.71        234       3959      99113
+Delegate/Convolution (NHWC, QC8) DWConv                                                  88    2277.40        435       6827     200411
+Delegate/Convolution (NHWC, QC8) IGEMM                                                  110    1196.05        203       4803     131565
+Delegate/Copy (NC, X8)                                                                   11   12160.55      10106      16014     133766
+Delegate/Fully Connected (NC, QS8, QC8W) GEMM                                           594    2583.76          9     121170    1534754
+Delegate/Mean (ND) Reduce                                                               660     113.82          8       2416      75122
+Delegate/Multiply (ND)                                                                  814     161.91          0       2454     131794
+Delegate/Resize Bilinear (NHWC)                                                          55    3911.05       1148       6888     215108
+Delegate/Slice (ND, X8)                                                                  11      84.45         76         92        929
+Delegate/Static Reshape (NC)                                                           2321      78.91          0       3215     183152
+Delegate/Transpose (ND, X8) Transpose                                                  1199     467.26          4       8882     560247
+
+Timings (microseconds): count=219 curr=13487847
+Memory (bytes): count=0
+219 nodes observed
+
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0xb40000733b1d85f0, name=CpuAccelerator
+INFO: STARTING!
+INFO: Log parameter values verbosely: [0]
+INFO: Min num runs: [10]
+INFO: Num threads: [8]
+INFO: The input model file size (MB): 4.68952
+INFO: Initialized session in 137.444ms.
+INFO: Running benchmark for at least 1 iterations and at least 0.5 seconds but terminate if exceeding 150 seconds.
+INFO: count=1 curr=1298818 p5=1298818 median=1298818 p95=1298818
+
+INFO: Running benchmark for at least 10 iterations and at least 1 seconds but terminate if exceeding 150 seconds.
+INFO: count=10 first=1204075 curr=1240704 min=1186911 max=1386293 avg=1.22909e+06 std=53981 p5=1186911 median=1211019 p95=1386293
+

@@ -1,0 +1,867 @@
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0xb4000072bae84160, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [benchmark_litert_model.cc:323] Loading model from: /data/local/tmp/cnic_bench/stage0_seg_640_fp32.tflite
+INFO: [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+INFO: Initialized TensorFlow Lite runtime.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+VERBOSE: Replacing 462 out of 466 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 7 partitions for subgraph 0 (main).
+INFO: [benchmark_litert_model.h:89] 
+========== BENCHMARK RESULTS ==========
+INFO: [benchmark_litert_model.h:92] Signature name:       serving_default
+INFO: [benchmark_litert_model.h:94] Model initialization: 96.75 ms
+INFO: [benchmark_litert_model.h:96] Warmup (first):       241.06 ms
+INFO: [benchmark_litert_model.h:98] Warmup (avg):         207.42 ms (3 runs)
+INFO: [benchmark_litert_model.h:100] Inference (avg):      182.79 ms (10 runs)
+INFO: [benchmark_litert_model.h:104] Inference (min):      180.49 ms
+INFO: [benchmark_litert_model.h:106] Inference (max):      185.82 ms
+INFO: [benchmark_litert_model.h:108] Inference (std):      1.98
+INFO: [benchmark_litert_model.h:115] Throughput:           25.64 MB/s
+INFO: [benchmark_litert_model.h:124] 
+Memory Usage:
+INFO: [benchmark_litert_model.h:126] Init footprint:       91.12 MB
+INFO: [benchmark_litert_model.h:128] Overall footprint:    144.93 MB
+INFO: [benchmark_litert_model.h:135] Peak memory usage not available. (peak_mem_mb <= 0)
+INFO: [benchmark_litert_model.h:138] ======================================
+
+INFO: [benchmark_litert_model.h:192] 
+===================================================================== Run Order ======================================================================
+                                                 [node type]    [start]    [first]   [avg ms]        [%]     [cdf%]   [mem KB] [times called]   [Name]
+                      Delegate/Transpose (ND, X32) Transpose      0.000      2.187      1.768     0.962%     0.962%      0.000             13   [Delegate]:0
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      3.596      3.269     1.780%     2.742%      0.000             13   [Delegate]:1
+                                       Delegate/Sigmoid (NC)      0.000      1.722      0.652     1.065%     3.807%      0.000             39   [Delegate]:2
+                                      Delegate/Multiply (ND)      0.000      1.924      0.881     1.439%     5.246%      0.000             39   [Delegate]:3
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      4.442      3.429     1.867%     7.113%      0.000             13   [Delegate]:4
+                                       Delegate/Sigmoid (NC)      0.000      0.914      0.741     0.404%     7.516%      0.000             13   [Delegate]:5
+                                      Delegate/Multiply (ND)      0.000      0.972      0.995     0.542%     8.058%      0.000             13   [Delegate]:6
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      1.474      1.225     0.667%     8.725%      0.000             13   [Delegate]:7
+                                       Delegate/Sigmoid (NC)      0.000      0.749      0.769     0.418%     9.143%      0.000             13   [Delegate]:8
+                                      Delegate/Multiply (ND)      0.000      0.968      1.007     0.548%     9.692%      0.000             13   [Delegate]:9
+                                    Delegate/Slice (ND, X32)      0.000      0.589      0.811     0.441%    10.133%      0.000             13   [Delegate]:10
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.098      0.547     0.894%    11.027%      0.000             39   [Delegate]:11
+                                       Delegate/Sigmoid (NC)      0.000      0.257      0.095     0.155%    11.182%      0.000             39   [Delegate]:12
+                                      Delegate/Multiply (ND)      0.000      0.305      0.056     0.091%    11.273%      0.000             39   [Delegate]:13
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.138      0.952     0.518%    11.791%      0.000             13   [Delegate]:14
+                                       Delegate/Sigmoid (NC)      0.000      0.457      0.364     0.198%    11.989%      0.000             13   [Delegate]:15
+                                      Delegate/Multiply (ND)      0.000      0.523      0.417     0.227%    12.216%      0.000             13   [Delegate]:16
+                                           Delegate/Add (ND)      0.000      0.571      0.472     0.257%    12.473%      0.000             13   [Delegate]:17
+                                    Delegate/Slice (ND, X32)      0.000      0.655      0.850     0.463%    12.936%      0.000             13   [Delegate]:18
+                                     Delegate/Copy (NC, X32)      0.000      2.836      2.644     1.439%    14.375%      0.000             13   [Delegate]:19
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      2.594      2.244     1.222%    15.597%      0.000             13   [Delegate]:20
+                                       Delegate/Sigmoid (NC)      0.000      1.853      1.482     0.807%    16.404%      0.000             13   [Delegate]:21
+                                      Delegate/Multiply (ND)      0.000      2.018      2.020     1.100%    17.503%      0.000             13   [Delegate]:22
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      7.806      6.263     3.410%    20.913%      0.000             13   [Delegate]:23
+                                       Delegate/Sigmoid (NC)      0.000      0.412      0.363     0.198%    21.111%      0.000             13   [Delegate]:24
+                                      Delegate/Multiply (ND)      0.000      0.477      0.387     0.210%    21.321%      0.000             13   [Delegate]:25
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.822      0.339     0.553%    21.874%      0.000             39   [Delegate]:26
+                                       Delegate/Sigmoid (NC)      0.000      0.363      0.192     0.314%    22.188%      0.000             39   [Delegate]:27
+                                      Delegate/Multiply (ND)      0.000      0.585      0.236     0.385%    22.574%      0.000             39   [Delegate]:28
+                                    Delegate/Slice (ND, X32)      0.000      0.235      0.264     0.431%    23.004%      0.000             39   [Delegate]:29
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.069      0.749     0.408%    23.412%      0.000             13   [Delegate]:30
+                                       Delegate/Sigmoid (NC)      0.000      0.098      0.098     0.053%    23.465%      0.000             13   [Delegate]:31
+                                      Delegate/Multiply (ND)      0.000      0.040      0.086     0.047%    23.512%      0.000             13   [Delegate]:32
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.854      0.704     0.383%    23.895%      0.000             13   [Delegate]:33
+                                       Delegate/Sigmoid (NC)      0.000      0.161      0.145     0.079%    23.975%      0.000             13   [Delegate]:34
+                                      Delegate/Multiply (ND)      0.000      0.094      0.082     0.044%    24.019%      0.000             13   [Delegate]:35
+                                           Delegate/Add (ND)      0.000      0.191      0.144     0.078%    24.097%      0.000             13   [Delegate]:36
+                                    Delegate/Slice (ND, X32)      0.000      0.409      0.340     0.185%    24.283%      0.000             13   [Delegate]:37
+                                     Delegate/Copy (NC, X32)      0.000      0.987      0.984     0.536%    24.818%      0.000             13   [Delegate]:38
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      2.352      1.894     1.031%    25.849%      0.000             13   [Delegate]:39
+                                       Delegate/Sigmoid (NC)      0.000      0.729      0.763     0.415%    26.265%      0.000             13   [Delegate]:40
+                                      Delegate/Multiply (ND)      0.000      1.443      1.104     0.601%    26.866%      0.000             13   [Delegate]:41
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      7.667      7.281     3.964%    30.829%      0.000             13   [Delegate]:42
+                                       Delegate/Sigmoid (NC)      0.000      0.362      0.110     0.119%    30.949%      0.000             26   [Delegate]:43
+                                      Delegate/Multiply (ND)      0.000      0.101      0.054     0.059%    31.008%      0.000             26   [Delegate]:44
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.555      0.570     0.310%    31.318%      0.000             13   [Delegate]:45
+                                       Delegate/Sigmoid (NC)      0.000      0.127      0.088     0.096%    31.414%      0.000             26   [Delegate]:46
+                                      Delegate/Multiply (ND)      0.000      0.149      0.084     0.091%    31.505%      0.000             26   [Delegate]:47
+                                    Delegate/Slice (ND, X32)      0.000      0.115      0.125     0.068%    31.573%      0.000             13   [Delegate]:48
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.080      0.087     0.047%    31.620%      0.000             13   [Delegate]:49
+                                       Delegate/Sigmoid (NC)      0.000      0.043      0.043     0.023%    31.644%      0.000             13   [Delegate]:50
+                                      Delegate/Multiply (ND)      0.000      0.022      0.029     0.016%    31.659%      0.000             13   [Delegate]:51
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.324      0.346     0.377%    32.036%      0.000             26   [Delegate]:52
+                                       Delegate/Sigmoid (NC)      0.000      0.044      0.045     0.049%    32.085%      0.000             26   [Delegate]:53
+                                      Delegate/Multiply (ND)      0.000      0.015      0.020     0.022%    32.107%      0.000             26   [Delegate]:54
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.316      0.327     0.355%    32.463%      0.000             26   [Delegate]:55
+                                       Delegate/Sigmoid (NC)      0.000      0.044      0.043     0.047%    32.510%      0.000             26   [Delegate]:56
+                                      Delegate/Multiply (ND)      0.000      0.018      0.017     0.019%    32.529%      0.000             26   [Delegate]:57
+                                           Delegate/Add (ND)      0.000      0.023      0.021     0.023%    32.552%      0.000             26   [Delegate]:58
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.320      0.326     0.178%    32.729%      0.000             13   [Delegate]:59
+                                       Delegate/Sigmoid (NC)      0.000      0.044      0.051     0.056%    32.785%      0.000             26   [Delegate]:60
+                                      Delegate/Multiply (ND)      0.000      0.018      0.017     0.019%    32.804%      0.000             26   [Delegate]:61
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.314      0.340     0.185%    32.989%      0.000             13   [Delegate]:62
+                                       Delegate/Sigmoid (NC)      0.000      0.042      0.043     0.023%    33.012%      0.000             13   [Delegate]:63
+                                      Delegate/Multiply (ND)      0.000      0.017      0.017     0.009%    33.022%      0.000             13   [Delegate]:64
+                                           Delegate/Add (ND)      0.000      0.019      0.019     0.011%    33.032%      0.000             13   [Delegate]:65
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.160      0.107     0.058%    33.090%      0.000             13   [Delegate]:66
+                                       Delegate/Sigmoid (NC)      0.000      0.046      0.056     0.031%    33.121%      0.000             13   [Delegate]:67
+                                      Delegate/Multiply (ND)      0.000      0.018      0.017     0.010%    33.131%      0.000             13   [Delegate]:68
+                                     Delegate/Copy (NC, X32)      0.000      0.041      0.042     0.023%    33.153%      0.000             13   [Delegate]:69
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.141      0.164     0.089%    33.243%      0.000             13   [Delegate]:70
+                                       Delegate/Sigmoid (NC)      0.000      0.075      0.065     0.035%    33.278%      0.000             13   [Delegate]:71
+                                      Delegate/Multiply (ND)      0.000      0.036      0.034     0.018%    33.296%      0.000             13   [Delegate]:72
+                                    Delegate/Slice (ND, X32)      0.000      0.150      0.152     0.083%    33.379%      0.000             13   [Delegate]:73
+                                     Delegate/Copy (NC, X32)      0.000      0.354      0.186     0.203%    33.582%      0.000             26   [Delegate]:74
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.962      0.956     1.041%    34.623%      0.000             26   [Delegate]:75
+                                       Delegate/Sigmoid (NC)      0.000      0.128      0.105     0.115%    34.738%      0.000             26   [Delegate]:76
+                                      Delegate/Multiply (ND)      0.000      0.448      0.119     0.130%    34.868%      0.000             26   [Delegate]:77
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      3.644      3.651     1.988%    36.855%      0.000             13   [Delegate]:78
+                                       Delegate/Sigmoid (NC)      0.000      0.352      0.101     0.055%    36.910%      0.000             13   [Delegate]:79
+                                      Delegate/Multiply (ND)      0.000      0.040      0.036     0.020%    36.930%      0.000             13   [Delegate]:80
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.596      0.710     0.386%    37.316%      0.000             13   [Delegate]:81
+                                       Delegate/Sigmoid (NC)      0.000      0.067      0.077     0.042%    37.358%      0.000             13   [Delegate]:82
+                                      Delegate/Multiply (ND)      0.000      0.043      0.043     0.023%    37.381%      0.000             13   [Delegate]:83
+                                    Delegate/Slice (ND, X32)      0.000      0.024      0.028     0.015%    37.396%      0.000             13   [Delegate]:84
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.081      0.082     0.045%    37.441%      0.000             13   [Delegate]:85
+                                       Delegate/Sigmoid (NC)      0.000      0.023      0.024     0.013%    37.454%      0.000             13   [Delegate]:86
+                                      Delegate/Multiply (ND)      0.000      0.017      0.015     0.008%    37.462%      0.000             13   [Delegate]:87
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.340      0.367     0.200%    37.662%      0.000             13   [Delegate]:88
+                                       Delegate/Sigmoid (NC)      0.000      0.024      0.024     0.013%    37.675%      0.000             13   [Delegate]:89
+                                      Delegate/Multiply (ND)      0.000      0.013      0.015     0.008%    37.684%      0.000             13   [Delegate]:90
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.388      0.335     0.183%    37.866%      0.000             13   [Delegate]:91
+                                       Delegate/Sigmoid (NC)      0.000      0.028      0.024     0.013%    37.879%      0.000             13   [Delegate]:92
+                                      Delegate/Multiply (ND)      0.000      0.012      0.012     0.007%    37.886%      0.000             13   [Delegate]:93
+                                           Delegate/Add (ND)      0.000      0.012      0.013     0.007%    37.893%      0.000             13   [Delegate]:94
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.316      0.340     0.185%    38.078%      0.000             13   [Delegate]:95
+                                       Delegate/Sigmoid (NC)      0.000      0.028      0.031     0.017%    38.094%      0.000             13   [Delegate]:96
+                                      Delegate/Multiply (ND)      0.000      0.012      0.040     0.022%    38.116%      0.000             13   [Delegate]:97
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.317      0.331     0.180%    38.296%      0.000             13   [Delegate]:98
+                                       Delegate/Sigmoid (NC)      0.000      0.024      0.024     0.013%    38.309%      0.000             13   [Delegate]:99
+                                      Delegate/Multiply (ND)      0.000      0.019      0.014     0.008%    38.317%      0.000             13   [Delegate]:100
+                                           Delegate/Add (ND)      0.000      0.012      0.017     0.009%    38.326%      0.000             13   [Delegate]:101
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.086      0.088     0.048%    38.374%      0.000             13   [Delegate]:102
+                                       Delegate/Sigmoid (NC)      0.000      0.023      0.025     0.014%    38.388%      0.000             13   [Delegate]:103
+                                      Delegate/Multiply (ND)      0.000      0.011      0.012     0.007%    38.394%      0.000             13   [Delegate]:104
+                                     Delegate/Copy (NC, X32)      0.000      0.025      0.023     0.012%    38.407%      0.000             13   [Delegate]:105
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.144      0.154     0.084%    38.490%      0.000             13   [Delegate]:106
+                                       Delegate/Sigmoid (NC)      0.000      0.042      0.043     0.023%    38.514%      0.000             13   [Delegate]:107
+                                      Delegate/Multiply (ND)      0.000      0.017      0.017     0.009%    38.523%      0.000             13   [Delegate]:108
+                                    Delegate/Slice (ND, X32)      0.000      0.046      0.048     0.026%    38.549%      0.000             13   [Delegate]:109
+                                     Delegate/Copy (NC, X32)      0.000      0.065      0.067     0.037%    38.585%      0.000             13   [Delegate]:110
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.903      0.975     0.531%    39.116%      0.000             13   [Delegate]:111
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.069     0.038%    39.154%      0.000             13   [Delegate]:112
+                                      Delegate/Multiply (ND)      0.000      0.048      0.065     0.035%    39.190%      0.000             13   [Delegate]:113
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.545      0.368     0.201%    39.390%      0.000             13   [Delegate]:114
+                            Delegate/Max Pooling (NHWC, F32)      0.000      0.219      0.165     0.090%    39.480%      0.000             13   [Delegate]:115
+                            Delegate/Max Pooling (NHWC, F32)      0.000      0.128      0.138     0.075%    39.555%      0.000             13   [Delegate]:116
+                            Delegate/Max Pooling (NHWC, F32)      0.000      0.127      0.131     0.071%    39.626%      0.000             13   [Delegate]:117
+                                     Delegate/Copy (NC, X32)      0.000      0.125      0.157     0.171%    39.797%      0.000             26   [Delegate]:118
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      1.530      1.294     1.409%    41.207%      0.000             26   [Delegate]:119
+                                       Delegate/Sigmoid (NC)      0.000      0.070      0.075     0.081%    41.288%      0.000             26   [Delegate]:120
+                                      Delegate/Multiply (ND)      0.000      0.029      0.049     0.054%    41.341%      0.000             26   [Delegate]:121
+                                           Delegate/Add (ND)      0.000      0.041      0.043     0.023%    41.365%      0.000             13   [Delegate]:122
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.587      0.623     0.339%    41.704%      0.000             13   [Delegate]:123
+                                       Delegate/Sigmoid (NC)      0.000      0.067      0.069     0.037%    41.742%      0.000             13   [Delegate]:124
+                                      Delegate/Multiply (ND)      0.000      0.042      0.042     0.023%    41.764%      0.000             13   [Delegate]:125
+                                    Delegate/Slice (ND, X32)      0.000      0.039      0.039     0.021%    41.785%      0.000             13   [Delegate]:126
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.295      0.304     0.165%    41.951%      0.000             13   [Delegate]:127
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.075      0.075     0.041%    41.991%      0.000             13   [Delegate]:128
+                                Delegate/Static Reshape (NC)      0.000      0.025      0.024     0.013%    42.005%      0.000             13   [Delegate]:129
+                                    Delegate/Slice (ND, X32)      0.000      0.009      0.009     0.005%    42.010%      0.000             13   [Delegate]:130
+                                    Delegate/Slice (ND, X32)      0.000      0.012      0.012     0.006%    42.016%      0.000             13   [Delegate]:131
+                                    Delegate/Slice (ND, X32)      0.000      0.028      0.034     0.018%    42.034%      0.000             13   [Delegate]:132
+                                      Delegate/Multiply (ND)      0.000      0.009      0.011     0.012%    42.047%      0.000             26   [Delegate]:133
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.021      0.019     0.011%    42.057%      0.000             13   [Delegate]:134
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    42.057%      0.000             13   [Delegate]:135
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    42.057%      0.000             13   [Delegate]:136
+               Delegate/Batch Matrix Multiply (NC, F32) GEMM      0.000      0.299      0.283     0.154%    42.212%      0.000             13   [Delegate]:137
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    42.212%      0.000             13   [Delegate]:138
+                                  Delegate/Softmax (NC, F32)      0.000      0.189      0.210     0.114%    42.326%      0.000             13   [Delegate]:139
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.343      0.394     0.214%    42.540%      0.000             13   [Delegate]:140
+                                Delegate/Static Reshape (NC)      0.000      0.060      0.057     0.031%    42.571%      0.000             13   [Delegate]:141
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    42.571%      0.000             13   [Delegate]:142
+               Delegate/Batch Matrix Multiply (NC, F32) GEMM      0.000      1.333      0.992     0.540%    43.112%      0.000             13   [Delegate]:143
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    43.112%      0.000             13   [Delegate]:144
+                                Delegate/Static Reshape (NC)      0.000      0.026      0.024     0.013%    43.125%      0.000             13   [Delegate]:145
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.024      0.025     0.014%    43.139%      0.000             13   [Delegate]:146
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.075      0.087     0.047%    43.186%      0.000             13   [Delegate]:147
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.030      0.032     0.017%    43.203%      0.000             13   [Delegate]:148
+                                           Delegate/Add (ND)      0.000      0.026      0.025     0.014%    43.217%      0.000             13   [Delegate]:149
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.025      0.038     0.020%    43.238%      0.000             13   [Delegate]:150
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.145      0.175     0.095%    43.333%      0.000             13   [Delegate]:151
+                                           Delegate/Add (ND)      0.000      0.037      0.039     0.021%    43.354%      0.000             13   [Delegate]:152
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.289      0.512     0.557%    43.911%      0.000             26   [Delegate]:153
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.222     0.242%    44.153%      0.000             26   [Delegate]:154
+                                      Delegate/Multiply (ND)      0.000      0.033      0.209     0.227%    44.380%      0.000             26   [Delegate]:155
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.306      0.320     0.174%    44.555%      0.000             13   [Delegate]:156
+                                           Delegate/Add (ND)      0.000      0.030      0.035     0.019%    44.574%      0.000             13   [Delegate]:157
+                                    Delegate/Slice (ND, X32)      0.000      0.040      0.042     0.023%    44.597%      0.000             13   [Delegate]:158
+                                     Delegate/Copy (NC, X32)      0.000      0.042      0.044     0.024%    44.621%      0.000             13   [Delegate]:159
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.604      0.666     0.363%    44.983%      0.000             13   [Delegate]:160
+                                       Delegate/Sigmoid (NC)      0.000      0.066      0.086     0.047%    45.030%      0.000             13   [Delegate]:161
+                                      Delegate/Multiply (ND)      0.000      0.169      0.050     0.027%    45.058%      0.000             13   [Delegate]:162
+                                     RESIZE_NEAREST_NEIGHBOR      0.000      1.167      0.256     0.139%    45.197%      0.000             13   [Builtin]:168
+                                     Delegate/Copy (NC, X32)      0.000      1.107      1.524     1.660%    46.857%      0.000             26   [Delegate]:0
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      2.038      2.713     2.953%    49.810%      0.000             26   [Delegate]:1
+                                    Delegate/Slice (ND, X32)      0.000      0.120      0.196     0.213%    50.023%      0.000             26   [Delegate]:4
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.079      0.135     0.147%    50.170%      0.000             26   [Delegate]:5
+                                       Delegate/Sigmoid (NC)      0.000      0.043      0.150     0.245%    50.414%      0.000             39   [Delegate]:6
+                                      Delegate/Multiply (ND)      0.000      0.022      0.154     0.252%    50.667%      0.000             39   [Delegate]:7
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.400      0.356     0.388%    51.054%      0.000             26   [Delegate]:8
+                                       Delegate/Sigmoid (NC)      0.000      0.045      0.070     0.076%    51.131%      0.000             26   [Delegate]:9
+                                      Delegate/Multiply (ND)      0.000      0.018      0.026     0.028%    51.159%      0.000             26   [Delegate]:10
+                                           Delegate/Add (ND)      0.000      0.018      0.031     0.034%    51.193%      0.000             26   [Delegate]:14
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.313      0.350     0.381%    51.574%      0.000             26   [Delegate]:15
+                                       Delegate/Sigmoid (NC)      0.000      0.044      0.057     0.062%    51.636%      0.000             26   [Delegate]:16
+                                      Delegate/Multiply (ND)      0.000      0.019      0.025     0.027%    51.663%      0.000             26   [Delegate]:17
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.491      0.343     0.373%    52.036%      0.000             26   [Delegate]:18
+                                       Delegate/Sigmoid (NC)      0.000      0.045      0.069     0.075%    52.112%      0.000             26   [Delegate]:19
+                                      Delegate/Multiply (ND)      0.000      0.019      0.022     0.024%    52.136%      0.000             26   [Delegate]:20
+                                           Delegate/Add (ND)      0.000      0.020      0.029     0.032%    52.168%      0.000             26   [Delegate]:21
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.115      0.126     0.137%    52.305%      0.000             26   [Delegate]:22
+                                       Delegate/Sigmoid (NC)      0.000      0.043      0.056     0.061%    52.366%      0.000             26   [Delegate]:23
+                                      Delegate/Multiply (ND)      0.000      0.020      0.027     0.029%    52.395%      0.000             26   [Delegate]:24
+                                     Delegate/Copy (NC, X32)      0.000      0.049      0.096     0.104%    52.499%      0.000             26   [Delegate]:25
+                                     Delegate/Copy (NC, X32)      0.000      0.251      0.626     0.681%    53.180%      0.000             26   [Delegate]:30
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.877      0.960     1.046%    54.226%      0.000             26   [Delegate]:31
+                                       Delegate/Sigmoid (NC)      0.000      0.130      0.257     0.279%    54.505%      0.000             26   [Delegate]:32
+                                      Delegate/Multiply (ND)      0.000      0.294      0.372     0.405%    54.911%      0.000             26   [Delegate]:33
+                                     RESIZE_NEAREST_NEIGHBOR      9.042      0.928      0.445     0.242%    55.153%      0.000             13   [Builtin]:203
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.983      1.608     0.875%    56.028%      0.000             13   [Delegate]:34
+                                       Delegate/Sigmoid (NC)      0.000      0.354      0.118     0.064%    56.093%      0.000             13   [Delegate]:35
+                                      Delegate/Multiply (ND)      0.000      0.301      0.066     0.036%    56.129%      0.000             13   [Delegate]:36
+                                     Delegate/Copy (NC, X32)      0.000      0.444      0.262     0.143%    56.271%      0.000             13   [Delegate]:37
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.879      0.929     0.506%    56.777%      0.000             13   [Delegate]:38
+                                       Delegate/Sigmoid (NC)      0.000      0.127      0.181     0.099%    56.876%      0.000             13   [Delegate]:39
+                                      Delegate/Multiply (ND)      0.000      0.151      0.173     0.094%    56.970%      0.000             13   [Delegate]:40
+                                    Delegate/Slice (ND, X32)      0.000      0.099      0.107     0.058%    57.028%      0.000             13   [Delegate]:41
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.080      0.122     0.066%    57.095%      0.000             13   [Delegate]:42
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.322      0.343     0.187%    57.281%      0.000             13   [Delegate]:45
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.382      0.360     0.196%    57.477%      0.000             13   [Delegate]:48
+                                       Delegate/Sigmoid (NC)      0.000      0.046      0.051     0.028%    57.505%      0.000             13   [Delegate]:49
+                                      Delegate/Multiply (ND)      0.000      0.018      0.017     0.009%    57.515%      0.000             13   [Delegate]:50
+                                           Delegate/Add (ND)      0.000      0.017      0.019     0.010%    57.525%      0.000             13   [Delegate]:51
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.086      0.085     0.047%    57.571%      0.000             13   [Delegate]:59
+                                     Delegate/Copy (NC, X32)      0.000      0.039      0.042     0.023%    57.594%      0.000             13   [Delegate]:62
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.141      0.165     0.090%    57.684%      0.000             13   [Delegate]:63
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.073     0.040%    57.724%      0.000             13   [Delegate]:64
+                                      Delegate/Multiply (ND)      0.000      0.026      0.030     0.016%    57.740%      0.000             13   [Delegate]:65
+                                    Delegate/Slice (ND, X32)      0.000      0.121      0.140     0.076%    57.816%      0.000             13   [Delegate]:66
+                                     Delegate/Copy (NC, X32)      0.000      0.345      0.300     0.163%    57.979%      0.000             13   [Delegate]:67
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.973      0.977     0.532%    58.511%      0.000             13   [Delegate]:68
+                                       Delegate/Sigmoid (NC)      0.000      0.131      0.134     0.073%    58.584%      0.000             13   [Delegate]:69
+                                      Delegate/Multiply (ND)      0.000      0.149      0.150     0.082%    58.666%      0.000             13   [Delegate]:70
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.864      1.902     1.035%    59.701%      0.000             13   [Delegate]:71
+                                       Delegate/Sigmoid (NC)      0.000      0.048      0.047     0.026%    59.727%      0.000             13   [Delegate]:72
+                                      Delegate/Multiply (ND)      0.000      0.017      0.018     0.010%    59.737%      0.000             13   [Delegate]:73
+                                    Delegate/Slice (ND, X32)      0.000      0.042      0.044     0.024%    59.761%      0.000             13   [Delegate]:78
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.929      0.851     0.463%    60.224%      0.000             13   [Delegate]:79
+                                       Delegate/Sigmoid (NC)      0.000      0.025      0.030     0.016%    60.240%      0.000             13   [Delegate]:80
+                                      Delegate/Multiply (ND)      0.000      0.010      0.014     0.007%    60.248%      0.000             13   [Delegate]:81
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.620      0.679     0.370%    60.618%      0.000             13   [Delegate]:82
+                                       Delegate/Sigmoid (NC)      0.000      0.043      0.049     0.027%    60.645%      0.000             13   [Delegate]:83
+                                      Delegate/Multiply (ND)      0.000      0.018      0.022     0.012%    60.657%      0.000             13   [Delegate]:84
+                                           Delegate/Add (ND)      0.000      0.026      0.028     0.015%    60.672%      0.000             13   [Delegate]:85
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.348      0.333     0.181%    60.853%      0.000             13   [Delegate]:86
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.087      0.098     0.053%    60.906%      0.000             13   [Delegate]:87
+                                Delegate/Static Reshape (NC)      0.000      0.026      0.027     0.015%    60.921%      0.000             13   [Delegate]:88
+                                    Delegate/Slice (ND, X32)      0.000      0.009      0.009     0.005%    60.926%      0.000             13   [Delegate]:89
+                                    Delegate/Slice (ND, X32)      0.000      0.009      0.010     0.005%    60.932%      0.000             13   [Delegate]:90
+                                    Delegate/Slice (ND, X32)      0.000      0.019      0.018     0.010%    60.941%      0.000             13   [Delegate]:91
+                                      Delegate/Multiply (ND)      0.000      0.008      0.010     0.005%    60.947%      0.000             13   [Delegate]:92
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.013      0.014     0.008%    60.954%      0.000             13   [Delegate]:93
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    60.954%      0.000             13   [Delegate]:94
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    60.954%      0.000             13   [Delegate]:95
+               Delegate/Batch Matrix Multiply (NC, F32) GEMM      0.000      0.280      0.318     0.173%    61.128%      0.000             13   [Delegate]:96
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    61.128%      0.000             13   [Delegate]:97
+                                  Delegate/Softmax (NC, F32)      0.000      0.194      0.203     0.110%    61.238%      0.000             13   [Delegate]:98
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.393      0.425     0.231%    61.469%      0.000             13   [Delegate]:99
+                                Delegate/Static Reshape (NC)      0.000      0.057      0.057     0.031%    61.500%      0.000             13   [Delegate]:100
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    61.500%      0.000             13   [Delegate]:101
+               Delegate/Batch Matrix Multiply (NC, F32) GEMM      0.000      0.897      0.975     0.531%    62.031%      0.000             13   [Delegate]:102
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    62.031%      0.000             13   [Delegate]:103
+                                Delegate/Static Reshape (NC)      0.000      0.029      0.030     0.016%    62.047%      0.000             13   [Delegate]:104
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.029      0.030     0.016%    62.064%      0.000             13   [Delegate]:105
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.075      0.075     0.041%    62.105%      0.000             13   [Delegate]:106
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.035      0.032     0.017%    62.122%      0.000             13   [Delegate]:107
+                                           Delegate/Add (ND)      0.000      0.024      0.025     0.014%    62.135%      0.000             13   [Delegate]:108
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.026      0.026     0.014%    62.150%      0.000             13   [Delegate]:109
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.144      0.152     0.083%    62.232%      0.000             13   [Delegate]:110
+                                           Delegate/Add (ND)      0.000      0.033      0.037     0.020%    62.252%      0.000             13   [Delegate]:111
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.284      0.339     0.184%    62.437%      0.000             13   [Delegate]:112
+                                       Delegate/Sigmoid (NC)      0.000      0.063      0.068     0.037%    62.474%      0.000             13   [Delegate]:113
+                                      Delegate/Multiply (ND)      0.000      0.034      0.033     0.018%    62.491%      0.000             13   [Delegate]:114
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.300      0.338     0.184%    62.675%      0.000             13   [Delegate]:115
+                                           Delegate/Add (ND)      0.000      0.027      0.029     0.016%    62.691%      0.000             13   [Delegate]:116
+                                    Delegate/Slice (ND, X32)      0.000      0.061      0.052     0.028%    62.719%      0.000             13   [Delegate]:117
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.367      1.444     0.786%    63.506%      0.000             13   [Delegate]:122
+                                       Delegate/Sigmoid (NC)      0.000      0.066      0.068     0.037%    63.543%      0.000             13   [Delegate]:123
+                                      Delegate/Multiply (ND)      0.000      0.036      0.036     0.020%    63.563%      0.000             13   [Delegate]:124
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.337      0.342     0.186%    63.749%      0.000             13   [Delegate]:125
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.066     0.036%    63.785%      0.000             13   [Delegate]:126
+                                      Delegate/Multiply (ND)      0.000      0.027      0.027     0.015%    63.800%      0.000             13   [Delegate]:127
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.034      0.037     0.020%    63.820%      0.000             13   [Delegate]:128
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.011      0.012     0.006%    63.827%      0.000             13   [Delegate]:129
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    63.827%      0.000             13   [Delegate]:130
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.712      0.741     0.403%    64.230%      0.000             13   [Delegate]:131
+                                       Delegate/Sigmoid (NC)      0.000      0.024      0.028     0.015%    64.245%      0.000             13   [Delegate]:132
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.090      0.101     0.055%    64.300%      0.000             13   [Delegate]:134
+                                       Delegate/Sigmoid (NC)      0.000      0.022      0.024     0.013%    64.313%      0.000             13   [Delegate]:135
+                                      Delegate/Multiply (ND)      0.000      0.021      0.013     0.007%    64.320%      0.000             13   [Delegate]:136
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.013      0.013     0.007%    64.327%      0.000             13   [Delegate]:137
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.006      0.007     0.004%    64.331%      0.000             13   [Delegate]:138
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    64.331%      0.000             13   [Delegate]:139
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.494      0.513     0.279%    64.610%      0.000             13   [Delegate]:140
+                                       Delegate/Sigmoid (NC)      0.000      0.018      0.019     0.011%    64.621%      0.000             13   [Delegate]:141
+                                      Delegate/Multiply (ND)      0.000      0.007      0.007     0.004%    64.625%      0.000             13   [Delegate]:142
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.029      0.030     0.016%    64.641%      0.000             13   [Delegate]:143
+                                       Delegate/Sigmoid (NC)      0.000      0.017      0.017     0.009%    64.650%      0.000             13   [Delegate]:144
+                                      Delegate/Multiply (ND)      0.000      0.006      0.006     0.003%    64.654%      0.000             13   [Delegate]:145
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.007      0.008     0.004%    64.658%      0.000             13   [Delegate]:146
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.004      0.005     0.003%    64.660%      0.000             13   [Delegate]:147
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    64.660%      0.000             13   [Delegate]:148
+                                     Delegate/Copy (NC, X32)      0.000      0.020      0.021     0.011%    64.672%      0.000             13   [Delegate]:149
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.753      0.644     0.351%    65.022%      0.000             13   [Delegate]:150
+                                       Delegate/Sigmoid (NC)      0.000      0.336      0.338     0.184%    65.206%      0.000             13   [Delegate]:151
+                                      Delegate/Multiply (ND)      0.000      0.396      0.370     0.201%    65.408%      0.000             13   [Delegate]:152
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.575      0.609     0.332%    65.739%      0.000             13   [Delegate]:156
+                                       Delegate/Sigmoid (NC)      0.000      0.297      0.353     0.192%    65.931%      0.000             13   [Delegate]:157
+                                      Delegate/Multiply (ND)      0.000      0.412      0.373     0.203%    66.134%      0.000             13   [Delegate]:158
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.616      0.699     0.381%    66.515%      0.000             13   [Delegate]:159
+                                       Delegate/Sigmoid (NC)      0.000      0.413      0.364     0.198%    66.713%      0.000             13   [Delegate]:160
+                                      Delegate/Multiply (ND)      0.000      0.530      0.416     0.227%    66.940%      0.000             13   [Delegate]:161
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.223      0.228     0.124%    67.064%      0.000             13   [Delegate]:162
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.024      0.022     0.012%    67.076%      0.000             13   [Delegate]:163
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    67.076%      0.000             13   [Delegate]:164
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.379      0.385     0.210%    67.286%      0.000             13   [Delegate]:165
+                                       Delegate/Sigmoid (NC)      0.000      0.127      0.143     0.078%    67.364%      0.000             13   [Delegate]:166
+                                      Delegate/Multiply (ND)      0.000      0.085      0.094     0.051%    67.415%      0.000             13   [Delegate]:167
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.285      0.308     0.167%    67.583%      0.000             13   [Delegate]:168
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.084     0.045%    67.628%      0.000             13   [Delegate]:169
+                                      Delegate/Multiply (ND)      0.000      0.032      0.033     0.018%    67.647%      0.000             13   [Delegate]:170
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.129      0.178     0.097%    67.743%      0.000             13   [Delegate]:171
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.066     0.036%    67.779%      0.000             13   [Delegate]:172
+                                      Delegate/Multiply (ND)      0.000      0.025      0.026     0.014%    67.793%      0.000             13   [Delegate]:173
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.140      0.160     0.087%    67.880%      0.000             13   [Delegate]:174
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.066     0.036%    67.916%      0.000             13   [Delegate]:175
+                                      Delegate/Multiply (ND)      0.000      0.027      0.045     0.025%    67.941%      0.000             13   [Delegate]:176
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.030      0.031     0.017%    67.958%      0.000             13   [Delegate]:177
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.007      0.008     0.005%    67.963%      0.000             13   [Delegate]:178
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    67.963%      0.000             13   [Delegate]:179
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.191      0.205     0.112%    68.074%      0.000             13   [Delegate]:180
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.067     0.037%    68.111%      0.000             13   [Delegate]:181
+                                      Delegate/Multiply (ND)      0.000      0.032      0.030     0.017%    68.128%      0.000             13   [Delegate]:182
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.226      0.169     0.092%    68.220%      0.000             13   [Delegate]:183
+                                       Delegate/Sigmoid (NC)      0.000      0.025      0.025     0.014%    68.233%      0.000             13   [Delegate]:184
+                                      Delegate/Multiply (ND)      0.000      0.010      0.012     0.007%    68.240%      0.000             13   [Delegate]:185
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.041      0.042     0.023%    68.262%      0.000             13   [Delegate]:186
+                                       Delegate/Sigmoid (NC)      0.000      0.023      0.024     0.013%    68.275%      0.000             13   [Delegate]:187
+                                      Delegate/Multiply (ND)      0.000      0.017      0.013     0.007%    68.282%      0.000             13   [Delegate]:188
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.040      0.042     0.023%    68.305%      0.000             13   [Delegate]:189
+                                       Delegate/Sigmoid (NC)      0.000      0.023      0.025     0.013%    68.319%      0.000             13   [Delegate]:190
+                                      Delegate/Multiply (ND)      0.000      0.012      0.012     0.006%    68.325%      0.000             13   [Delegate]:191
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.016      0.013     0.007%    68.333%      0.000             13   [Delegate]:192
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.005      0.005     0.003%    68.335%      0.000             13   [Delegate]:193
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    68.335%      0.000             13   [Delegate]:194
+                                     Delegate/Copy (NC, X32)      0.000      0.022      0.022     0.012%    68.347%      0.000             13   [Delegate]:195
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      2.679      2.724     1.483%    69.830%      0.000             13   [Delegate]:196
+                                       Delegate/Sigmoid (NC)      0.000      0.134      0.160     0.087%    69.918%      0.000             13   [Delegate]:197
+                                      Delegate/Multiply (ND)      0.000      0.091      0.096     0.052%    69.970%      0.000             13   [Delegate]:198
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.325      1.343     0.731%    70.701%      0.000             13   [Delegate]:199
+                                       Delegate/Sigmoid (NC)      0.000      0.147      0.157     0.085%    70.786%      0.000             13   [Delegate]:200
+                                      Delegate/Multiply (ND)      0.000      0.096      0.127     0.069%    70.855%      0.000             13   [Delegate]:201
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.181      0.196     0.107%    70.962%      0.000             13   [Delegate]:202
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.123      0.130     0.071%    71.033%      0.000             13   [Delegate]:203
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    71.033%      0.000             13   [Delegate]:204
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.407      1.498     0.816%    71.848%      0.000             13   [Delegate]:205
+                                       Delegate/Sigmoid (NC)      0.000      0.044      0.045     0.025%    71.873%      0.000             13   [Delegate]:206
+                                      Delegate/Multiply (ND)      0.000      0.018      0.028     0.015%    71.888%      0.000             13   [Delegate]:207
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.314      0.322     0.175%    72.064%      0.000             13   [Delegate]:208
+                                       Delegate/Sigmoid (NC)      0.000      0.149      0.059     0.032%    72.096%      0.000             13   [Delegate]:209
+                                      Delegate/Multiply (ND)      0.000      0.019      0.018     0.010%    72.106%      0.000             13   [Delegate]:210
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.048      0.049     0.027%    72.132%      0.000             13   [Delegate]:211
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.027      0.032     0.018%    72.150%      0.000             13   [Delegate]:212
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    72.150%      0.000             13   [Delegate]:213
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.936      0.872     0.475%    72.625%      0.000             13   [Delegate]:214
+                                       Delegate/Sigmoid (NC)      0.000      0.025      0.025     0.014%    72.638%      0.000             13   [Delegate]:215
+                                      Delegate/Multiply (ND)      0.000      0.015      0.013     0.007%    72.645%      0.000             13   [Delegate]:216
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.091      0.094     0.051%    72.696%      0.000             13   [Delegate]:217
+                                       Delegate/Sigmoid (NC)      0.000      0.022      0.022     0.012%    72.708%      0.000             13   [Delegate]:218
+                                      Delegate/Multiply (ND)      0.000      0.012      0.013     0.007%    72.715%      0.000             13   [Delegate]:219
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.018      0.019     0.010%    72.725%      0.000             13   [Delegate]:220
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.010      0.025     0.014%    72.739%      0.000             13   [Delegate]:221
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%    72.739%      0.000             13   [Delegate]:222
+                                     Delegate/Copy (NC, X32)      0.000      0.171      0.176     0.096%    72.835%      0.000             13   [Delegate]:223
+                                    Delegate/Slice (ND, X32)      0.000      0.014      0.014     0.008%    72.843%      0.000             13   [Delegate]:224
+                                    Delegate/Slice (ND, X32)      0.000      0.012      0.017     0.009%    72.852%      0.000             13   [Delegate]:225
+                                      Delegate/Subtract (ND)      0.000      0.052      0.025     0.014%    72.866%      0.000             13   [Delegate]:226
+                                           Delegate/Add (ND)      0.000      0.014      0.020     0.011%    72.876%      0.000             13   [Delegate]:227
+                                           Delegate/Add (ND)      0.000      0.010      0.011     0.006%    72.882%      0.000             13   [Delegate]:228
+                                      Delegate/Multiply (ND)      0.000      0.007      0.007     0.004%    72.886%      0.000             13   [Delegate]:229
+                                      Delegate/Subtract (ND)      0.000      0.009      0.010     0.005%    72.892%      0.000             13   [Delegate]:230
+                                     Delegate/Copy (NC, X32)      0.000      0.015      0.014     0.008%    72.900%      0.000             13   [Delegate]:231
+                                      Delegate/Multiply (ND)      0.000      0.017      0.018     0.010%    72.909%      0.000             13   [Delegate]:232
+                                       Delegate/Sigmoid (NC)      0.000      0.024      0.029     0.016%    72.925%      0.000             13   [Delegate]:233
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.361      0.357     0.194%    73.120%      0.000             13   [Delegate]:234
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.073     0.040%    73.159%      0.000             13   [Delegate]:235
+                                      Delegate/Multiply (ND)      0.000      0.262      0.085     0.046%    73.206%      0.000             13   [Delegate]:236
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.267      0.263     0.143%    73.349%      0.000             13   [Delegate]:237
+                                       Delegate/Sigmoid (NC)      0.000      0.024      0.024     0.013%    73.362%      0.000             13   [Delegate]:238
+                                      Delegate/Multiply (ND)      0.000      0.043      0.018     0.010%    73.372%      0.000             13   [Delegate]:239
+                                      Delegate/Multiply (ND)      0.000      0.016      0.018     0.010%    73.382%      0.000             13   [Delegate]:240
+                                     Delegate/Copy (NC, X32)      0.000      0.390      0.293     0.160%    73.542%      0.000             13   [Delegate]:241
+                                     RESIZE_NEAREST_NEIGHBOR     63.376      0.245      0.252     0.137%    73.679%      0.000             13   [Builtin]:443
+                                     RESIZE_NEAREST_NEIGHBOR     63.625      0.219      0.230     0.125%    73.804%      0.000             13   [Builtin]:448
+                                           Delegate/Add (ND)      0.000      0.574      0.550     0.300%    74.103%      0.000             13   [Delegate]:0
+                                           Delegate/Add (ND)      0.000      0.402      0.461     0.251%    74.354%      0.000             13   [Delegate]:1
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      5.466      5.728     3.118%    77.473%      0.000             13   [Delegate]:2
+                                       Delegate/Sigmoid (NC)      0.000      0.417      0.379     0.207%    77.679%      0.000             13   [Delegate]:3
+                                      Delegate/Multiply (ND)      0.000      0.410      0.414     0.226%    77.905%      0.000             13   [Delegate]:4
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      5.371      5.296     2.883%    80.788%      0.000             13   [Delegate]:5
+                Delegate/Deconvolution (NHWC, F32) Subconv2D      0.000      5.862      5.838     3.178%    83.966%      0.000             13   [Delegate]:8
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000     21.487     21.555    11.735%    95.701%      0.000             13   [Delegate]:9
+                                       Delegate/Sigmoid (NC)      0.000      1.430      1.466     0.798%    96.499%      0.000             13   [Delegate]:10
+                                      Delegate/Multiply (ND)      0.000      1.883      1.936     1.054%    97.553%      0.000             13   [Delegate]:11
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      1.639      1.569     0.854%    98.408%      0.000             13   [Delegate]:12
+                                       Delegate/Sigmoid (NC)      0.000      0.713      0.765     0.416%    98.824%      0.000             13   [Delegate]:13
+                                      Delegate/Multiply (ND)      0.000      0.884      0.940     0.512%    99.336%      0.000             13   [Delegate]:14
+                      Delegate/Transpose (ND, X32) Transpose      0.000      1.702      1.220     0.664%   100.000%      0.000             13   [Delegate]:15
+
+============================================================== Top by Computation Time ===============================================================
+                                                 [node type]    [start]    [first]   [avg ms]        [%]     [cdf%]   [mem KB] [times called]   [Name]
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000     21.487     21.555    11.735%    11.735%      0.000             13   [Delegate]:9
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      7.667      7.281     3.964%    15.698%      0.000             13   [Delegate]:42
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      7.806      6.263     3.410%    19.108%      0.000             13   [Delegate]:23
+                Delegate/Deconvolution (NHWC, F32) Subconv2D      0.000      5.862      5.838     3.178%    22.287%      0.000             13   [Delegate]:8
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      5.466      5.728     3.118%    25.405%      0.000             13   [Delegate]:2
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      2.038      2.713     2.953%    28.358%      0.000             26   [Delegate]:1
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      5.371      5.296     2.883%    31.242%      0.000             13   [Delegate]:5
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      3.644      3.651     1.988%    33.229%      0.000             13   [Delegate]:78
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      4.442      3.429     1.867%    35.096%      0.000             13   [Delegate]:4
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      3.596      3.269     1.780%    36.875%      0.000             13   [Delegate]:1
+                                     Delegate/Copy (NC, X32)      0.000      1.107      1.524     1.660%    38.535%      0.000             26   [Delegate]:0
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      2.679      2.724     1.483%    40.018%      0.000             13   [Delegate]:196
+                                     Delegate/Copy (NC, X32)      0.000      2.836      2.644     1.439%    41.457%      0.000             13   [Delegate]:19
+                                      Delegate/Multiply (ND)      0.000      1.924      0.881     1.439%    42.896%      0.000             39   [Delegate]:3
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      1.530      1.294     1.409%    44.306%      0.000             26   [Delegate]:119
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      2.594      2.244     1.222%    45.527%      0.000             13   [Delegate]:20
+                                      Delegate/Multiply (ND)      0.000      2.018      2.020     1.100%    46.627%      0.000             13   [Delegate]:22
+                                       Delegate/Sigmoid (NC)      0.000      1.722      0.652     1.065%    47.692%      0.000             39   [Delegate]:2
+                                      Delegate/Multiply (ND)      0.000      1.883      1.936     1.054%    48.746%      0.000             13   [Delegate]:11
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.877      0.960     1.046%    49.791%      0.000             26   [Delegate]:31
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.962      0.956     1.041%    50.832%      0.000             26   [Delegate]:75
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.864      1.902     1.035%    51.868%      0.000             13   [Delegate]:71
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      2.352      1.894     1.031%    52.899%      0.000             13   [Delegate]:39
+                      Delegate/Transpose (ND, X32) Transpose      0.000      2.187      1.768     0.962%    53.861%      0.000             13   [Delegate]:0
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.098      0.547     0.894%    54.755%      0.000             39   [Delegate]:11
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.983      1.608     0.875%    55.631%      0.000             13   [Delegate]:34
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      1.639      1.569     0.854%    56.485%      0.000             13   [Delegate]:12
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.407      1.498     0.816%    57.301%      0.000             13   [Delegate]:205
+                                       Delegate/Sigmoid (NC)      0.000      1.853      1.482     0.807%    58.108%      0.000             13   [Delegate]:21
+                                       Delegate/Sigmoid (NC)      0.000      1.430      1.466     0.798%    58.906%      0.000             13   [Delegate]:10
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.367      1.444     0.786%    59.692%      0.000             13   [Delegate]:122
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.325      1.343     0.731%    60.423%      0.000             13   [Delegate]:199
+                                     Delegate/Copy (NC, X32)      0.000      0.251      0.626     0.681%    61.105%      0.000             26   [Delegate]:30
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      1.474      1.225     0.667%    61.772%      0.000             13   [Delegate]:7
+                      Delegate/Transpose (ND, X32) Transpose      0.000      1.702      1.220     0.664%    62.436%      0.000             13   [Delegate]:15
+                                      Delegate/Multiply (ND)      0.000      1.443      1.104     0.601%    63.037%      0.000             13   [Delegate]:41
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.289      0.512     0.557%    63.594%      0.000             26   [Delegate]:153
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.822      0.339     0.553%    64.147%      0.000             39   [Delegate]:26
+                                      Delegate/Multiply (ND)      0.000      0.968      1.007     0.548%    64.695%      0.000             13   [Delegate]:9
+                                      Delegate/Multiply (ND)      0.000      0.972      0.995     0.542%    65.237%      0.000             13   [Delegate]:6
+               Delegate/Batch Matrix Multiply (NC, F32) GEMM      0.000      1.333      0.992     0.540%    65.777%      0.000             13   [Delegate]:143
+                                     Delegate/Copy (NC, X32)      0.000      0.987      0.984     0.536%    66.313%      0.000             13   [Delegate]:38
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.973      0.977     0.532%    66.845%      0.000             13   [Delegate]:68
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.903      0.975     0.531%    67.376%      0.000             13   [Delegate]:111
+               Delegate/Batch Matrix Multiply (NC, F32) GEMM      0.000      0.897      0.975     0.531%    67.907%      0.000             13   [Delegate]:102
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.138      0.952     0.518%    68.425%      0.000             13   [Delegate]:14
+                                      Delegate/Multiply (ND)      0.000      0.884      0.940     0.512%    68.937%      0.000             13   [Delegate]:14
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.879      0.929     0.506%    69.443%      0.000             13   [Delegate]:38
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.936      0.872     0.475%    69.917%      0.000             13   [Delegate]:214
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.929      0.851     0.463%    70.381%      0.000             13   [Delegate]:79
+                                    Delegate/Slice (ND, X32)      0.000      0.655      0.850     0.463%    70.844%      0.000             13   [Delegate]:18
+                                    Delegate/Slice (ND, X32)      0.000      0.589      0.811     0.441%    71.285%      0.000             13   [Delegate]:10
+                                    Delegate/Slice (ND, X32)      0.000      0.235      0.264     0.431%    71.715%      0.000             39   [Delegate]:29
+                                       Delegate/Sigmoid (NC)      0.000      0.749      0.769     0.418%    72.134%      0.000             13   [Delegate]:8
+                                       Delegate/Sigmoid (NC)      0.000      0.713      0.765     0.416%    72.550%      0.000             13   [Delegate]:13
+                                       Delegate/Sigmoid (NC)      0.000      0.729      0.763     0.415%    72.966%      0.000             13   [Delegate]:40
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      1.069      0.749     0.408%    73.373%      0.000             13   [Delegate]:30
+                                      Delegate/Multiply (ND)      0.000      0.294      0.372     0.405%    73.778%      0.000             26   [Delegate]:33
+                                       Delegate/Sigmoid (NC)      0.000      0.914      0.741     0.404%    74.182%      0.000             13   [Delegate]:5
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.712      0.741     0.403%    74.585%      0.000             13   [Delegate]:131
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.400      0.356     0.388%    74.973%      0.000             26   [Delegate]:8
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.596      0.710     0.386%    75.360%      0.000             13   [Delegate]:81
+                                      Delegate/Multiply (ND)      0.000      0.585      0.236     0.385%    75.745%      0.000             39   [Delegate]:28
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.854      0.704     0.383%    76.128%      0.000             13   [Delegate]:33
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.313      0.350     0.381%    76.510%      0.000             26   [Delegate]:15
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.616      0.699     0.381%    76.890%      0.000             13   [Delegate]:159
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.324      0.346     0.377%    77.267%      0.000             26   [Delegate]:52
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.491      0.343     0.373%    77.641%      0.000             26   [Delegate]:18
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.620      0.679     0.370%    78.011%      0.000             13   [Delegate]:82
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.604      0.666     0.363%    78.373%      0.000             13   [Delegate]:160
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.316      0.327     0.355%    78.729%      0.000             26   [Delegate]:55
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.753      0.644     0.351%    79.079%      0.000             13   [Delegate]:150
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.587      0.623     0.339%    79.419%      0.000             13   [Delegate]:123
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.575      0.609     0.332%    79.750%      0.000             13   [Delegate]:156
+                                       Delegate/Sigmoid (NC)      0.000      0.363      0.192     0.314%    80.064%      0.000             39   [Delegate]:27
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.555      0.570     0.310%    80.375%      0.000             13   [Delegate]:45
+                                           Delegate/Add (ND)      0.000      0.574      0.550     0.300%    80.674%      0.000             13   [Delegate]:0
+                                       Delegate/Sigmoid (NC)      0.000      0.130      0.257     0.279%    80.954%      0.000             26   [Delegate]:32
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.494      0.513     0.279%    81.233%      0.000             13   [Delegate]:140
+                                           Delegate/Add (ND)      0.000      0.571      0.472     0.257%    81.490%      0.000             13   [Delegate]:17
+                                      Delegate/Multiply (ND)      0.000      0.022      0.154     0.252%    81.742%      0.000             39   [Delegate]:7
+                                           Delegate/Add (ND)      0.000      0.402      0.461     0.251%    81.993%      0.000             13   [Delegate]:1
+                                       Delegate/Sigmoid (NC)      0.000      0.043      0.150     0.245%    82.238%      0.000             39   [Delegate]:6
+                                     RESIZE_NEAREST_NEIGHBOR      9.042      0.928      0.445     0.242%    82.480%      0.000             13   [Builtin]:203
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.222     0.242%    82.722%      0.000             26   [Delegate]:154
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.393      0.425     0.231%    82.954%      0.000             13   [Delegate]:99
+                                      Delegate/Multiply (ND)      0.000      0.033      0.209     0.227%    83.181%      0.000             26   [Delegate]:155
+                                      Delegate/Multiply (ND)      0.000      0.523      0.417     0.227%    83.408%      0.000             13   [Delegate]:16
+                                      Delegate/Multiply (ND)      0.000      0.530      0.416     0.227%    83.634%      0.000             13   [Delegate]:161
+                                      Delegate/Multiply (ND)      0.000      0.410      0.414     0.226%    83.860%      0.000             13   [Delegate]:4
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.343      0.394     0.214%    84.074%      0.000             13   [Delegate]:140
+                                    Delegate/Slice (ND, X32)      0.000      0.120      0.196     0.213%    84.287%      0.000             26   [Delegate]:4
+                                      Delegate/Multiply (ND)      0.000      0.477      0.387     0.210%    84.498%      0.000             13   [Delegate]:25
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.379      0.385     0.210%    84.707%      0.000             13   [Delegate]:165
+                                       Delegate/Sigmoid (NC)      0.000      0.417      0.379     0.207%    84.914%      0.000             13   [Delegate]:3
+                                      Delegate/Multiply (ND)      0.000      0.412      0.373     0.203%    85.117%      0.000             13   [Delegate]:158
+                                     Delegate/Copy (NC, X32)      0.000      0.354      0.186     0.203%    85.320%      0.000             26   [Delegate]:74
+                                      Delegate/Multiply (ND)      0.000      0.396      0.370     0.201%    85.521%      0.000             13   [Delegate]:152
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.545      0.368     0.201%    85.722%      0.000             13   [Delegate]:114
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.340      0.367     0.200%    85.922%      0.000             13   [Delegate]:88
+                                       Delegate/Sigmoid (NC)      0.000      0.413      0.364     0.198%    86.120%      0.000             13   [Delegate]:160
+                                       Delegate/Sigmoid (NC)      0.000      0.457      0.364     0.198%    86.318%      0.000             13   [Delegate]:15
+                                       Delegate/Sigmoid (NC)      0.000      0.412      0.363     0.198%    86.515%      0.000             13   [Delegate]:24
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.382      0.360     0.196%    86.711%      0.000             13   [Delegate]:48
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.361      0.357     0.194%    86.906%      0.000             13   [Delegate]:234
+                                       Delegate/Sigmoid (NC)      0.000      0.297      0.353     0.192%    87.098%      0.000             13   [Delegate]:157
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.322      0.343     0.187%    87.285%      0.000             13   [Delegate]:45
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.337      0.342     0.186%    87.471%      0.000             13   [Delegate]:125
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.314      0.340     0.185%    87.656%      0.000             13   [Delegate]:62
+                                    Delegate/Slice (ND, X32)      0.000      0.409      0.340     0.185%    87.842%      0.000             13   [Delegate]:37
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.316      0.340     0.185%    88.027%      0.000             13   [Delegate]:95
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.284      0.339     0.184%    88.211%      0.000             13   [Delegate]:112
+                                       Delegate/Sigmoid (NC)      0.000      0.336      0.338     0.184%    88.395%      0.000             13   [Delegate]:151
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.300      0.338     0.184%    88.579%      0.000             13   [Delegate]:115
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.388      0.335     0.183%    88.761%      0.000             13   [Delegate]:91
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.348      0.333     0.181%    88.943%      0.000             13   [Delegate]:86
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.317      0.331     0.180%    89.123%      0.000             13   [Delegate]:98
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.320      0.326     0.178%    89.300%      0.000             13   [Delegate]:59
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.314      0.322     0.175%    89.475%      0.000             13   [Delegate]:208
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.306      0.320     0.174%    89.650%      0.000             13   [Delegate]:156
+               Delegate/Batch Matrix Multiply (NC, F32) GEMM      0.000      0.280      0.318     0.173%    89.823%      0.000             13   [Delegate]:96
+                                     Delegate/Copy (NC, X32)      0.000      0.125      0.157     0.171%    89.994%      0.000             26   [Delegate]:118
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.285      0.308     0.167%    90.162%      0.000             13   [Delegate]:168
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.295      0.304     0.165%    90.327%      0.000             13   [Delegate]:127
+                                     Delegate/Copy (NC, X32)      0.000      0.345      0.300     0.163%    90.490%      0.000             13   [Delegate]:67
+                                     Delegate/Copy (NC, X32)      0.000      0.390      0.293     0.160%    90.650%      0.000             13   [Delegate]:241
+                                       Delegate/Sigmoid (NC)      0.000      0.257      0.095     0.155%    90.805%      0.000             39   [Delegate]:12
+               Delegate/Batch Matrix Multiply (NC, F32) GEMM      0.000      0.299      0.283     0.154%    90.959%      0.000             13   [Delegate]:137
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.079      0.135     0.147%    91.106%      0.000             26   [Delegate]:5
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.267      0.263     0.143%    91.249%      0.000             13   [Delegate]:237
+                                     Delegate/Copy (NC, X32)      0.000      0.444      0.262     0.143%    91.392%      0.000             13   [Delegate]:37
+                                     RESIZE_NEAREST_NEIGHBOR      0.000      1.167      0.256     0.139%    91.531%      0.000             13   [Builtin]:168
+                                     RESIZE_NEAREST_NEIGHBOR     63.376      0.245      0.252     0.137%    91.668%      0.000             13   [Builtin]:443
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.115      0.126     0.137%    91.805%      0.000             26   [Delegate]:22
+                                      Delegate/Multiply (ND)      0.000      0.448      0.119     0.130%    91.934%      0.000             26   [Delegate]:77
+                                     RESIZE_NEAREST_NEIGHBOR     63.625      0.219      0.230     0.125%    92.060%      0.000             13   [Builtin]:448
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.223      0.228     0.124%    92.184%      0.000             13   [Delegate]:162
+                                       Delegate/Sigmoid (NC)      0.000      0.362      0.110     0.119%    92.303%      0.000             26   [Delegate]:43
+                                       Delegate/Sigmoid (NC)      0.000      0.128      0.105     0.115%    92.418%      0.000             26   [Delegate]:76
+                                  Delegate/Softmax (NC, F32)      0.000      0.189      0.210     0.114%    92.532%      0.000             13   [Delegate]:139
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.191      0.205     0.112%    92.644%      0.000             13   [Delegate]:180
+                                  Delegate/Softmax (NC, F32)      0.000      0.194      0.203     0.110%    92.754%      0.000             13   [Delegate]:98
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.181      0.196     0.107%    92.861%      0.000             13   [Delegate]:202
+                                     Delegate/Copy (NC, X32)      0.000      0.049      0.096     0.104%    92.965%      0.000             26   [Delegate]:25
+                                       Delegate/Sigmoid (NC)      0.000      0.127      0.181     0.099%    93.064%      0.000             13   [Delegate]:39
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.129      0.178     0.097%    93.161%      0.000             13   [Delegate]:171
+                                       Delegate/Sigmoid (NC)      0.000      0.127      0.088     0.096%    93.256%      0.000             26   [Delegate]:46
+                                     Delegate/Copy (NC, X32)      0.000      0.171      0.176     0.096%    93.352%      0.000             13   [Delegate]:223
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.145      0.175     0.095%    93.447%      0.000             13   [Delegate]:151
+                                      Delegate/Multiply (ND)      0.000      0.151      0.173     0.094%    93.541%      0.000             13   [Delegate]:40
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.226      0.169     0.092%    93.633%      0.000             13   [Delegate]:183
+                                      Delegate/Multiply (ND)      0.000      0.149      0.084     0.091%    93.724%      0.000             26   [Delegate]:47
+                                      Delegate/Multiply (ND)      0.000      0.305      0.056     0.091%    93.815%      0.000             39   [Delegate]:13
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.141      0.165     0.090%    93.905%      0.000             13   [Delegate]:63
+                            Delegate/Max Pooling (NHWC, F32)      0.000      0.219      0.165     0.090%    93.995%      0.000             13   [Delegate]:115
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.141      0.164     0.089%    94.084%      0.000             13   [Delegate]:70
+                                       Delegate/Sigmoid (NC)      0.000      0.134      0.160     0.087%    94.171%      0.000             13   [Delegate]:197
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.140      0.160     0.087%    94.258%      0.000             13   [Delegate]:174
+                                       Delegate/Sigmoid (NC)      0.000      0.147      0.157     0.085%    94.344%      0.000             13   [Delegate]:200
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.144      0.154     0.084%    94.427%      0.000             13   [Delegate]:106
+                                    Delegate/Slice (ND, X32)      0.000      0.150      0.152     0.083%    94.510%      0.000             13   [Delegate]:73
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.144      0.152     0.083%    94.593%      0.000             13   [Delegate]:110
+                                      Delegate/Multiply (ND)      0.000      0.149      0.150     0.082%    94.675%      0.000             13   [Delegate]:70
+                                       Delegate/Sigmoid (NC)      0.000      0.070      0.075     0.081%    94.756%      0.000             26   [Delegate]:120
+                                       Delegate/Sigmoid (NC)      0.000      0.161      0.145     0.079%    94.835%      0.000             13   [Delegate]:34
+                                           Delegate/Add (ND)      0.000      0.191      0.144     0.078%    94.913%      0.000             13   [Delegate]:36
+                                       Delegate/Sigmoid (NC)      0.000      0.127      0.143     0.078%    94.991%      0.000             13   [Delegate]:166
+                                       Delegate/Sigmoid (NC)      0.000      0.045      0.070     0.076%    95.068%      0.000             26   [Delegate]:9
+                                    Delegate/Slice (ND, X32)      0.000      0.121      0.140     0.076%    95.144%      0.000             13   [Delegate]:66
+                                       Delegate/Sigmoid (NC)      0.000      0.045      0.069     0.075%    95.219%      0.000             26   [Delegate]:19
+                            Delegate/Max Pooling (NHWC, F32)      0.000      0.128      0.138     0.075%    95.294%      0.000             13   [Delegate]:116
+                                       Delegate/Sigmoid (NC)      0.000      0.131      0.134     0.073%    95.367%      0.000             13   [Delegate]:69
+                            Delegate/Max Pooling (NHWC, F32)      0.000      0.127      0.131     0.071%    95.439%      0.000             13   [Delegate]:117
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.123      0.130     0.071%    95.509%      0.000             13   [Delegate]:203
+                                      Delegate/Multiply (ND)      0.000      0.096      0.127     0.069%    95.578%      0.000             13   [Delegate]:201
+                                    Delegate/Slice (ND, X32)      0.000      0.115      0.125     0.068%    95.646%      0.000             13   [Delegate]:48
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.080      0.122     0.066%    95.713%      0.000             13   [Delegate]:42
+                                       Delegate/Sigmoid (NC)      0.000      0.354      0.118     0.064%    95.777%      0.000             13   [Delegate]:35
+                                       Delegate/Sigmoid (NC)      0.000      0.044      0.057     0.062%    95.839%      0.000             26   [Delegate]:16
+                                       Delegate/Sigmoid (NC)      0.000      0.043      0.056     0.061%    95.899%      0.000             26   [Delegate]:23
+                                      Delegate/Multiply (ND)      0.000      0.101      0.054     0.059%    95.959%      0.000             26   [Delegate]:44
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.160      0.107     0.058%    96.017%      0.000             13   [Delegate]:66
+                                    Delegate/Slice (ND, X32)      0.000      0.099      0.107     0.058%    96.075%      0.000             13   [Delegate]:41
+                                       Delegate/Sigmoid (NC)      0.000      0.044      0.051     0.056%    96.131%      0.000             26   [Delegate]:60
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.090      0.101     0.055%    96.186%      0.000             13   [Delegate]:134
+                                       Delegate/Sigmoid (NC)      0.000      0.352      0.101     0.055%    96.241%      0.000             13   [Delegate]:79
+                                      Delegate/Multiply (ND)      0.000      0.029      0.049     0.054%    96.294%      0.000             26   [Delegate]:121
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.087      0.098     0.053%    96.348%      0.000             13   [Delegate]:87
+                                       Delegate/Sigmoid (NC)      0.000      0.098      0.098     0.053%    96.401%      0.000             13   [Delegate]:31
+                                      Delegate/Multiply (ND)      0.000      0.091      0.096     0.052%    96.453%      0.000             13   [Delegate]:198
+                                      Delegate/Multiply (ND)      0.000      0.085      0.094     0.051%    96.505%      0.000             13   [Delegate]:167
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.091      0.094     0.051%    96.556%      0.000             13   [Delegate]:217
+                                       Delegate/Sigmoid (NC)      0.000      0.044      0.045     0.049%    96.604%      0.000             26   [Delegate]:53
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.086      0.088     0.048%    96.652%      0.000             13   [Delegate]:102
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.075      0.087     0.047%    96.699%      0.000             13   [Delegate]:147
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.080      0.087     0.047%    96.746%      0.000             13   [Delegate]:49
+                                       Delegate/Sigmoid (NC)      0.000      0.044      0.043     0.047%    96.793%      0.000             26   [Delegate]:56
+                                      Delegate/Multiply (ND)      0.000      0.040      0.086     0.047%    96.840%      0.000             13   [Delegate]:32
+                                       Delegate/Sigmoid (NC)      0.000      0.066      0.086     0.047%    96.887%      0.000             13   [Delegate]:161
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.086      0.085     0.047%    96.934%      0.000             13   [Delegate]:59
+                                      Delegate/Multiply (ND)      0.000      0.262      0.085     0.046%    96.980%      0.000             13   [Delegate]:236
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.084     0.045%    97.026%      0.000             13   [Delegate]:169
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.081      0.082     0.045%    97.070%      0.000             13   [Delegate]:85
+                                      Delegate/Multiply (ND)      0.000      0.094      0.082     0.044%    97.115%      0.000             13   [Delegate]:35
+                                       Delegate/Sigmoid (NC)      0.000      0.067      0.077     0.042%    97.157%      0.000             13   [Delegate]:82
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.075      0.075     0.041%    97.198%      0.000             13   [Delegate]:106
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.075      0.075     0.041%    97.239%      0.000             13   [Delegate]:128
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.073     0.040%    97.278%      0.000             13   [Delegate]:235
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.073     0.040%    97.318%      0.000             13   [Delegate]:64
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.069     0.038%    97.356%      0.000             13   [Delegate]:112
+                                       Delegate/Sigmoid (NC)      0.000      0.067      0.069     0.037%    97.393%      0.000             13   [Delegate]:124
+                                       Delegate/Sigmoid (NC)      0.000      0.066      0.068     0.037%    97.430%      0.000             13   [Delegate]:123
+                                       Delegate/Sigmoid (NC)      0.000      0.063      0.068     0.037%    97.467%      0.000             13   [Delegate]:113
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.067     0.037%    97.504%      0.000             13   [Delegate]:181
+                                     Delegate/Copy (NC, X32)      0.000      0.065      0.067     0.037%    97.541%      0.000             13   [Delegate]:110
+                                      Delegate/Multiply (ND)      0.000      0.301      0.066     0.036%    97.577%      0.000             13   [Delegate]:36
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.066     0.036%    97.613%      0.000             13   [Delegate]:126
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.066     0.036%    97.649%      0.000             13   [Delegate]:175
+                                       Delegate/Sigmoid (NC)      0.000      0.064      0.066     0.036%    97.684%      0.000             13   [Delegate]:172
+                                      Delegate/Multiply (ND)      0.000      0.048      0.065     0.035%    97.720%      0.000             13   [Delegate]:113
+                                       Delegate/Sigmoid (NC)      0.000      0.075      0.065     0.035%    97.755%      0.000             13   [Delegate]:71
+                                           Delegate/Add (ND)      0.000      0.018      0.031     0.034%    97.789%      0.000             26   [Delegate]:14
+                                           Delegate/Add (ND)      0.000      0.020      0.029     0.032%    97.821%      0.000             26   [Delegate]:21
+                                       Delegate/Sigmoid (NC)      0.000      0.149      0.059     0.032%    97.853%      0.000             13   [Delegate]:209
+                                Delegate/Static Reshape (NC)      0.000      0.060      0.057     0.031%    97.884%      0.000             13   [Delegate]:141
+                                Delegate/Static Reshape (NC)      0.000      0.057      0.057     0.031%    97.915%      0.000             13   [Delegate]:100
+                                       Delegate/Sigmoid (NC)      0.000      0.046      0.056     0.031%    97.946%      0.000             13   [Delegate]:67
+                                      Delegate/Multiply (ND)      0.000      0.020      0.027     0.029%    97.975%      0.000             26   [Delegate]:24
+                                    Delegate/Slice (ND, X32)      0.000      0.061      0.052     0.028%    98.003%      0.000             13   [Delegate]:117
+                                      Delegate/Multiply (ND)      0.000      0.018      0.026     0.028%    98.032%      0.000             26   [Delegate]:10
+                                       Delegate/Sigmoid (NC)      0.000      0.046      0.051     0.028%    98.060%      0.000             13   [Delegate]:49
+                                      Delegate/Multiply (ND)      0.000      0.169      0.050     0.027%    98.087%      0.000             13   [Delegate]:162
+                                      Delegate/Multiply (ND)      0.000      0.019      0.025     0.027%    98.114%      0.000             26   [Delegate]:17
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.048      0.049     0.027%    98.141%      0.000             13   [Delegate]:211
+                                       Delegate/Sigmoid (NC)      0.000      0.043      0.049     0.027%    98.168%      0.000             13   [Delegate]:83
+                                    Delegate/Slice (ND, X32)      0.000      0.046      0.048     0.026%    98.194%      0.000             13   [Delegate]:109
+                                       Delegate/Sigmoid (NC)      0.000      0.048      0.047     0.026%    98.220%      0.000             13   [Delegate]:72
+                                      Delegate/Multiply (ND)      0.000      0.027      0.045     0.025%    98.244%      0.000             13   [Delegate]:176
+                                       Delegate/Sigmoid (NC)      0.000      0.044      0.045     0.025%    98.269%      0.000             13   [Delegate]:206
+                                      Delegate/Multiply (ND)      0.000      0.019      0.022     0.024%    98.293%      0.000             26   [Delegate]:20
+                                     Delegate/Copy (NC, X32)      0.000      0.042      0.044     0.024%    98.317%      0.000             13   [Delegate]:159
+                                    Delegate/Slice (ND, X32)      0.000      0.042      0.044     0.024%    98.341%      0.000             13   [Delegate]:78
+                                           Delegate/Add (ND)      0.000      0.041      0.043     0.023%    98.364%      0.000             13   [Delegate]:122
+                                       Delegate/Sigmoid (NC)      0.000      0.042      0.043     0.023%    98.388%      0.000             13   [Delegate]:107
+                                       Delegate/Sigmoid (NC)      0.000      0.043      0.043     0.023%    98.411%      0.000             13   [Delegate]:50
+                                      Delegate/Multiply (ND)      0.000      0.043      0.043     0.023%    98.434%      0.000             13   [Delegate]:83
+                                       Delegate/Sigmoid (NC)      0.000      0.042      0.043     0.023%    98.457%      0.000             13   [Delegate]:63
+                                           Delegate/Add (ND)      0.000      0.023      0.021     0.023%    98.480%      0.000             26   [Delegate]:58
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.040      0.042     0.023%    98.503%      0.000             13   [Delegate]:189
+                                    Delegate/Slice (ND, X32)      0.000      0.040      0.042     0.023%    98.526%      0.000             13   [Delegate]:158
+                                     Delegate/Copy (NC, X32)      0.000      0.039      0.042     0.023%    98.549%      0.000             13   [Delegate]:62
+                                     Delegate/Copy (NC, X32)      0.000      0.041      0.042     0.023%    98.571%      0.000             13   [Delegate]:69
+                                      Delegate/Multiply (ND)      0.000      0.042      0.042     0.023%    98.594%      0.000             13   [Delegate]:125
+                     Delegate/Convolution (NHWC, F32) DWConv      0.000      0.041      0.042     0.023%    98.617%      0.000             13   [Delegate]:186
+                                      Delegate/Multiply (ND)      0.000      0.015      0.020     0.022%    98.639%      0.000             26   [Delegate]:54
+                                      Delegate/Multiply (ND)      0.000      0.012      0.040     0.022%    98.661%      0.000             13   [Delegate]:97
+                                           Delegate/Add (ND)      0.000      0.037      0.039     0.021%    98.682%      0.000             13   [Delegate]:152
+                                    Delegate/Slice (ND, X32)      0.000      0.039      0.039     0.021%    98.703%      0.000             13   [Delegate]:126
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.025      0.038     0.020%    98.723%      0.000             13   [Delegate]:150
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.034      0.037     0.020%    98.744%      0.000             13   [Delegate]:128
+                                           Delegate/Add (ND)      0.000      0.033      0.037     0.020%    98.764%      0.000             13   [Delegate]:111
+                                      Delegate/Multiply (ND)      0.000      0.036      0.036     0.020%    98.784%      0.000             13   [Delegate]:124
+                                      Delegate/Multiply (ND)      0.000      0.040      0.036     0.020%    98.803%      0.000             13   [Delegate]:80
+                                           Delegate/Add (ND)      0.000      0.030      0.035     0.019%    98.822%      0.000             13   [Delegate]:157
+                                      Delegate/Multiply (ND)      0.000      0.018      0.017     0.019%    98.841%      0.000             26   [Delegate]:57
+                                      Delegate/Multiply (ND)      0.000      0.018      0.017     0.019%    98.860%      0.000             26   [Delegate]:61
+                                    Delegate/Slice (ND, X32)      0.000      0.028      0.034     0.018%    98.878%      0.000             13   [Delegate]:132
+                                      Delegate/Multiply (ND)      0.000      0.036      0.034     0.018%    98.897%      0.000             13   [Delegate]:72
+                                      Delegate/Multiply (ND)      0.000      0.032      0.033     0.018%    98.915%      0.000             13   [Delegate]:170
+                                      Delegate/Multiply (ND)      0.000      0.034      0.033     0.018%    98.933%      0.000             13   [Delegate]:114
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.027      0.032     0.018%    98.950%      0.000             13   [Delegate]:212
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.030      0.032     0.017%    98.968%      0.000             13   [Delegate]:148
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.035      0.032     0.017%    98.985%      0.000             13   [Delegate]:107
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.030      0.031     0.017%    99.002%      0.000             13   [Delegate]:177
+                                       Delegate/Sigmoid (NC)      0.000      0.028      0.031     0.017%    99.019%      0.000             13   [Delegate]:96
+                                      Delegate/Multiply (ND)      0.000      0.032      0.030     0.017%    99.035%      0.000             13   [Delegate]:182
+                                      Delegate/Multiply (ND)      0.000      0.026      0.030     0.016%    99.052%      0.000             13   [Delegate]:65
+                                Delegate/Static Reshape (NC)      0.000      0.029      0.030     0.016%    99.068%      0.000             13   [Delegate]:104
+                      Delegate/Convolution (NHWC, F32) IGEMM      0.000      0.029      0.030     0.016%    99.084%      0.000             13   [Delegate]:143
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.029      0.030     0.016%    99.100%      0.000             13   [Delegate]:105
+                                       Delegate/Sigmoid (NC)      0.000      0.025      0.030     0.016%    99.116%      0.000             13   [Delegate]:80
+                                      Delegate/Multiply (ND)      0.000      0.022      0.029     0.016%    99.132%      0.000             13   [Delegate]:51
+                                       Delegate/Sigmoid (NC)      0.000      0.024      0.029     0.016%    99.148%      0.000             13   [Delegate]:233
+                                           Delegate/Add (ND)      0.000      0.027      0.029     0.016%    99.164%      0.000             13   [Delegate]:116
+                                      Delegate/Multiply (ND)      0.000      0.018      0.028     0.015%    99.179%      0.000             13   [Delegate]:207
+                                           Delegate/Add (ND)      0.000      0.026      0.028     0.015%    99.194%      0.000             13   [Delegate]:85
+                                       Delegate/Sigmoid (NC)      0.000      0.024      0.028     0.015%    99.209%      0.000             13   [Delegate]:132
+                                    Delegate/Slice (ND, X32)      0.000      0.024      0.028     0.015%    99.224%      0.000             13   [Delegate]:84
+                                Delegate/Static Reshape (NC)      0.000      0.026      0.027     0.015%    99.239%      0.000             13   [Delegate]:88
+                                      Delegate/Multiply (ND)      0.000      0.027      0.027     0.015%    99.254%      0.000             13   [Delegate]:127
+                                      Delegate/Multiply (ND)      0.000      0.025      0.026     0.014%    99.269%      0.000             13   [Delegate]:173
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.026      0.026     0.014%    99.283%      0.000             13   [Delegate]:109
+                                      Delegate/Subtract (ND)      0.000      0.052      0.025     0.014%    99.297%      0.000             13   [Delegate]:226
+                                       Delegate/Sigmoid (NC)      0.000      0.023      0.025     0.014%    99.310%      0.000             13   [Delegate]:103
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.024      0.025     0.014%    99.324%      0.000             13   [Delegate]:146
+                                           Delegate/Add (ND)      0.000      0.026      0.025     0.014%    99.338%      0.000             13   [Delegate]:149
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.010      0.025     0.014%    99.351%      0.000             13   [Delegate]:221
+                                       Delegate/Sigmoid (NC)      0.000      0.025      0.025     0.014%    99.365%      0.000             13   [Delegate]:215
+                                           Delegate/Add (ND)      0.000      0.024      0.025     0.014%    99.378%      0.000             13   [Delegate]:108
+                                       Delegate/Sigmoid (NC)      0.000      0.025      0.025     0.014%    99.392%      0.000             13   [Delegate]:184
+                                       Delegate/Sigmoid (NC)      0.000      0.023      0.025     0.013%    99.406%      0.000             13   [Delegate]:190
+                                       Delegate/Sigmoid (NC)      0.000      0.028      0.024     0.013%    99.419%      0.000             13   [Delegate]:92
+                                Delegate/Static Reshape (NC)      0.000      0.025      0.024     0.013%    99.432%      0.000             13   [Delegate]:129
+                                Delegate/Static Reshape (NC)      0.000      0.026      0.024     0.013%    99.445%      0.000             13   [Delegate]:145
+                                       Delegate/Sigmoid (NC)      0.000      0.024      0.024     0.013%    99.459%      0.000             13   [Delegate]:238
+                                       Delegate/Sigmoid (NC)      0.000      0.024      0.024     0.013%    99.472%      0.000             13   [Delegate]:89
+                                       Delegate/Sigmoid (NC)      0.000      0.023      0.024     0.013%    99.485%      0.000             13   [Delegate]:86
+                                       Delegate/Sigmoid (NC)      0.000      0.024      0.024     0.013%    99.498%      0.000             13   [Delegate]:99
+                                       Delegate/Sigmoid (NC)      0.000      0.022      0.024     0.013%    99.511%      0.000             13   [Delegate]:135
+                                       Delegate/Sigmoid (NC)      0.000      0.023      0.024     0.013%    99.524%      0.000             13   [Delegate]:187
+                                     Delegate/Copy (NC, X32)      0.000      0.025      0.023     0.012%    99.537%      0.000             13   [Delegate]:105
+                                      Delegate/Multiply (ND)      0.000      0.009      0.011     0.012%    99.549%      0.000             26   [Delegate]:133
+                                     Delegate/Copy (NC, X32)      0.000      0.022      0.022     0.012%    99.561%      0.000             13   [Delegate]:195
+                                      Delegate/Multiply (ND)      0.000      0.018      0.022     0.012%    99.573%      0.000             13   [Delegate]:84
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.024      0.022     0.012%    99.585%      0.000             13   [Delegate]:163
+                                       Delegate/Sigmoid (NC)      0.000      0.022      0.022     0.012%    99.597%      0.000             13   [Delegate]:218
+                                     Delegate/Copy (NC, X32)      0.000      0.020      0.021     0.011%    99.609%      0.000             13   [Delegate]:149
+                                           Delegate/Add (ND)      0.000      0.014      0.020     0.011%    99.619%      0.000             13   [Delegate]:227
+                                       Delegate/Sigmoid (NC)      0.000      0.018      0.019     0.011%    99.630%      0.000             13   [Delegate]:141
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.021      0.019     0.011%    99.641%      0.000             13   [Delegate]:134
+                                           Delegate/Add (ND)      0.000      0.019      0.019     0.011%    99.651%      0.000             13   [Delegate]:65
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.018      0.019     0.010%    99.661%      0.000             13   [Delegate]:220
+                                           Delegate/Add (ND)      0.000      0.017      0.019     0.010%    99.672%      0.000             13   [Delegate]:51
+                                      Delegate/Multiply (ND)      0.000      0.019      0.018     0.010%    99.682%      0.000             13   [Delegate]:210
+                                      Delegate/Multiply (ND)      0.000      0.017      0.018     0.010%    99.691%      0.000             13   [Delegate]:73
+                                      Delegate/Multiply (ND)      0.000      0.043      0.018     0.010%    99.701%      0.000             13   [Delegate]:239
+                                      Delegate/Multiply (ND)      0.000      0.017      0.018     0.010%    99.711%      0.000             13   [Delegate]:232
+                                    Delegate/Slice (ND, X32)      0.000      0.019      0.018     0.010%    99.721%      0.000             13   [Delegate]:91
+                                      Delegate/Multiply (ND)      0.000      0.016      0.018     0.010%    99.730%      0.000             13   [Delegate]:240
+                                      Delegate/Multiply (ND)      0.000      0.018      0.017     0.010%    99.740%      0.000             13   [Delegate]:68
+                                      Delegate/Multiply (ND)      0.000      0.017      0.017     0.009%    99.749%      0.000             13   [Delegate]:64
+                                           Delegate/Add (ND)      0.000      0.012      0.017     0.009%    99.759%      0.000             13   [Delegate]:101
+                                      Delegate/Multiply (ND)      0.000      0.018      0.017     0.009%    99.768%      0.000             13   [Delegate]:50
+                                      Delegate/Multiply (ND)      0.000      0.017      0.017     0.009%    99.777%      0.000             13   [Delegate]:108
+                                       Delegate/Sigmoid (NC)      0.000      0.017      0.017     0.009%    99.786%      0.000             13   [Delegate]:144
+                                    Delegate/Slice (ND, X32)      0.000      0.012      0.017     0.009%    99.796%      0.000             13   [Delegate]:225
+                                      Delegate/Multiply (ND)      0.000      0.013      0.015     0.008%    99.804%      0.000             13   [Delegate]:90
+                                      Delegate/Multiply (ND)      0.000      0.017      0.015     0.008%    99.812%      0.000             13   [Delegate]:87
+                                    Delegate/Slice (ND, X32)      0.000      0.014      0.014     0.008%    99.820%      0.000             13   [Delegate]:224
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.013      0.014     0.008%    99.828%      0.000             13   [Delegate]:93
+                                     Delegate/Copy (NC, X32)      0.000      0.015      0.014     0.008%    99.835%      0.000             13   [Delegate]:231
+                                      Delegate/Multiply (ND)      0.000      0.019      0.014     0.008%    99.843%      0.000             13   [Delegate]:100
+                                      Delegate/Multiply (ND)      0.000      0.010      0.014     0.007%    99.851%      0.000             13   [Delegate]:81
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.016      0.013     0.007%    99.858%      0.000             13   [Delegate]:192
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.013      0.013     0.007%    99.865%      0.000             13   [Delegate]:137
+                                      Delegate/Multiply (ND)      0.000      0.017      0.013     0.007%    99.872%      0.000             13   [Delegate]:188
+                                      Delegate/Multiply (ND)      0.000      0.015      0.013     0.007%    99.879%      0.000             13   [Delegate]:216
+                                      Delegate/Multiply (ND)      0.000      0.021      0.013     0.007%    99.886%      0.000             13   [Delegate]:136
+                                           Delegate/Add (ND)      0.000      0.012      0.013     0.007%    99.893%      0.000             13   [Delegate]:94
+                                      Delegate/Multiply (ND)      0.000      0.012      0.013     0.007%    99.900%      0.000             13   [Delegate]:219
+                                      Delegate/Multiply (ND)      0.000      0.010      0.012     0.007%    99.906%      0.000             13   [Delegate]:185
+                                      Delegate/Multiply (ND)      0.000      0.012      0.012     0.007%    99.913%      0.000             13   [Delegate]:93
+                                      Delegate/Multiply (ND)      0.000      0.011      0.012     0.007%    99.920%      0.000             13   [Delegate]:104
+                                      Delegate/Multiply (ND)      0.000      0.012      0.012     0.006%    99.926%      0.000             13   [Delegate]:191
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.011      0.012     0.006%    99.932%      0.000             13   [Delegate]:129
+                                    Delegate/Slice (ND, X32)      0.000      0.012      0.012     0.006%    99.939%      0.000             13   [Delegate]:131
+                                           Delegate/Add (ND)      0.000      0.010      0.011     0.006%    99.945%      0.000             13   [Delegate]:228
+                                    Delegate/Slice (ND, X32)      0.000      0.009      0.010     0.005%    99.950%      0.000             13   [Delegate]:90
+                                      Delegate/Subtract (ND)      0.000      0.009      0.010     0.005%    99.955%      0.000             13   [Delegate]:230
+                                      Delegate/Multiply (ND)      0.000      0.008      0.010     0.005%    99.961%      0.000             13   [Delegate]:92
+                                    Delegate/Slice (ND, X32)      0.000      0.009      0.009     0.005%    99.966%      0.000             13   [Delegate]:89
+                                    Delegate/Slice (ND, X32)      0.000      0.009      0.009     0.005%    99.971%      0.000             13   [Delegate]:130
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.007      0.008     0.005%    99.975%      0.000             13   [Delegate]:178
+                     Delegate/Fully Connected (NC, F32) GEMM      0.000      0.007      0.008     0.004%    99.979%      0.000             13   [Delegate]:146
+                                      Delegate/Multiply (ND)      0.000      0.007      0.007     0.004%    99.984%      0.000             13   [Delegate]:229
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.006      0.007     0.004%    99.988%      0.000             13   [Delegate]:138
+                                      Delegate/Multiply (ND)      0.000      0.007      0.007     0.004%    99.991%      0.000             13   [Delegate]:142
+                                      Delegate/Multiply (ND)      0.000      0.006      0.006     0.003%    99.995%      0.000             13   [Delegate]:145
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.005      0.005     0.003%    99.997%      0.000             13   [Delegate]:193
+                      Delegate/Transpose (ND, X32) Transpose      0.000      0.004      0.005     0.003%   100.000%      0.000             13   [Delegate]:147
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:135
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:136
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:138
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:142
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:144
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:94
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:95
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:97
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:101
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:103
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:130
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:139
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:148
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:164
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:179
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:194
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:204
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:213
+                                Delegate/Static Reshape (NC)      0.000      0.000      0.000     0.000%   100.000%      0.000             13   [Delegate]:222
+
+Number of nodes executed: 389
+
+====================================================== Summary by node type ======================================================
+                                                 [Node type]    [count]   [avg ms]    [avg %]    [cdf %]   [mem KB] [times called]
+                      Delegate/Convolution (NHWC, F32) IGEMM         41      1.704    44.516%    44.516%      0.000            624
+                     Delegate/Fully Connected (NC, F32) GEMM         52      0.537    17.837%    62.353%      0.000            793
+                                      Delegate/Multiply (ND)         82      0.177    10.031%    72.384%      0.000           1352
+                                       Delegate/Sigmoid (NC)         79      0.170     9.268%    81.652%      0.000           1300
+                                     Delegate/Copy (NC, X32)         19      0.421     5.505%    87.158%      0.000            312
+                Delegate/Deconvolution (NHWC, F32) Subconv2D          1      5.838     3.178%    90.336%      0.000             13
+                      Delegate/Transpose (ND, X32) Transpose         23      0.193     2.418%    92.754%      0.000            299
+                                    Delegate/Slice (ND, X32)         23      0.157     2.222%    94.975%      0.000            338
+               Delegate/Batch Matrix Multiply (NC, F32) GEMM          4      0.642     1.398%    96.374%      0.000             52
+                     Delegate/Convolution (NHWC, F32) DWConv          8      0.278     1.212%    97.586%      0.000            104
+                                           Delegate/Add (ND)         21      0.090     1.171%    98.756%      0.000            312
+                                     RESIZE_NEAREST_NEIGHBOR          4      0.296     0.644%    99.400%      0.000             52
+                            Delegate/Max Pooling (NHWC, F32)          3      0.145     0.236%    99.636%      0.000             39
+                                  Delegate/Softmax (NC, F32)          2      0.206     0.225%    99.861%      0.000             26
+                                Delegate/Static Reshape (NC)         25      0.009     0.120%    99.981%      0.000            325
+                                      Delegate/Subtract (ND)          2      0.018     0.019%   100.000%      0.000             26
+
+========================================================= Delegate Statistics =========================================================
+Op Name                                                                               Count    Avg(us)    Min(us)    Max(us)  Total(us)
+Delegate/Add (ND)                                                                       312      89.59         10        747      27951
+Delegate/Batch Matrix Multiply (NC, F32) GEMM                                            52     642.21        273       1333      33395
+Delegate/Convolution (NHWC, F32) DWConv                                                 104     278.18         36        930      28931
+Delegate/Convolution (NHWC, F32) IGEMM                                                  624    1703.56         28      22022    1063019
+Delegate/Copy (NC, X32)                                                                 312     421.36         12       2836     131465
+Delegate/Deconvolution (NHWC, F32) Subconv2D                                             13    5838.00       5656       6177      75894
+Delegate/Fully Connected (NC, F32) GEMM                                                 793     537.11          7       3844     425930
+Delegate/Max Pooling (NHWC, F32)                                                         39     144.56        126        468       5638
+Delegate/Multiply (ND)                                                                 1352     177.17          5       2255     239532
+Delegate/Sigmoid (NC)                                                                  1300     170.24         16       1920     221315
+Delegate/Slice (ND, X32)                                                                338     156.95          7       1192      53048
+Delegate/Softmax (NC, F32)                                                               26     206.46        185        392       5368
+Delegate/Static Reshape (NC)                                                            325       8.83          0         73       2869
+Delegate/Subtract (ND)                                                                   26      17.58          9         52        457
+Delegate/Transpose (ND, X32) Transpose                                                  299     193.13          3       2700      57746
+
+Timings (microseconds): count=389 curr=2387931
+Memory (bytes): count=0
+389 nodes observed
+
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0xb4000072bae84160, name=CpuAccelerator
+INFO: STARTING!
+INFO: Log parameter values verbosely: [0]
+INFO: Min num runs: [10]
+INFO: Num threads: [8]
+INFO: The input model file size (MB): 11.1263
+INFO: Initialized session in 96.747ms.
+INFO: Running benchmark for at least 1 iterations and at least 0.5 seconds but terminate if exceeding 150 seconds.
+INFO: count=3 first=241064 curr=184804 min=184804 max=241064 avg=207415 std=24257 p5=184804 median=196378 p95=241064
+
+INFO: Running benchmark for at least 10 iterations and at least 1 seconds but terminate if exceeding 150 seconds.
+INFO: count=10 first=185820 curr=181341 min=180493 max=185820 avg=182795 std=1979 p5=180493 median=182972 p95=185820
+

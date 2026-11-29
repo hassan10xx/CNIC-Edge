@@ -1,0 +1,455 @@
+{
+ "source": {
+  "full": "app on Infinix X6853",
+  "orient": "app on Infinix X6853",
+  "fields": "app on Infinix X6853"
+ },
+ "FR1": {
+  "n": 103,
+  "detected": 103,
+  "class_ok": 103,
+  "back_n": 50,
+  "back_to_BACK_FACE": 50,
+  "codes": {
+   "BACK_FACE": 50,
+   "CUT_OFF": 25,
+   "LOW_RES": 8,
+   "PASS": 7,
+   "BLUR": 3,
+   "TOO_FAR": 8,
+   "GLARE": 2
+  },
+  "confusion": {
+   "back_smart -> back_smart": 28,
+   "legacy_front -> legacy_front": 29,
+   "front_smart -> front_smart": 24,
+   "legacy_back -> legacy_back": 22
+  },
+  "errors": [],
+  "accuracy_of_detected": 1.0,
+  "accuracy_all": 1.0
+ },
+ "FR2": {
+  "n": 103,
+  "worst_corner_px": {
+   "median": 13.451739904635389,
+   "p90": 23.263832137506572,
+   "max": 187.1463110292867
+  },
+  "worst_corner_pct_of_diagonal": {
+   "median": 0.01996186646196942,
+   "p90": 0.03193804217763409,
+   "max": 0.23101567162873515
+  },
+  "within_2pct_of_diagonal": 52,
+  "within_5pct": 100
+ },
+ "end_to_end_fronts": {
+  "FAIL/CUT_OFF": 25,
+  "FAIL/LOW_RES": 8,
+  "PASS/PASS": 6,
+  "FAIL/BLUR": 3,
+  "FAIL/TOO_FAR": 8,
+  "FAIL/GLARE": 2,
+  "FAIL/PASS": 1
+ },
+ "FR3": {
+  "n": 284,
+  "top1": 0.993,
+  "confusion_true_to_predicted": {
+   "0": {
+    "0": 70,
+    "90": 0,
+    "180": 1,
+    "270": 0
+   },
+   "90": {
+    "0": 0,
+    "90": 71,
+    "180": 0,
+    "270": 0
+   },
+   "180": {
+    "0": 1,
+    "90": 0,
+    "180": 70,
+    "270": 0
+   },
+   "270": {
+    "0": 0,
+    "90": 0,
+    "180": 0,
+    "270": 71
+   }
+  },
+  "left_out_portrait": 32
+ },
+ "FR6_stage0_fronts": {
+  "n": 39,
+  "PASS": 26,
+  "missing": {
+   "bdate": 4,
+   "country": 1,
+   "edate": 1,
+   "fname": 7,
+   "gender": 1,
+   "id": 1,
+   "idate": 1,
+   "name": 6,
+   "pak_logo": 1,
+   "signature": 1
+  },
+  "frr": 0.3333
+ },
+ "FR6_stage1_split": {
+  "n": 45,
+  "agree": 21,
+  "false_accept": 1,
+  "false_reject": 23,
+  "expected": {
+   "PASS": 43,
+   "NON_CNIC": 2
+  },
+  "app_missing": {
+   "bdate": 6,
+   "name": 9,
+   "fname": 9,
+   "gender": 6,
+   "signature": 6,
+   "country": 9,
+   "edate": 4,
+   "idate": 6,
+   "pak_logo": 3,
+   "nadra_logo": 3,
+   "id": 3
+  },
+  "disagreements": [
+   {
+    "image": "legacy__-136-_jpg.rf.a72cead577fd18ddfff62082cec0c23b.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "bdate",
+     "name"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 0.427001953125
+    }
+   },
+   {
+    "image": "legacy__-1433-_jpg.rf.ae1efb831dd41de56f6c589041b7c878.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "bdate"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 1
+    }
+   },
+   {
+    "image": "legacy__-1439-_jpg.rf.a55edf7abb9e4154edbaafca3908dca5.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "fname",
+     "gender"
+    ],
+    "orientation": {
+     "angle": 180,
+     "score": 0.86376953125
+    }
+   },
+   {
+    "image": "legacy__-1550-_jpg.rf.f74d36dca36aac66049c1b8836259827.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "gender",
+     "name"
+    ],
+    "orientation": {
+     "angle": 180,
+     "score": 0.434814453125
+    }
+   },
+   {
+    "image": "legacy__-1567-_jpg.rf.6e275f0ff0f60cac4c079e1c85ba8daf.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "fname"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 0.697265625
+    }
+   },
+   {
+    "image": "legacy__-1575-_jpg.rf.37464f48f735ac54826001dcdd9ea4e3.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "bdate",
+     "gender",
+     "name"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 0.705078125
+    }
+   },
+   {
+    "image": "legacy__-1596-_jpg.rf.9dbcc33883b33afb05192301cf663ec4.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "gender"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 0.93359375
+    }
+   },
+   {
+    "image": "legacy__-160-_jpg.rf.efe9fbeba4118fc80e708545825ab6b8.jpg",
+    "expected": "NON_CNIC",
+    "app": "PASS",
+    "app_missing": [],
+    "orientation": {
+     "angle": 270,
+     "score": 0.8701171875
+    }
+   },
+   {
+    "image": "legacy__-1711-_jpg.rf.4696fcead4538f2744b72115327daeaa.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "signature"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 1
+    }
+   },
+   {
+    "image": "smart__-573-_jpg.rf.7607bd34d15bd11a3d7c5041ea527b4e.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "fname",
+     "name",
+     "signature"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 1
+    }
+   },
+   {
+    "image": "smart__-605-_jpg.rf.10e70d3acb9ef36972adcd33b68eb171.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "name"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 1
+    }
+   },
+   {
+    "image": "smart__-609-_jpg.rf.7a14abcf2d724e80a4d6e3f278a98050.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "bdate",
+     "country",
+     "fname"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 0.81787109375
+    }
+   },
+   {
+    "image": "smart__-620-_jpg.rf.8014bb9ac1c47460db0d09804ad46518.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "country",
+     "edate",
+     "idate"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 0.85498046875
+    }
+   },
+   {
+    "image": "smart__-623-_jpg.rf.e89c5cb48b43d941965f7e1ab1e057c1.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "pak_logo"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 0.9453125
+    }
+   },
+   {
+    "image": "smart__-627-_jpg.rf.b025e5aa493bd063020f0121dee6641f.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "bdate",
+     "country",
+     "edate",
+     "fname",
+     "gender",
+     "nadra_logo",
+     "name",
+     "signature"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 0.92529296875
+    }
+   },
+   {
+    "image": "smart__-634-_jpg.rf.827baea24ca2727d9eefd4aa2cc9a478.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "fname"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 0.98291015625
+    }
+   },
+   {
+    "image": "smart__-642-_jpg.rf.cfb645d1f576c7345e6454cf5075bce8.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "nadra_logo"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 0.97509765625
+    }
+   },
+   {
+    "image": "smart__-648-_jpg.rf.b4589caa8222ed368c574602e71943e1.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "country",
+     "fname",
+     "id"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 0.3369140625
+    }
+   },
+   {
+    "image": "smart__-70-_jpg.rf.047d2827ab6ab4a51f608ca342940a1c.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "country"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 0.92041015625
+    }
+   },
+   {
+    "image": "smart__-783-_jpg.rf.07e437221f1dad31debf604828739a7a.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "country",
+     "id",
+     "idate",
+     "pak_logo"
+    ],
+    "orientation": {
+     "angle": 180,
+     "score": 0.72412109375
+    }
+   },
+   {
+    "image": "smart__-834-_jpg.rf.d83543e3bab0e0cccac47dd48651cae3.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "country",
+     "gender",
+     "idate",
+     "nadra_logo",
+     "name",
+     "signature"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 0.69091796875
+    }
+   },
+   {
+    "image": "smart__-838-_jpg.rf.01d93ec17dee68ff597c3e61ece4eb1b.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "country",
+     "edate",
+     "idate",
+     "signature"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 0.6552734375
+    }
+   },
+   {
+    "image": "smart__9e6c9b3c155e80d609fcf50bf3c0df9f_jpg.rf.75db131ca9deadc222b27e7d3c33d390.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "bdate",
+     "country",
+     "edate",
+     "fname",
+     "id",
+     "idate",
+     "name",
+     "pak_logo",
+     "signature"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 1
+    }
+   },
+   {
+    "image": "smart__WhatsApp-Image-2024-06-29-at-5-05-01-PM_jpeg_jpeg.rf.6bfa3badf4ef6b4ef8979757f4f3a7a1.jpg",
+    "expected": "PASS",
+    "app": "NON_CNIC",
+    "app_missing": [
+     "idate",
+     "name"
+    ],
+    "orientation": {
+     "angle": 0,
+     "score": 1
+    }
+   }
+  ]
+ }
+}

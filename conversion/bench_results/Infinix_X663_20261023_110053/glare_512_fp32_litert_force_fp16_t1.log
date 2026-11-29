@@ -1,0 +1,34 @@
+INFO: Initialized TensorFlow Lite runtime.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+VERBOSE: Replacing 736 out of 738 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 5 partitions for subgraph 0.
+INFO: STARTING!
+INFO: Log parameter values verbosely: [0]
+INFO: Min num runs: [50]
+INFO: Num threads: [1]
+INFO: Min warmup runs: [5]
+INFO: Report the peak memory footprint: [1]
+INFO: Graph: [/data/local/tmp/cnic_bench/glare_512_fp32.tflite]
+INFO: Signature to run: []
+INFO: #threads used for CPU inference: [1]
+INFO: Use xnnpack: [1]
+INFO: xnnpack_force_fp16: [1]
+INFO: Loaded model /data/local/tmp/cnic_bench/glare_512_fp32.tflite
+INFO: XNNPack FP16 inference enabled.
+INFO: XNNPACK delegate created.
+INFO: Explicitly applied XNNPACK delegate, and the model graph will be partially executed by the delegate w/ 3 delegate kernels.
+INFO: The input model file size (MB): 15.3728
+INFO: Initialized session in 309.852ms.
+INFO: Running benchmark for at least 5 iterations and at least 0.5 seconds but terminate if exceeding 150 seconds.
+INFO: count=5 first=1375866 curr=1371340 min=1358181 max=1375866 avg=1.36626e+06 std=6733 p5=1358181 median=1366222 p95=1375866
+
+INFO: Running benchmark for at least 50 iterations and at least 1 seconds but terminate if exceeding 150 seconds.
+INFO: count=50 first=1358385 curr=1369025 min=1352650 max=1552988 avg=1.37415e+06 std=35374 p5=1354961 median=1363287 p95=1427681
+
+INFO: Inference timings in us: Init: 309852, First inference: 1375866, Warmup (avg): 1.36626e+06, Inference (avg): 1.37415e+06
+INFO: Note: as the benchmark tool itself affects memory footprint, the following is only APPROXIMATE to the actual memory footprint of the model at runtime. Take the information at your discretion.
+INFO: Memory footprint delta from the start of the tool (MB): init=129.305 overall=140.754
+INFO: Overall peak memory footprint (MB) via periodic monitoring: 149.277
+INFO: Memory status at the end of exeution:
+INFO: - VmRSS              : 128 MB
+INFO: + RssAnnon           : 124 MB
+INFO: + RssFile + RssShmem : 4 MB

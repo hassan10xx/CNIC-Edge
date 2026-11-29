@@ -1,0 +1,15 @@
+ro.product.manufacturer=INFINIX
+ro.product.model=Infinix X6853
+ro.soc.manufacturer=Mediatek
+ro.soc.model=MT6789
+ro.board.platform=mt6789
+ro.build.version.release=16
+ro.build.version.sdk=36
+ro.product.cpu.abi=arm64-v8a
+cpu_cores=8
+ram_kb=7870232
+battery_level=84
+level:
+thermal_status_start=0
+runs=50 warmup=5 cooldown_s=15 threads=4 8
+thermal_status_end=0
