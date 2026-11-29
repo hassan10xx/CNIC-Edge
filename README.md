@@ -44,7 +44,7 @@ designed) are listed in the final report, section VI.
 | `CNIC-Edge-App/` | The Android app: Kotlin sources, the four FP16 models, tests, Gradle wrapper. See its README to build. |
 | `conversion/` | Scripts and Kaggle notebooks that export the models, check them against the originals, time them on a phone and run the tests. The `.json` files are their results. |
 | `reference_pipeline/` | The Python reference pipeline the app was ported from (notebook, outputs removed). |
-| `reports/` | Final report (IEEE format), project proposal, benchmark report (D4), test report (D5), quality metrics report. `sources/` holds the Markdown they are built from. |
+| `reports/` | Final report (IEEE format), final presentation, project proposal and its slides, benchmark report (D4), test report (D5), quality metrics report. `sources/` holds the Markdown they are built from. |
 | `docs/` | Figures and app screenshots, and the script that draws the figures. |
 
 ## Build and install
