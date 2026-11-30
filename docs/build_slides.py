@@ -1,4 +1,6 @@
-"""Final presentation (15 slides) as native, editable PowerPoint shapes, in the visual language of the proposal deck.
+"""Final presentation (10 slides) as native, editable PowerPoint shapes, in the visual language of the proposal deck.
+The slides follow the Development-track rubric: system design and architecture (3-4), implementation and functionality
+(5-6), testing, performance and evaluation (7-9); the report and repository are named on the closing slide.
 
   python docs/build_slides.py        # -> Final_Presentation.pptx (project root)
 
@@ -179,23 +181,6 @@ def s_problem(s):
     s.text(680, 554, 530, 70, eyebrow("Stays in the cloud"), P("Identity database check (NADRA Verisys) · future work", size=15, font=SEMI, color=INK, before=8))
 
 
-def s_requirements(s):
-    s.shape(0, 0, 500, 672, fill=PLUM)
-    s.text(40, 96, 420, 20, eyebrow("Scope and requirements", WHITE))
-    s.text(40, 124, 420, 110, P("What it must do, and how fast", size=34, font=SEMI, color=WHITE, ls=100))
-    for i, (t, d) in enumerate((("Find the card and its type", "Smart or legacy, front or back; four corners"),
-                                ("Reject poor photos", "Glare, blur, light, cut off: one clear message each"),
-                                ("Check the layout", "Fix rotation; all printed fields present"),
-                                ("Stay offline", "No network; keep only a verified image"))):
-        s.numbered(40, 262 + i * 70, 420, i + 1, t, d, dark=True)
-    s.text(40, 568, 420, 60, P("It does not read the text, match the face or check a database.", size=13, color=LAVTXT))
-    s.text(540, 40, 600, 20, eyebrow("Targets from the proposal"))
-    cards = (("≤100", "ms", "live guidance, per frame"), ("≤500", "ms", "final check, per capture"), ("≤23", "MB", "four models, 16-bit"),
-             ("≤400", "MB", "memory in use"), ("≥70", "%", "frame rate kept after 10 minutes"), ("8.0+", None, "Android version; CPU only, no special chip"))
-    for i, (n, u, l) in enumerate(cards):
-        s.stat(540 + (i % 3) * 232, 76 + (i // 3) * 286, 216, 262, n, l, size=36, unit=u)
-
-
 def s_architecture(s):
     s.header("System design and architecture", "Two phases, so the heavy models run rarely", y=36, size=30)
     box = dict(model=(LAV, PLUM, INK, GREY), plain=(WHITE, EDGE, INK, GREY), done=(PLUM, PLUM, WHITE, LAVTXT))
@@ -209,7 +194,8 @@ def s_architecture(s):
     s.shape(48, 122, 930, 416, fill="FAF8F8", line=EDGE, lw=1, radius=10)                # on the phone
     s.text(64, 134, 900, 18, P(R("ON THE PHONE", size=10.5, font=MONO, color=INK, spc=63),
                                R("     Android · CPU only · LiteRT 2.3.0 + XNNPACK · four FP16 models, 22.5 MB · no network", size=10.5, color=GREY)))
-    s.text(64, 160, 900, 18, P(R("LIVE GUIDANCE", size=11, font=SEMI, color=PLUM), R("   every camera frame · about 134 ms with no card in view", size=11, color=GREY)))
+    s.text(64, 160, 900, 18, P(R("LIVE GUIDANCE", size=11, font=SEMI, color=PLUM), R("   every camera frame · about 134 ms with no card in view · early exit: 2.8 % of frames reach the glare model",
+                                                                                      size=11, color=GREY)))
     xs = [64 + 152 * i for i in range(6)]
     row1 = (("Camera frame", "CameraX", "resized to 960 px", "plain"), ("Card detector", "YOLO26n-seg, 640", "4 card classes", "model"),
             ("Geometry gates", "edges, tilt, size,", "centre · no model", "plain"), ("Quality gates", "light, blur,", "detail · no model", "plain"),
@@ -263,22 +249,8 @@ def s_architecture(s):
             s.line(x - 16, 604, x, 604, arrow=True)
 
 
-def s_early_exit(s):
-    s.header("Design: early exit", "Cheap checks first, heavy models last")
-    s.card(48, 156, 660, 484)
-    s.text(72, 178, 600, 32, P("Order of checks on every frame", size=20, font=SEMI, color=INK, ls=100))
-    rows = (("Card detector", "No card or a back face: stop here"), ("Geometry gates", "Cut off, tilted, too far, off-centre · plain image maths"),
-            ("Quality gates", "Dark, bright, blurred, too small · plain image maths"), ("Glare model", "The slowest step, so it runs last"),
-            ("Hold steady", "Capture by itself after 2 good frames in a row"))
-    for i, (t, d) in enumerate(rows):
-        s.numbered(72, 236 + i * 78, 600, i + 1, t, d)
-    s.stat(732, 156, 500, 150, "1.03", "model calls per frame with a card in hand, not 2", fill=PLUM, num=WHITE, txt=LAVTXT)
-    s.stat(732, 322, 500, 150, "2.8", "of frames reach the glare model", fill=LAV, unit="%")
-    s.stat(732, 488, 500, 152, "1 message", "for each failed frame, then the frame is dropped on the phone")
-
-
 def s_decisions(s):
-    s.header("Design decisions", "Four open questions, four measured answers")
+    s.header("System design: decisions", "Four open questions, four measured answers")
     cards = (("Runtime", "LiteRT", "2.5 to 3.5 times faster than ONNX Runtime on the phone, for every model.", "Glare 213 vs 534 ms · card detector 79 vs 225 ms"),
              ("Glare model", "SegFormer-B0", "Converts correctly with litert-torch. Another converter gave wrong masks; the parity check caught it.",
               "8.0 MB · 213 ms per run on the phone"),
@@ -342,20 +314,6 @@ def s_functionality(s):
     s.text(820, 60, 412, 18, P("Personal details on the documents are blurred", size=10.5, color=GREY, align="r"))
 
 
-def s_privacy(s):
-    s.shape(0, 0, 500, 672, fill=PLUM)
-    s.text(40, 150, 420, 20, eyebrow("Privacy and offline use", WHITE))
-    s.text(40, 178, 420, 120, P("Nothing leaves the phone", size=34, font=SEMI, color=WHITE, ls=100))
-    s.text(40, 310, 410, 200, P("The offline design is the privacy control. A failed frame is dropped at once. Only one verified card image is kept, "
-                                 "inside the app's private folder.", size=15, color=LAVTXT),
-           P("Android itself blocks the network: the app never asks for the internet permission.", size=15, color=LAVTXT, before=14))
-    s.text(540, 40, 600, 20, eyebrow("Checked on the package and on the phone"))
-    cards = (("1", None, "permission asked for: the camera"), ("0", None, "network permissions in the package"), ("0", None, "failed frames saved or uploaded"),
-             ("264", "ms", "final check in aeroplane mode, with a real card verified"))
-    for i, (n, u, l) in enumerate(cards):
-        s.stat(540 + (i % 2) * 348, 76 + (i // 2) * 286, 332, 262, n, l, size=54, unit=u, fill=LAV if i == 3 else CARD)
-
-
 def s_testing(s):
     s.header("Testing", "Tested from single checks to the whole app")
     cards = (("26", "unit tests", "20 gate tests on the phone with made-up inputs, 6 logic tests on the PC. 25 pass."),
@@ -374,85 +332,66 @@ def s_testing(s):
     s.text(72, 586, 1130, 40, P("Aeroplane mode, Wi-Fi off: the app started, scanned a real card with the camera and verified it.", size=17, font=SEMI, color=WHITE))
 
 
-def s_accuracy(s):
-    s.header("Results: accuracy", "16-bit models cost about one point or less")
-    s.card(48, 156, 720, 484)
-    for x, t in zip((72, 470, 610), ("Measured on the test photos", "32-bit", "16-bit (app)")):
-        s.text(x, 178, 300, 20, eyebrow(t))
+def s_results(s):
+    s.header("Performance", "Live on the CPU; 16-bit costs about one point")
+    s.card(48, 150, 536, 334)
+    for x, t in zip((72, 372, 468), ("On the test photos", "32-bit", "16-bit (app)")):
+        s.text(x, 168, 200, 20, eyebrow(t))
     rows = (("Card detector F1", "0.991", "0.990"), ("Field detector F1", "0.954", "0.944"), ("Field detector mAP@0.5", "0.965", "0.962"),
             ("Rotation accuracy", "99.3 %", "99.3 %"), ("Glare IoU", "0.628", "0.628"), ("Corner error, median", "13.5 px", "13.5 px"))
     for i, (m, a, b) in enumerate(rows):
-        y = 216 + i * 68
-        s.shape(72, y - 8, 672, 1, fill=EDGE)
-        s.text(72, y + 12, 380, 30, P(m, size=17, font=SEMI, color=INK))
-        s.text(470, y + 10, 130, 30, P(a, size=19, color=GREY))
-        s.text(610, y + 10, 140, 30, P(b, size=19, font=SEMI, color=PLUM))
-    s.stat(792, 156, 440, 150, "103 / 103", "card type and side correct on the test photos", fill=PLUM, num=WHITE, txt=LAVTXT)
-    s.stat(792, 322, 440, 150, "−1.0", "points of F1 on the field detector: the largest change", fill=LAV)
-    s.stat(792, 488, 440, 152, "2", "median corner error, as a share of the card's diagonal", unit="%")
-
-
-def s_speed(s):
-    s.header("Results: speed on the phone", "Live at 7 frames per second, on the CPU alone")
-    s.card(48, 156, 700, 484)
-    s.text(72, 176, 640, 20, eyebrow("Time for one run of each model (ms)"))
+        y = 198 + i * 46
+        s.shape(72, y - 5, 488, 1, fill=EDGE)
+        s.text(72, y + 8, 290, 26, P(m, size=15, font=SEMI, color=INK))
+        s.text(372, y + 7, 90, 26, P(a, size=16, color=GREY))
+        s.text(468, y + 7, 92, 26, P(b, size=16, font=SEMI, color=PLUM))
+    s.card(600, 150, 632, 334)
+    s.text(624, 168, 584, 20, eyebrow("Time for one run of each model (ms)"))
     series = (("LiteRT, 16-bit maths (app)", PLUM, (213, 79, 59, 4.2)), ("LiteRT, 32-bit maths", RULE, (477, 136, 102, 5.8)),
               ("ONNX Runtime, best setting", "C9C1C9", (534, 225, 160, 14.3)))
-    names = ("Glare check", "Card detector", "Field detector", "Rotation")
-    for g, name in enumerate(names):
-        y0 = 214 + g * 92
-        s.text(72, y0 + 18, 140, 40, P(name, size=14.5, font=SEMI, color=INK, ls=100))
+    for g, name in enumerate(("Glare check", "Card detector", "Field detector", "Rotation")):
+        y0 = 200 + g * 60
+        s.text(624, y0 + 14, 130, 20, P(name, size=13.5, font=SEMI, color=INK, ls=100))
         for k, (_, colour, vals) in enumerate(series):
-            w = max(3, vals[g] / 534 * 430)
-            s.shape(216, y0 + k * 22, w, 17, fill=colour, radius=2)
-            s.text(216 + w + 8, y0 + k * 22 - 1, 70, 18, P(f"{vals[g]:g}", size=11.5, font=SEMI if k == 0 else SANS, color=INK if k == 0 else GREY), anchor="ctr")
+            w = max(3, vals[g] / 534 * 380)
+            s.shape(756, y0 + k * 17, w, 13, fill=colour, radius=2)
+            s.text(756 + w + 8, y0 + k * 17 - 3, 70, 18, P(f"{vals[g]:g}", size=10.5, font=SEMI if k == 0 else SANS, color=INK if k == 0 else GREY), anchor="ctr")
     for k, (label, colour, _) in enumerate(series):
-        s.shape(72 + k * 222, 598, 14, 14, fill=colour, radius=2)
-        s.text(92 + k * 222, 595, 200, 20, P(label, size=10.5, color=GREY), anchor="ctr")
+        x = (624, 829, 998)[k]
+        s.shape(x, 452, 13, 13, fill=colour, radius=2)
+        s.text(x + 19, 449, 200, 20, P(label, size=10.5, color=GREY), anchor="ctr")
     cards = (("134", "ms", "live loop per frame, no card in view", PLUM, WHITE, LAVTXT), ("250", "ms", "final check after capture, middle case", LAV, INK, BODY),
              ("97", "%", "of the frame rate kept after 10 minutes", CARD, INK, BODY), ("465", "mJ", "energy per frame checked", CARD, INK, BODY))
     for i, (n, u, l, fill, num, txt) in enumerate(cards):
-        s.stat(772 + (i % 2) * 234, 156 + (i // 2) * 246, 226, 238, n, l, fill=fill, num=num, txt=txt, size=46, unit=u)
+        s.stat(48 + i * 300, 500, 284, 140, n, l, fill=fill, num=num, txt=txt, size=36, unit=u)
 
 
 def s_status(s):
-    s.header("Requirements", "Where we stand against the proposal")
+    s.header("Evaluation", "Where we stand against the proposal")
     cols = (("Met", PLUM, WHITE, LAVTXT, ("Card type and side: 103 of 103", "Corners: 2 % median error", "Rotation: 99.3 %", "No network: checked offline",
                                            "Output only after every check", "Models: 22.5 MB of 23 MB", "Frame rate holds: 97 %", "16-bit change measured")),
             ("Partly met", LAV, INK, BODY, ("Rejecting poor photos: covered and enlarged photos are missed", "All fields present: 18.6 % of good cards rejected",
                                             "Final check: 251 ms in the middle case, 2 of 5 over 500 ms", "One message per failure: built, not checked one by one")),
             ("Not met", CARD, INK, BODY, ("Live guidance within 100 ms: measured 147 ms", "Memory within 400 MB: about 480 MB in use")))
+
+    def bullets(x, y, items, dot, txt, gap):
+        for it in items:
+            s.shape(x + 24, y + 7, 7, 7, fill=dot, geom="ellipse")
+            lines = 1 if len(it) <= 34 else 2
+            s.text(x + 44, y, 316, 22 * lines, P(it, size=14.5, color=txt, ls=108))
+            y += 22 * lines + gap
+        return y
+
     for i, (title, fill, c1, c2, items) in enumerate(cols):
         x = 48 + i * 400
         s.shape(x, 156, 384, 484, fill=fill, radius=8)
         s.text(x + 24, 176, 336, 34, P(title, size=24, font=SEMI, color=c1, ls=100))
-        s.text(x + 24, 214, 336, 20, P(f"{len(items)} requirements" if i == 0 else f"{len(items)} requirements", size=11, font=MONO, color=c2, spc=40))
-        y = 252
-        for it in items:
-            s.shape(x + 24, y + 7, 7, 7, fill=c1 if i else LAV, geom="ellipse")
-            lines = 1 if len(it) <= 34 else 2
-            s.text(x + 44, y, 316, 22 * lines, P(it, size=14.5, color=c1 if i == 0 else c2, ls=108))
-            y += 22 * lines + (22 if i else 26)
-
-
-def s_limits(s):
-    s.header("Limits and lessons", "What does not work yet, and what we learned")
-    s.card(48, 156, 660, 484)
-    s.text(72, 178, 600, 32, P("Open limits", size=20, font=SEMI, color=INK, ls=100))
-    rows = (("The glare model reads too high on real cards", "Trained on general documents: 6 to 16 % on a clean card, limit 8 %"),
-            ("Turned cards are not found", "The card detector loses a card turned by more than about 10 degrees"),
-            ("Three checks do not work as designed", "Blur depends on photo size; covered and enlarged photos pass"),
-            ("The field check is strict", "It needs every field at once: about 1 good card in 5 is rejected"),
-            ("One phone", "All numbers come from one mid-range phone"))
-    for i, (t, d) in enumerate(rows):
-        s.dotrow(72, 232 + i * 78, 612, t, d, dot=RED)
-    s.shape(732, 156, 500, 484, fill=PLUM, radius=8)
-    s.text(756, 178, 452, 32, P("What we learned", size=20, font=SEMI, color=WHITE, ls=100))
-    for i, (t, d) in enumerate((("The detector sets the frame time", "Not the glare model: early exit keeps glare off 97 % of frames."),
-                                ("Loaded models cost memory", "Four models held ready need about 480 MB."),
-                                ("Public data is not real cards", "The models behave differently on real captures."),
-                                ("Parity checks earn their keep", "They caught a wrong converter and a squeezed mask."))):
-        s.numbered(756, 236 + i * 96, 452, i + 1, t, d, dark=True)
+        s.text(x + 24, 214, 336, 20, P(f"{len(items)} requirements", size=11, font=MONO, color=c2, spc=40))
+        y = bullets(x, 252, items, c1 if i else LAV, c1 if i == 0 else c2, 22 if i else 26)
+    s.shape(x + 24, y, 336, 1, fill=EDGE)                                                # under "Not met": limits no requirement covers
+    s.text(x + 24, y + 16, 336, 20, eyebrow("Known limits"))
+    bullets(x, y + 46, ("Glare model reads 6 to 16 % on a clean card (limit 8 %)", "A card turned by more than about 10° is not found",
+                        "All numbers come from one mid-range phone"), RED, BODY, 22)
 
 
 def s_close(s):
@@ -472,8 +411,7 @@ def s_close(s):
            P("Hassan Raza · Wasay Sabih · Shamir Shehzad", size=12, color=LAVTXT, align="r", ls=100, before=6), anchor="ctr")
 
 
-SLIDES = [s_title, s_problem, s_requirements, s_architecture, s_early_exit, s_decisions, s_implementation, s_functionality,
-          s_privacy, s_testing, s_accuracy, s_speed, s_status, s_limits, s_close]
+SLIDES = [s_title, s_problem, s_architecture, s_decisions, s_implementation, s_functionality, s_testing, s_results, s_status, s_close]
 NO_FOOTER = (s_title, s_close)
 
 
