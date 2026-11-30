@@ -1,6 +1,6 @@
 """Final presentation (10 slides) as native, editable PowerPoint shapes, in the visual language of the proposal deck.
 The slides follow the Development-track rubric: system design and architecture (3-4), implementation and functionality
-(5-6), testing, performance and evaluation (7-9); the report and repository are named on the closing slide.
+(5-6), testing with the quality metrics (7), the phone benchmark (8) and evaluation (9); the report and repository are named on the closing slide.
 
   python docs/build_slides.py        # -> Final_Presentation.pptx (project root)
 
@@ -315,55 +315,94 @@ def s_functionality(s):
 
 
 def s_testing(s):
-    s.header("Testing", "Tested from single checks to the whole app")
-    cards = (("26", "unit tests", "20 gate tests on the phone with made-up inputs, 6 logic tests on the PC. 25 pass."),
-             ("286", "test photos", "103 card, 45 field and 138 glare photos, all held out from training."),
-             ("26", "failure cases", "Each one built to trip a single check. 12 behaved as planned."),
-             ("1", "reference phone", "Infinix X6853: Helio G99, 8 GB, Android 16. CPU only."))
-    for i, (n, t, d) in enumerate(cards):
-        x = 48 + i * 300
-        s.card(x, 164, 284, 356)
-        s.text(x + 24, 186, 236, 80, P(n, size=58, font=SEMI, color=PLUM if i % 2 == 0 else INK, ls=83))
-        s.text(x + 24, 274, 236, 30, P(t, size=20, font=SEMI, color=INK, ls=100))
-        s.shape(x + 24, 318, 40, 2, fill=RULE)
-        s.text(x + 24, 336, 236, 170, P(d, size=14.5))
-    s.shape(48, 540, 1184, 100, fill=PLUM, radius=8)
-    s.text(72, 560, 300, 20, eyebrow("Offline test", WHITE))
-    s.text(72, 586, 1130, 40, P("Aeroplane mode, Wi-Fi off: the app started, scanned a real card with the camera and verified it.", size=17, font=SEMI, color=WHITE))
+    """Tests (D5) and the quality metrics: every model, 32-bit original against the 16-bit file the app ships."""
+    s.header("Testing · quality metrics", "Only the field detector loses about a point in 16-bit", size=32)
+    chips = (("26", "unit tests", "25 pass · 20 on the phone, 6 on the PC"), ("286", "test photos", "held out from training, plus 284 rotation crops"),
+             ("26", "failure cases", "each built to trip one check · 12 as planned"),
+             (None, "Offline test passed", "aeroplane mode, Wi-Fi off: a real card was scanned and verified"))
+    for i, (n, t, d) in enumerate(chips):
+        x, dark = 48 + i * 300, n is None
+        s.card(x, 146, 284, 88, PLUM if dark else CARD)
+        if n:
+            s.text(x + 20, 164, 80, 50, P(n, size=30, font=SEMI, color=PLUM, ls=100))
+        tx = x + (20 if dark else 104)
+        s.text(tx, 163, x + 268 - tx, 60, P(t, size=15, font=SEMI, color=WHITE if dark else INK, ls=100),
+               P(d, size=11.5, color=LAVTXT if dark else GREY, ls=105, before=3))
+    s.card(48, 250, 760, 390)                                                            # numbers: Quality_metrics_report.md
+    cols = (388, 458, 528, 598, 690)
+    for x, w, t in ((72, 230, "Detection, test split"), (306, 76, "Format")) + tuple(zip(cols, (66, 66, 66, 88, 118), ("P", "R", "F1", "mAP@0.5", "mAP@0.5:0.95"))):
+        s.text(x, 266, w, 20, eyebrow(t))
+    rows = (("Card detector", "103 photos · 104 cards · masks", ("0.989", "0.992", "0.991", "0.988", "0.986"), ("0.989", "0.992", "0.990", "0.988", "0.987")),
+            ("Field detector", "45 photos · 489 fields", ("0.950", "0.960", "0.954", "0.965", "0.765"), ("0.935", "0.953", "0.944", "0.962", "0.758")))
+    for i, (name, sub, a, b) in enumerate(rows):
+        y = 292 + i * 76
+        s.shape(72, y - 4, 712, 1, fill=EDGE)
+        s.text(72, y + 6, 230, 50, P(name, size=15.5, font=SEMI, color=INK, ls=100), P(sub, size=11, color=GREY, ls=100, before=3))
+        for k, (fmt, vals) in enumerate((("32-bit", a), ("16-bit", b))):
+            for x, v in zip((306,) + cols, (fmt,) + vals):
+                s.text(x, y + 6 + k * 30, 80, 24, P(v, size=14.5, font=SEMI if k else SANS, color=PLUM if k else GREY))
+    s.shape(72, 440, 712, 1, fill=EDGE)
+    for x, t in ((72, "Other checks"), (388, "32-bit"), (598, "16-bit (app)")):
+        s.text(x, 448, 190, 20, eyebrow(t))
+    rows = (("Rotation, top-1", "71 cards × 4 angles = 284 crops", "99.3 %  (282 of 284)", "99.3 %  (282 of 284)"),
+            ("Corner error, median", "103 photos · % of the card's diagonal", "13.5 px  (1.9 %)", "13.5 px  (2.0 %)"),
+            ("Glare IoU / Dice", "138 photos", "0.628 / 0.771", "0.628 / 0.771"))
+    for i, (m, sub, a, b) in enumerate(rows):
+        y = 472 + i * 54
+        s.shape(72, y - 5, 712, 1, fill=EDGE)
+        s.text(72, y + 4, 310, 40, P(m, size=15, font=SEMI, color=INK, ls=100), P(sub, size=11, color=GREY, ls=100, before=2))
+        s.text(388, y + 12, 200, 24, P(a, size=14.5, color=GREY))
+        s.text(598, y + 12, 190, 24, P(b, size=14.5, font=SEMI, color=PLUM))
+    s.card(824, 250, 408, 390)
+    s.text(848, 266, 360, 20, eyebrow("Rotation: confusion matrix"))
+    s.text(848, 288, 360, 20, P("rows true · columns predicted · both formats", size=11, color=GREY))
+    for j, a in enumerate(("0°", "90°", "180°", "270°")):
+        s.text(912 + j * 74, 320, 68, 22, P(a, size=12, font=SEMI, color=GREY, align="ctr"))
+        s.text(848, 350 + j * 50, 54, 44, P(a, size=12, font=SEMI, color=GREY, align="r"), anchor="ctr")
+    for i, row in enumerate(((70, 0, 1, 0), (0, 71, 0, 0), (1, 0, 70, 0), (0, 0, 0, 71))):
+        for j, v in enumerate(row):
+            fill, colour = (PLUM, WHITE) if i == j else (LAV, RED) if v else (WHITE, "B9B3B9")
+            s.shape(912 + j * 74, 350 + i * 50, 68, 44, fill=fill, radius=6, paras=[P(str(v), size=16, font=SEMI if v else SANS, color=colour, align="ctr")])
+    s.text(848, 558, 360, 70, P("282 of 284 correct: 99.3 %", size=14.5, font=SEMI, color=INK, ls=100),
+           P("Both errors are one smart card, swapped between 0° and 180°.", size=12, color=GREY, ls=105, before=4))
 
 
-def s_results(s):
-    s.header("Performance", "Live on the CPU; 16-bit costs about one point")
-    s.card(48, 150, 536, 334)
-    for x, t in zip((72, 372, 468), ("On the test photos", "32-bit", "16-bit (app)")):
-        s.text(x, 168, 200, 20, eyebrow(t))
-    rows = (("Card detector F1", "0.991", "0.990"), ("Field detector F1", "0.954", "0.944"), ("Field detector mAP@0.5", "0.965", "0.962"),
-            ("Rotation accuracy", "99.3 %", "99.3 %"), ("Glare IoU", "0.628", "0.628"), ("Corner error, median", "13.5 px", "13.5 px"))
-    for i, (m, a, b) in enumerate(rows):
-        y = 198 + i * 46
-        s.shape(72, y - 5, 488, 1, fill=EDGE)
-        s.text(72, y + 8, 290, 26, P(m, size=15, font=SEMI, color=INK))
-        s.text(372, y + 7, 90, 26, P(a, size=16, color=GREY))
-        s.text(468, y + 7, 92, 26, P(b, size=16, font=SEMI, color=PLUM))
-    s.card(600, 150, 632, 334)
-    s.text(624, 168, 584, 20, eyebrow("Time for one run of each model (ms)"))
+def s_benchmark(s):
+    """The benchmark on the reference phone. Numbers: D4_benchmark_report.md."""
+    s.header("Performance · benchmark on the phone", "Live at 7 frames per second, on the CPU alone")
+    s.shape(48, 146, 1184, 40, fill=LAV, radius=8)
+    s.text(72, 146, 1136, 40, P(R("REFERENCE PHONE", size=10.5, font=MONO, color=PLUM, spc=63),
+                                R("     Infinix X6853 · MediaTek Helio G99 (2 × A76 + 6 × A55) · 8 GB · Android 16 · CPU only · LiteRT 2.3.0, 8 threads, 16-bit maths",
+                                  size=12.5, color=INK)), anchor="ctr")
+    s.card(48, 202, 552, 438)
+    s.text(72, 220, 504, 20, eyebrow("One run of each model · ms, median of 50 runs"))
     series = (("LiteRT, 16-bit maths (app)", PLUM, (213, 79, 59, 4.2)), ("LiteRT, 32-bit maths", RULE, (477, 136, 102, 5.8)),
               ("ONNX Runtime, best setting", "C9C1C9", (534, 225, 160, 14.3)))
-    for g, name in enumerate(("Glare check", "Card detector", "Field detector", "Rotation")):
-        y0 = 200 + g * 60
-        s.text(624, y0 + 14, 130, 20, P(name, size=13.5, font=SEMI, color=INK, ls=100))
+    for g, (name, size) in enumerate((("Glare check", "8.0 MB"), ("Card detector", "5.8 MB"), ("Field detector", "5.5 MB"), ("Rotation", "3.2 MB"))):
+        y0 = 252 + g * 70
+        s.text(72, y0 + 6, 120, 44, P(name, size=13.5, font=SEMI, color=INK, ls=100), P(size, size=10.5, color=GREY, ls=100, before=2))
         for k, (_, colour, vals) in enumerate(series):
-            w = max(3, vals[g] / 534 * 380)
-            s.shape(756, y0 + k * 17, w, 13, fill=colour, radius=2)
-            s.text(756 + w + 8, y0 + k * 17 - 3, 70, 18, P(f"{vals[g]:g}", size=10.5, font=SEMI if k == 0 else SANS, color=INK if k == 0 else GREY), anchor="ctr")
+            w = max(3, vals[g] / 534 * 320)
+            s.shape(200, y0 + k * 19, w, 14, fill=colour, radius=2)
+            s.text(200 + w + 8, y0 + k * 19 - 2, 70, 18, P(f"{vals[g]:g}", size=11, font=SEMI if k == 0 else SANS, color=INK if k == 0 else GREY), anchor="ctr")
     for k, (label, colour, _) in enumerate(series):
-        x = (624, 829, 998)[k]
-        s.shape(x, 452, 13, 13, fill=colour, radius=2)
-        s.text(x + 19, 449, 200, 20, P(label, size=10.5, color=GREY), anchor="ctr")
-    cards = (("134", "ms", "live loop per frame, no card in view", PLUM, WHITE, LAVTXT), ("250", "ms", "final check after capture, middle case", LAV, INK, BODY),
-             ("97", "%", "of the frame rate kept after 10 minutes", CARD, INK, BODY), ("465", "mJ", "energy per frame checked", CARD, INK, BODY))
-    for i, (n, u, l, fill, num, txt) in enumerate(cards):
-        s.stat(48 + i * 300, 500, 284, 140, n, l, fill=fill, num=num, txt=txt, size=36, unit=u)
+        s.shape(72, 541 + k * 22, 13, 13, fill=colour, radius=2)
+        s.text(91, 538 + k * 22, 210, 20, P(label, size=10.5, color=GREY), anchor="ctr")
+    s.text(318, 536, 258, 80, P("2.5 to 3.5 times faster than ONNX Runtime", size=13.5, font=SEMI, color=INK, ls=105),
+           P("Second phone (NOTE 11, Helio G88): 291, 102, 77 and 5.6 ms", size=11, color=GREY, ls=105, before=4))
+    s.card(616, 202, 616, 438)
+    for x, t in ((640, "The whole app"), (868, "Measured"), (1100, "Target")):
+        s.text(x, 220, 200, 20, eyebrow(t))
+    rows = (("Live guidance, per frame", "134 ms (95th: 147)", "≤ 100 ms"), ("Final check, per capture", "251 ms (166 to 591)", "≤ 500 ms"),
+            ("Model files, 16-bit", "22.5 MB (32-bit: 43.3)", "≤ 23 MB"), ("Memory in use", "480 MB (peak 586)", "≤ 400 MB"),
+            ("Frame rate after 10 min", "97 % kept · 29 → 33 °C", "≥ 70 %"), ("Energy per frame", "465 mJ (3.0 W net)", "none set"),
+            ("Model calls per frame", "1.03 (glare on 2.8 %)", "none set"), ("Warm-up at start", "about 1.0 s", "none set"))
+    for i, (m, v, t) in enumerate(rows):
+        y = 250 + i * 47
+        s.shape(640, y - 4, 568, 1, fill=EDGE)
+        s.text(640, y + 10, 224, 24, P(m, size=13.5, font=SEMI, color=INK))
+        s.text(868, y + 10, 224, 24, P(v, size=13.5, font=SEMI, color=PLUM))
+        s.text(1100, y + 10, 108, 24, P(t, size=13, color=GREY))
 
 
 def s_status(s):
@@ -411,7 +450,7 @@ def s_close(s):
            P("Hassan Raza · Wasay Sabih · Shamir Shehzad", size=12, color=LAVTXT, align="r", ls=100, before=6), anchor="ctr")
 
 
-SLIDES = [s_title, s_problem, s_architecture, s_decisions, s_implementation, s_functionality, s_testing, s_results, s_status, s_close]
+SLIDES = [s_title, s_problem, s_architecture, s_decisions, s_implementation, s_functionality, s_testing, s_benchmark, s_status, s_close]
 NO_FOOTER = (s_title, s_close)
 
 
